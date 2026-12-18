@@ -209,7 +209,7 @@
     {
       "id": "vienna", "name": "Historic Centre of Vienna", "country": "Austria", "region": "europe",
       "lat": 48.208, "lon": 16.373, "inscribed": 2001, "endangered": 2017, "status": "in-danger",
-      "threats": ["development"], "whc": 1033, "wiki": "Innere Stadt",
+      "threats": ["development"], "whc": 1033, "wiki": "St. Stephen's Cathedral, Vienna",
       "summary": "Baroque palaces, the Ringstrasse and the city of music. Put on the list over a high-rise project at the Heumarkt that would break the skyline of the historic centre."
     },
     {
