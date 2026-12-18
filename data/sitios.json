@@ -178,7 +178,7 @@
     },
     {
       "id": "venecia", "nombre": "Venecia y su laguna", "pais": "Italia", "region": "mediterraneo",
-      "lat": 45.438, "lon": 12.335, "inscrito": 1987, "estado": "vigilado",
+      "lat": 45.438, "lon": 12.335, "inscrito": 1987, "desde": 2021, "estado": "vigilado",
       "amenazas": ["turismo", "clima", "urbanismo"], "whc": 394, "wiki": "Venice",
       "resumen": "Los expertos de la UNESCO propusieron incluirla en la lista en 2021 y en 2023, por el turismo masivo y la subida del mar. El Comité decidió no hacerlo, pero la sigue vigilando."
     },
