@@ -1,0 +1,234 @@
+{
+  "reviewed": "2026-12-18",
+  "source": "UNESCO List of World Heritage in Danger and decisions of the World Heritage Committee",
+  "sites": [
+    {
+      "id": "aleppo", "name": "Ancient City of Aleppo", "country": "Syria", "region": "middle-east",
+      "lat": 36.199, "lon": 37.163, "inscribed": 1986, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict"], "whc": 21, "wiki": "Ancient City of Aleppo",
+      "summary": "One of the oldest continuously inhabited cities on Earth. Fighting between 2012 and 2016 burned much of the covered souq and brought down the minaret of the Umayyad Mosque; the 2023 earthquake cracked the citadel walls."
+    },
+    {
+      "id": "bosra", "name": "Ancient City of Bosra", "country": "Syria", "region": "middle-east",
+      "lat": 32.518, "lon": 36.481, "inscribed": 1980, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict"], "whc": 22, "wiki": "Bosra",
+      "summary": "Capital of the Roman province of Arabia. Its second-century theatre survived almost intact because an Ayyubid fortress was built around it. The town saw shelling and occupation during the war."
+    },
+    {
+      "id": "damascus", "name": "Ancient City of Damascus", "country": "Syria", "region": "middle-east",
+      "lat": 33.511, "lon": 36.306, "inscribed": 1979, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict", "development"], "whc": 20, "wiki": "Ancient City of Damascus",
+      "summary": "A walled city built around the Umayyad Mosque, with some 125 protected monuments. Fires in the old souqs, abandoned courtyard houses and unregulated building wear away its historic fabric."
+    },
+    {
+      "id": "dead-cities", "name": "Ancient Villages of Northern Syria", "country": "Syria", "region": "middle-east",
+      "lat": 36.33, "lon": 36.84, "inscribed": 2011, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict", "looting"], "whc": 1348, "wiki": "Dead Cities",
+      "summary": "Around forty abandoned Byzantine villages, the so-called Dead Cities, with churches from the 1st to the 7th century. Two years after inscription the area became a front line, then a refuge for displaced families, and was looted."
+    },
+    {
+      "id": "krak", "name": "Crac des Chevaliers and Qal'at Salah El-Din", "country": "Syria", "region": "middle-east",
+      "lat": 34.757, "lon": 36.295, "inscribed": 2006, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict"], "whc": 1229, "wiki": "Krak des Chevaliers",
+      "summary": "The best-preserved Crusader castles anywhere. Airstrikes in 2013 and 2014 hit the Crac's chapel and towers; restoration began in 2018 but structural damage remains."
+    },
+    {
+      "id": "palmyra", "name": "Site of Palmyra", "country": "Syria", "region": "middle-east",
+      "lat": 34.551, "lon": 38.268, "inscribed": 1980, "endangered": 2013, "status": "in-danger",
+      "threats": ["conflict", "looting"], "whc": 23, "wiki": "Palmyra",
+      "summary": "A caravan oasis between Rome and Persia. In 2015 ISIS blew up the temples of Bel and Baalshamin and the Monumental Arch, and murdered the site's retired chief archaeologist, Khaled al-Asaad."
+    },
+    {
+      "id": "hatra", "name": "Hatra", "country": "Iraq", "region": "middle-east",
+      "lat": 35.588, "lon": 42.718, "inscribed": 1985, "endangered": 2015, "status": "in-danger",
+      "threats": ["conflict", "looting"], "whc": 277, "wiki": "Hatra",
+      "summary": "A fortified Parthian city that twice held off Roman sieges. ISIS filmed itself smashing its sculptures with sledgehammers in 2015."
+    },
+    {
+      "id": "ashur", "name": "Ashur (Qal'at Sherqat)", "country": "Iraq", "region": "middle-east",
+      "lat": 35.457, "lon": 43.262, "inscribed": 2003, "endangered": 2003, "status": "in-danger",
+      "threats": ["development", "conflict", "neglect"], "whc": 1130, "wiki": "Assur",
+      "summary": "First capital of the Assyrian Empire. It went on the danger list the same year it was inscribed, because the planned Makhool dam would flood part of the site."
+    },
+    {
+      "id": "samarra", "name": "Samarra Archaeological City", "country": "Iraq", "region": "middle-east",
+      "lat": 34.205, "lon": 43.88, "inscribed": 2007, "endangered": 2007, "status": "in-danger",
+      "threats": ["conflict", "neglect"], "whc": 276, "wiki": "Great Mosque of Samarra",
+      "summary": "Ninth-century Abbasid capital, home of the spiral Malwiya minaret. Inscribed directly on the danger list because war made it impossible to manage."
+    },
+    {
+      "id": "jerusalem", "name": "Old City of Jerusalem and its Walls", "country": "Palestine (occupied East Jerusalem)", "region": "middle-east",
+      "lat": 31.777, "lon": 35.234, "inscribed": 1981, "endangered": 1982, "status": "in-danger",
+      "threats": ["conflict", "development"], "whc": 148, "wiki": "Old City (Jerusalem)",
+      "summary": "Sacred to Judaism, Christianity and Islam. On the danger list since 1982 because of excavations, demolitions and changes imposed under occupation."
+    },
+    {
+      "id": "battir", "name": "Battir: Land of Olives and Vines", "country": "Palestine", "region": "middle-east",
+      "lat": 31.726, "lon": 35.135, "inscribed": 2014, "endangered": 2014, "status": "in-danger",
+      "threats": ["conflict", "development"], "whc": 1492, "wiki": "Battir",
+      "summary": "Stone terraces still watered by a Roman-era irrigation system shared by eight families. Threatened by the separation wall and settlement expansion."
+    },
+    {
+      "id": "hebron", "name": "Hebron/Al-Khalil Old Town", "country": "Palestine", "region": "middle-east",
+      "lat": 31.524, "lon": 35.11, "inscribed": 2017, "endangered": 2017, "status": "in-danger",
+      "threats": ["conflict"], "whc": 1565, "wiki": "Old City of Hebron",
+      "summary": "A Mamluk town built around the Ibrahimi Mosque. Inscribed in danger because of the occupation, settlements in its centre and closed streets that have emptied the market."
+    },
+    {
+      "id": "saint-hilarion", "name": "Saint Hilarion Monastery (Tell Umm Amer)", "country": "Palestine (Gaza)", "region": "middle-east",
+      "lat": 31.448, "lon": 34.387, "inscribed": 2024, "endangered": 2024, "status": "in-danger",
+      "threats": ["conflict"], "wiki": "Saint Hilarion Monastery",
+      "summary": "One of the oldest monasteries in the Middle East, founded in the 4th century. Inscribed by emergency procedure, and in danger from day one, during the war on Gaza."
+    },
+    {
+      "id": "bethlehem", "name": "Birthplace of Jesus, Bethlehem", "country": "Palestine", "region": "middle-east",
+      "lat": 31.704, "lon": 35.207, "inscribed": 2012, "endangered": 2012, "removed": 2019, "status": "recovered",
+      "threats": ["neglect"], "whc": 1433, "wiki": "Church of the Nativity",
+      "summary": "Water was leaking through the roof of the Church of the Nativity onto its mosaics. After the roof and walls were restored, the site left the danger list in 2019."
+    },
+    {
+      "id": "sanaa", "name": "Old City of Sana'a", "country": "Yemen", "region": "middle-east",
+      "lat": 15.353, "lon": 44.215, "inscribed": 1986, "endangered": 2015, "status": "in-danger",
+      "threats": ["conflict", "climate"], "whc": 385, "wiki": "Old City of Sanaa",
+      "summary": "Rammed-earth tower houses up to nine storeys high, lived in for 2,500 years. Airstrikes and, more and more, torrential rain have brought houses down."
+    },
+    {
+      "id": "zabid", "name": "Historic Town of Zabid", "country": "Yemen", "region": "middle-east",
+      "lat": 14.198, "lon": 43.315, "inscribed": 1993, "endangered": 2000, "status": "in-danger",
+      "threats": ["development", "neglect", "conflict"], "whc": 611, "wiki": "Zabid",
+      "summary": "Yemen's capital from the 13th to the 15th century and a centre of Islamic learning. Many of its traditional houses have been replaced by concrete."
+    },
+    {
+      "id": "shibam", "name": "Old Walled City of Shibam", "country": "Yemen", "region": "middle-east",
+      "lat": 15.927, "lon": 48.626, "inscribed": 1982, "endangered": 2015, "status": "in-danger",
+      "threats": ["conflict", "climate"], "whc": 192, "wiki": "Shibam",
+      "summary": "The \"Manhattan of the desert\": 16th-century mud-brick high-rises. Exposed to war, flash floods and the loss of the skills needed to maintain them."
+    },
+    {
+      "id": "marib", "name": "Landmarks of the Ancient Kingdom of Saba, Marib", "country": "Yemen", "region": "middle-east",
+      "lat": 15.394, "lon": 45.27, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
+      "threats": ["conflict"], "whc": 1700, "wiki": "Marib Dam",
+      "summary": "Temples and the remains of the great dam of the Sabaean kingdom, first millennium BCE. Inscribed by emergency procedure, close to an active front line."
+    },
+    {
+      "id": "bam", "name": "Bam and its Cultural Landscape", "country": "Iran", "region": "middle-east",
+      "lat": 29.118, "lon": 58.369, "inscribed": 2004, "endangered": 2004, "removed": 2013, "status": "recovered",
+      "threats": ["climate"], "whc": 1208, "wiki": "Arg-e Bam",
+      "summary": "The largest adobe citadel in the world was flattened by the 2003 earthquake, which killed more than 26,000 people. After a decade of rebuilding it left the list in 2013."
+    },
+    {
+      "id": "tripoli-fair", "name": "Rachid Karami International Fair, Tripoli", "country": "Lebanon", "region": "middle-east",
+      "lat": 34.425, "lon": 35.826, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
+      "threats": ["neglect"], "whc": 1702, "wiki": "Rashid Karami International Exhibition Center",
+      "summary": "Oscar Niemeyer's modernist fairground, left unfinished when the civil war began in 1975. Its concrete shells are decaying for lack of money to conserve them."
+    },
+    {
+      "id": "cyrene", "name": "Archaeological Site of Cyrene", "country": "Libya", "region": "mediterranean",
+      "lat": 32.825, "lon": 21.858, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
+      "threats": ["conflict", "development", "looting"], "whc": 190, "wiki": "Cyrene, Libya",
+      "summary": "A Greek colony founded in the 7th century BCE and one of the great cities of the Hellenistic world. Illegal building and looting have spread since 2011."
+    },
+    {
+      "id": "leptis", "name": "Archaeological Site of Leptis Magna", "country": "Libya", "region": "mediterranean",
+      "lat": 32.638, "lon": 14.293, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
+      "threats": ["conflict", "looting"], "whc": 183, "wiki": "Leptis Magna",
+      "summary": "Birthplace of the emperor Septimius Severus and among the most complete Roman cities in the Mediterranean. In danger because of Libya's instability since 2011."
+    },
+    {
+      "id": "sabratha", "name": "Archaeological Site of Sabratha", "country": "Libya", "region": "mediterranean",
+      "lat": 32.805, "lon": 12.485, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
+      "threats": ["conflict"], "whc": 184, "wiki": "Sabratha",
+      "summary": "A Phoenician and Roman port with a three-storey theatre facing the sea. Militias fought next to the site in 2017."
+    },
+    {
+      "id": "acacus", "name": "Rock-Art Sites of Tadrart Acacus", "country": "Libya", "region": "mediterranean",
+      "lat": 25.0, "lon": 10.5, "inscribed": 1985, "endangered": 2016, "status": "in-danger",
+      "threats": ["looting", "neglect"], "whc": 287, "wiki": "Tadrart Acacus",
+      "summary": "Thousands of paintings and engravings up to 12,000 years old that record a green Sahara. Some have been covered in graffiti or chipped off the rock."
+    },
+    {
+      "id": "ghadames", "name": "Old Town of Ghadamès", "country": "Libya", "region": "mediterranean",
+      "lat": 30.133, "lon": 9.5, "inscribed": 1986, "endangered": 2016, "removed": 2025, "status": "recovered",
+      "threats": ["conflict", "neglect"], "whc": 362, "wiki": "Ghadames",
+      "summary": "\"The pearl of the desert\", an oasis town with covered streets that stay cool at midday. Conservation work took it off the danger list in 2025."
+    },
+    {
+      "id": "abu-mena", "name": "Abu Mena", "country": "Egypt", "region": "mediterranean",
+      "lat": 30.841, "lon": 29.662, "inscribed": 1979, "endangered": 2001, "removed": 2025, "status": "recovered",
+      "threats": ["climate", "neglect"], "whc": 90, "wiki": "Abu Mena",
+      "summary": "A 5th-century Christian pilgrimage city. Irrigation for nearby farms raised the water table and made buildings collapse; once the water was brought under control it left the list in 2025."
+    },
+    {
+      "id": "butrint", "name": "Butrint", "country": "Albania", "region": "mediterranean",
+      "lat": 39.746, "lon": 20.02, "inscribed": 1992, "endangered": 1997, "removed": 2005, "status": "recovered",
+      "threats": ["looting", "neglect"], "whc": 570, "wiki": "Butrint",
+      "summary": "Greek, Roman, Byzantine and Venetian layers in one place. The collapse of order in Albania in 1997 led to looting; a new national park took it off the list in 2005."
+    },
+    {
+      "id": "dubrovnik", "name": "Old City of Dubrovnik", "country": "Croatia", "region": "mediterranean",
+      "lat": 42.641, "lon": 18.108, "inscribed": 1979, "endangered": 1991, "removed": 1998, "status": "recovered",
+      "threats": ["conflict", "tourism"], "whc": 95, "wiki": "Dubrovnik",
+      "summary": "Shelled in 1991 during the siege by the Yugoslav army. Restored and off the list since 1998; today the pressure comes from mass tourism."
+    },
+    {
+      "id": "kotor", "name": "Natural and Culturo-Historical Region of Kotor", "country": "Montenegro", "region": "mediterranean",
+      "lat": 42.425, "lon": 18.771, "inscribed": 1979, "endangered": 1979, "removed": 2003, "status": "recovered",
+      "threats": ["climate", "development"], "whc": 125, "wiki": "Kotor",
+      "summary": "Badly damaged by the 1979 earthquake and kept on the list for 24 years. The current concern is construction around the bay."
+    },
+    {
+      "id": "venice", "name": "Venice and its Lagoon", "country": "Italy", "region": "mediterranean",
+      "lat": 45.438, "lon": 12.335, "inscribed": 1987, "watched": 2021, "status": "watched",
+      "threats": ["tourism", "climate", "development"], "whc": 394, "wiki": "Venice",
+      "summary": "UNESCO's advisers recommended adding Venice to the danger list in 2021 and again in 2023, citing mass tourism and rising seas. The Committee declined both times but keeps it under review."
+    },
+    {
+      "id": "kyiv", "name": "Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra", "country": "Ukraine", "region": "europe",
+      "lat": 50.453, "lon": 30.514, "inscribed": 1990, "endangered": 2023, "status": "in-danger",
+      "threats": ["conflict"], "whc": 527, "wiki": "Saint Sophia Cathedral, Kyiv",
+      "summary": "An 11th-century cathedral built to rival Hagia Sophia in Constantinople, and the cave monastery of the Lavra. On the danger list since 2023 because of Russian strikes on the city."
+    },
+    {
+      "id": "lviv", "name": "L'viv: the Ensemble of the Historic Centre", "country": "Ukraine", "region": "europe",
+      "lat": 49.842, "lon": 24.032, "inscribed": 1998, "endangered": 2023, "status": "in-danger",
+      "threats": ["conflict"], "whc": 865, "wiki": "Lviv",
+      "summary": "Where Polish, Jewish, Armenian and Ukrainian traditions meet. On the danger list since 2023; a missile damaged buildings in the historic centre in 2024."
+    },
+    {
+      "id": "odesa", "name": "The Historic Centre of Odesa", "country": "Ukraine", "region": "europe",
+      "lat": 46.485, "lon": 30.74, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
+      "threats": ["conflict"], "whc": 1703, "wiki": "Odesa",
+      "summary": "A 19th-century port city, home of the Potemkin Stairs. Inscribed by emergency procedure in January 2023; that July a missile wrecked part of the Transfiguration Cathedral."
+    },
+    {
+      "id": "kosovo", "name": "Medieval Monuments in Kosovo", "country": "Kosovo", "region": "europe",
+      "lat": 42.547, "lon": 20.266, "inscribed": 2004, "endangered": 2006, "status": "in-danger",
+      "threats": ["conflict", "neglect"], "whc": 724, "wiki": "Visoki Dečani",
+      "summary": "Four Orthodox churches and monasteries with 13th- and 14th-century Byzantine frescoes. In danger because of political tension and the attacks of 2004."
+    },
+    {
+      "id": "vienna", "name": "Historic Centre of Vienna", "country": "Austria", "region": "europe",
+      "lat": 48.208, "lon": 16.373, "inscribed": 2001, "endangered": 2017, "status": "in-danger",
+      "threats": ["development"], "whc": 1033, "wiki": "Innere Stadt",
+      "summary": "Baroque palaces, the Ringstrasse and the city of music. Put on the list over a high-rise project at the Heumarkt that would break the skyline of the historic centre."
+    },
+    {
+      "id": "dresden", "name": "Dresden Elbe Valley", "country": "Germany", "region": "europe",
+      "lat": 51.065, "lon": 13.77, "inscribed": 2004, "endangered": 2006, "removed": 2009, "status": "delisted",
+      "threats": ["development"], "whc": 1156, "wiki": "Dresden Elbe Valley",
+      "summary": "Stripped of World Heritage status in 2009 after the city built the four-lane Waldschlösschen Bridge across the protected landscape."
+    },
+    {
+      "id": "liverpool", "name": "Liverpool – Maritime Mercantile City", "country": "United Kingdom", "region": "europe",
+      "lat": 53.405, "lon": -2.995, "inscribed": 2004, "endangered": 2012, "removed": 2021, "status": "delisted",
+      "threats": ["development"], "whc": 1150, "wiki": "Liverpool Maritime Mercantile City",
+      "summary": "Stripped of its status in 2021 over the Liverpool Waters towers and a new football stadium on the historic docks."
+    },
+    {
+      "id": "cologne", "name": "Cologne Cathedral", "country": "Germany", "region": "europe",
+      "lat": 50.941, "lon": 6.958, "inscribed": 1996, "endangered": 2004, "removed": 2006, "status": "recovered",
+      "threats": ["development"], "whc": 292, "wiki": "Cologne Cathedral",
+      "summary": "Put on the list over plans for high-rises across the Rhine that would crowd the cathedral's skyline. Cologne scaled them back and the site left the list in 2006."
+    }
+  ]
+}
