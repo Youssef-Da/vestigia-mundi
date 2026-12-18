@@ -33,6 +33,9 @@ const state = {
   selected: null,
 };
 let sites = [];
+let heritage = [];
+let showHeritage = true;
+const heritageLayer = L.layerGroup();
 let photos = {};
 const markers = new Map();
 
@@ -57,7 +60,7 @@ function filtered() {
 
 /* ---------------- Map ---------------- */
 
-const map = L.map('map', { zoomControl: true, minZoom: 2, maxZoom: 15, worldCopyJump: true, attributionControl: true })
+const map = L.map('map', { preferCanvas: true, zoomControl: true, minZoom: 2, maxZoom: 15, worldCopyJump: true, attributionControl: true })
   .setView([20, 20], 2);
 map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
@@ -87,6 +90,27 @@ function drawMap(visible) {
     m.addTo(map);
   }
 }
+
+// Every other World Heritage site, drawn as a fine dot under the main markers.
+function buildHeritage() {
+  const known = new Set(sites.map((s) => s.whc));
+  heritage = heritage.filter((h) => !known.has(h.whc));
+  for (const h of heritage) {
+    L.circleMarker([h.lat, h.lon], { radius: 2.6, stroke: false, fillColor: '#ebe3d3', fillOpacity: 0.5, bubblingMouseEvents: false })
+      .bindTooltip(esc(h.name), { className: 'label', direction: 'top', offset: [0, -4] })
+      .on('click', () => openHeritage(h.whc))
+      .addTo(heritageLayer);
+  }
+  $('#heritage-n').textContent = heritage.length.toLocaleString('en');
+  heritageLayer.addTo(map);
+}
+
+$('#heritage-toggle').addEventListener('click', () => {
+  showHeritage = !showHeritage;
+  $('#heritage-toggle').classList.toggle('on', showHeritage);
+  $('#heritage-toggle').setAttribute('aria-pressed', showHeritage);
+  showHeritage ? heritageLayer.addTo(map) : heritageLayer.remove();
+});
 
 const fmtCoord = (v, pos, neg) => `${Math.abs(v).toFixed(2)}°${v >= 0 ? pos : neg}`;
 map.on('mousemove', (e) => {
@@ -120,8 +144,20 @@ $('#regions').addEventListener('click', (e) => { const b = e.target.closest('[da
 
 const ORDER = { 'in-danger': 0, watched: 1, delisted: 2, recovered: 3 };
 
+function heritageMatches() {
+  const q = fold(state.query.trim());
+  if (q.length < 2) return [];
+  return heritage.filter((h) => fold(`${h.name} ${h.country}`).includes(q)).slice(0, 40);
+}
+
 function drawList(visible) {
-  if (!visible.length) { $('#list').innerHTML = '<li class="empty">No sites match these filters.</li>'; return; }
+  const extra = heritageMatches();
+  const extraHtml = extra.length ? `<li><h3><span>Other World Heritage</span><span>${extra.length}</span></h3><ol class="group">${extra.map((h) =>
+    `<li class="item${state.selected === `whc-${h.whc}` ? ' selected' : ''}" data-id="whc-${h.whc}">
+      <span class="no"></span>
+      <span class="thumb"${h.image ? ` style="background-image:url('${commonsThumb(h.image, 250)}')"` : ''}></span>
+      <span><b>${esc(h.name)}</b><small><i class="glyph heritage"></i>${esc(h.country)}</small></span></li>`).join('')}</ol></li>` : '';
+  if (!visible.length && !extra.length) { $('#list').innerHTML = '<li class="empty">No sites match these filters.</li>'; return; }
   const groups = Object.keys(REGIONS).filter((r) => r !== 'all');
   $('#list').innerHTML = groups.map((r) => {
     const rows = visible.filter((s) => s.region === r).sort((a, b) =>
@@ -134,13 +170,14 @@ function drawList(visible) {
         <span class="thumb"${p ? ` style="background-image:url('${p.thumb}')"` : ''}></span>
         <span><b>${esc(s.name)}</b><small>${glyph(statusIn(s, state.year))}${esc(s.country)}</small></span></li>`;
     }).join('')}</ol></li>`;
-  }).join('');
+  }).join('') + extraHtml;
 }
 
 $('#list').addEventListener('click', (e) => {
   const li = e.target.closest('.item');
   if (!li) return;
-  open(li.dataset.id, { fly: true });
+  const id = li.dataset.id;
+  id.startsWith('whc-') ? openHeritage(+id.slice(4), { fly: true }) : open(id, { fly: true });
   $('#register').classList.remove('open');
 });
 $('#search').addEventListener('input', (e) => { state.query = e.target.value; render(); });
@@ -242,6 +279,50 @@ function open(id, { fly = false } = {}) {
   render();
 }
 
+const commonsThumb = (file, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${w}`;
+
+function openHeritage(whc, { fly = false } = {}) {
+  const h = heritage.find((x) => x.whc === whc);
+  if (!h) return;
+  state.selected = `whc-${whc}`;
+  history.replaceState(null, '', `${location.search}#whc-${whc}`);
+  $('#dossier-body').innerHTML = `
+    <div class="eyebrow"><i class="glyph heritage"></i>World Heritage · not on the danger list</div>
+    <h2>${esc(h.name)}</h2>
+    <p class="country">${esc(h.country)}</p>
+    <dl class="facts">
+      <div><dt>UNESCO No.</dt><dd>${h.whc}</dd></div>
+      <div><dt>Coordinates</dt><dd>${fmtCoord(h.lat, 'N', 'S')} ${fmtCoord(h.lon, 'E', 'W')}</dd></div>
+    </dl>
+    <p class="summary muted">On the World Heritage List and not in danger today, like ${heritage.length.toLocaleString('en')} other sites on this map.</p>
+    <div class="links">
+      <a href="https://whc.unesco.org/en/list/${h.whc}/" target="_blank" rel="noopener">UNESCO ↗</a>
+      <a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(h.name)}" target="_blank" rel="noopener">Wikipedia ↗</a>
+      <button id="copy">Copy link</button>
+    </div>`;
+  $('#copy').onclick = async () => { await navigator.clipboard?.writeText(location.href); $('#copy').textContent = 'Copied'; };
+  const fig = $('#photo');
+  if (h.image) {
+    const page = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(h.image)}`;
+    fig.className = 'photo';
+    fig.innerHTML = `<div class="img" role="img" aria-label="${esc(h.name)}" style="background-image:url('${commonsThumb(h.image, 960)}')"></div>
+      <figcaption><a href="${page}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>`;
+    credit(h.image).then((c) => {
+      if (c && state.selected === `whc-${whc}`) {
+        fig.querySelector('figcaption').innerHTML = `Photo: ${esc(c.artist)} · <a href="${page}" target="_blank" rel="noopener">${esc(c.license)}</a>`;
+      }
+    });
+  } else {
+    fig.className = 'photo none';
+    fig.innerHTML = '<div class="img"><img src="assets/mark.svg" alt=""></div>';
+  }
+  $('#dossier').hidden = false;
+  document.body.classList.add('reading');
+  $('#dossier').scrollTop = 0;
+  if (fly) map.flyTo([h.lat, h.lon], Math.max(map.getZoom(), 7), { duration: 0.9 });
+  render();
+}
+
 function drawPhoto(s) {
   const fig = $('#photo');
   const p = photos[s.id];
@@ -336,16 +417,22 @@ function render() {
 }
 
 (async () => {
-  const data = await (await fetch('data/sites.json')).json();
+  const [data, all] = await Promise.all([
+    fetch('data/sites.json').then((r) => r.json()),
+    fetch('data/heritage.json').then((r) => r.json()).catch(() => ({ sites: [] })),
+  ]);
+  heritage = all.sites;
   sites = data.sites.map((s, i) => ({ ...s, no: i + 1 }));
   $('#reviewed').textContent = `Reviewed ${new Date(data.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
   const y = +new URLSearchParams(location.search).get('year');
   if (y) { state.year = Math.min(THIS_YEAR, Math.max(FIRST_YEAR, y)); $('#year').value = state.year; }
   drawTicks();
+  buildHeritage();
   render();
   map.fitBounds(sites.map((s) => [s.lat, s.lon]), { paddingTopLeft: [40, 60], paddingBottomRight: [40, 120] });
   try { await loadPhotos(); } catch (e) { console.warn('Photos unavailable', e); }
   render();
   const id = location.hash.slice(1);
-  if (id) open(id, { fly: true });
+  if (id.startsWith('whc-')) openHeritage(+id.slice(4), { fly: true });
+  else if (id) open(id, { fly: true });
 })();

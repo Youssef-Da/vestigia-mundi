@@ -91,6 +91,12 @@ svg { display: block; }
 .glyph.in-danger { background: var(--danger); transform: rotate(45deg) scale(.85); }
 .glyph.watched { border: 1.5px solid var(--watched); transform: rotate(45deg) scale(.85); }
 .glyph.recovered { border: 1.5px solid var(--recovered); border-radius: 50%; }
+.glyph.heritage { width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: var(--bone); opacity: .7; }
+.layer { display: flex; align-items: center; gap: 9px; border: 0; background: none; padding: 2px 0; font-size: 13px; color: var(--dust); text-align: left; }
+.layer .n { margin-left: auto; font: 12px var(--mono); }
+.layer.on { color: var(--bone); }
+.layer:not(.on) .glyph { opacity: .25; }
+.summary.muted { font-size: 16.5px; color: var(--dust); }
 .glyph.delisted::before, .glyph.delisted::after { content: ""; position: absolute; left: -1px; right: -1px; top: 4px;
   height: 1.5px; background: var(--delisted); transform: rotate(45deg); }
 .glyph.delisted::after { transform: rotate(-45deg); }
