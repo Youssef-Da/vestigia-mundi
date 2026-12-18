@@ -1,64 +1,81 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vestigia Mundi · Patrimonio en peligro</title>
-  <meta name="description" content="Mapa del Patrimonio Mundial en peligro en Europa, el Mediterráneo y Oriente Medio: guerras, clima, urbanismo y expolio.">
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-  <meta property="og:title" content="Vestigia Mundi · Patrimonio en peligro">
-  <meta property="og:description" content="Los lugares que la humanidad puede perder, en un mapa.">
+  <title>Vestigia Mundi — An atlas of world heritage in danger</title>
+  <meta name="description" content="An interactive atlas of World Heritage sites in danger across Europe, the Mediterranean and the Middle East.">
+  <meta name="theme-color" content="#0d0c0a">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <meta property="og:title" content="Vestigia Mundi">
+  <meta property="og:description" content="An atlas of the world heritage we are losing.">
+  <meta property="og:image" content="https://youssef-da.github.io/vestigia-mundi/docs/img/banner.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <aside id="panel">
-    <header class="marca">
-      <img src="assets/logo.svg" alt="" width="52" height="52">
+  <aside id="register" aria-label="Register of sites">
+    <header class="brand">
+      <img src="assets/mark.svg" alt="" width="44" height="44">
       <div>
         <h1>Vestigia Mundi</h1>
-        <p>Patrimonio de la humanidad en peligro</p>
+        <p>An atlas of world heritage in danger</p>
       </div>
     </header>
 
-    <section class="cifras" id="cifras"></section>
+    <dl class="tally" id="tally"></dl>
 
-    <div class="filtros">
-      <input id="buscar" type="search" placeholder="Buscar un lugar o un país…" autocomplete="off">
-      <div class="chips" id="f-estado"></div>
-      <div class="chips" id="f-region"></div>
-      <div class="chips pequenos" id="f-amenaza"></div>
+    <div class="controls">
+      <label class="search">
+        <span class="visually-hidden">Search</span>
+        <input id="search" type="search" placeholder="Search a site or a country" autocomplete="off" spellcheck="false">
+        <kbd>/</kbd>
+      </label>
+      <div class="statuses" id="statuses" role="group" aria-label="Status"></div>
+      <div class="tabs" id="regions" role="tablist" aria-label="Region"></div>
+      <div class="threats" id="threats" role="group" aria-label="Threats"></div>
     </div>
 
-    <ul id="lista" class="lista"></ul>
+    <ol id="list" class="list"></ol>
 
-    <footer class="pie">
-      Datos: <a href="https://whc.unesco.org/en/danger/" target="_blank" rel="noopener">UNESCO</a> ·
-      Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> ·
-      <span id="actualizado"></span>
+    <footer class="colophon">
+      <span>Data <a href="https://whc.unesco.org/en/danger/" target="_blank" rel="noopener">UNESCO</a></span>
+      <span>Photos <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+      <span id="reviewed"></span>
     </footer>
   </aside>
 
-  <main id="mapa" aria-label="Mapa"></main>
+  <main id="map" aria-label="Map"></main>
 
-  <section id="tiempo" aria-label="Línea del tiempo">
-    <button id="play" title="Reproducir">▶</button>
-    <div class="eje">
-      <svg id="barras" preserveAspectRatio="none"></svg>
-      <input id="anio" type="range" min="1979" max="2026" value="2026">
+  <div class="hud" aria-hidden="true">
+    <span class="hud-tl">Vestigia · Mvndi — Phase I · Europe · Mediterranean · Middle East</span>
+    <span class="hud-tr" id="cursor">—</span>
+  </div>
+
+  <section id="timeline" aria-label="Timeline">
+    <button id="play" aria-label="Play the timeline"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg></button>
+    <div class="track">
+      <svg id="bars" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input id="year" type="range" min="1979" max="2026" value="2026" aria-label="Year">
+      <div class="ticks"><span>1979</span><span>1990</span><span>2000</span><span>2010</span><span>2020</span></div>
     </div>
-    <output id="anio-txt">2026</output>
+    <output id="year-label">2026</output>
   </section>
 
-  <article id="ficha" hidden>
-    <button class="cerrar" id="cerrar" aria-label="Cerrar">×</button>
-    <div class="foto" id="ficha-foto"></div>
-    <div class="cuerpo" id="ficha-cuerpo"></div>
+  <article id="dossier" hidden aria-live="polite">
+    <button class="close" id="close" aria-label="Close">
+      <svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg>
+    </button>
+    <figure class="photo" id="photo"></figure>
+    <div class="body" id="dossier-body"></div>
   </article>
 
-  <button id="abrir-panel" aria-label="Lista de sitios">☰</button>
+  <button id="menu" aria-label="Show the register">
+    <svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+  </button>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/app.js"></script>
