@@ -1450,6 +1450,283 @@
       "wiki": "Arabian Oryx Sanctuary",
       "kind": "natural",
       "summary": "The first site ever removed from the World Heritage List. Oman cut the sanctuary by 90% to open it to oil prospecting, after poaching had brought the oryx down to four breeding pairs."
+    },
+    {
+      "id": "omari-mosque",
+      "name": "Great Omari Mosque",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.504,
+      "lon": 34.464,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Great Mosque of Gaza",
+      "kind": "cultural",
+      "summary": "The oldest and largest mosque in Gaza, built over a Crusader church. Israeli airstrikes reduced most of it to rubble in December 2023; only part of the minaret was left standing."
+    },
+    {
+      "id": "saint-porphyrius",
+      "name": "Church of Saint Porphyrius",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.503,
+      "lon": 34.466,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Church of Saint Porphyrius",
+      "kind": "cultural",
+      "summary": "One of the oldest churches still in use in the world, dating to the 5th century. An Israeli strike in October 2023 hit a building in its compound where families were sheltering, killing at least 18 people."
+    },
+    {
+      "id": "pashas-palace",
+      "name": "Pasha's Palace (Qasr al-Basha)",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.503,
+      "lon": 34.462,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Qasr al-Basha",
+      "kind": "cultural",
+      "summary": "A Mamluk palace in Gaza's old city, later a museum of the city's antiquities. Largely destroyed in the war on Gaza; much of its collection is missing."
+    },
+    {
+      "id": "al-nuri",
+      "name": "Great Mosque of al-Nuri",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.343,
+      "lon": 43.131,
+      "damaged": 2017,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Great Mosque of al-Nuri (Mosul)",
+      "kind": "cultural",
+      "summary": "The 12th-century mosque where ISIS proclaimed its caliphate in 2014. The group blew it up, with its leaning al-Hadba minaret, as it lost Mosul in 2017. UNESCO's Revive the Spirit of Mosul programme has been rebuilding it."
+    },
+    {
+      "id": "nimrud",
+      "name": "Nimrud",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.098,
+      "lon": 43.329,
+      "damaged": 2015,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Nimrud",
+      "kind": "cultural",
+      "summary": "A capital of the Assyrian Empire, famous for its winged bull guardians and palace reliefs. ISIS bulldozed and blew up the ruins in 2015. It is on Iraq's tentative list for World Heritage."
+    },
+    {
+      "id": "nineveh",
+      "name": "Nineveh",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.36,
+      "lon": 43.152,
+      "damaged": 2015,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Nineveh",
+      "kind": "cultural",
+      "summary": "The last great capital of Assyria, on the edge of Mosul. ISIS destroyed the reconstructed Mashki and Adad gates and damaged the walls in 2015 and 2016."
+    },
+    {
+      "id": "mosul-museum",
+      "name": "Mosul Museum",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.334,
+      "lon": 43.134,
+      "damaged": 2015,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Mosul Museum",
+      "kind": "cultural",
+      "summary": "Iraq's second museum after Baghdad. In 2015 ISIS filmed itself smashing Assyrian and Hatrene statues in its galleries; it reopened after restoration work."
+    },
+    {
+      "id": "nabi-yunus",
+      "name": "Mosque of the Prophet Yunus",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.351,
+      "lon": 43.16,
+      "damaged": 2014,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Mosque of the Prophet Yunus",
+      "kind": "cultural",
+      "summary": "A shrine revered as the tomb of Jonah, on a mound of ancient Nineveh. ISIS blew it up in 2014 and dug tunnels under it to loot an Assyrian palace."
+    },
+    {
+      "id": "mar-elian",
+      "name": "Monastery of Mar Elian",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 34.229,
+      "lon": 37.24,
+      "damaged": 2015,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Al-Qaryatayn",
+      "kind": "cultural",
+      "summary": "A 5th-century monastery at al-Qaryatayn, a place of pilgrimage for Christians and Muslims. ISIS bulldozed it in 2015 and abducted its prior, Father Jacques Mourad, who later escaped."
+    },
+    {
+      "id": "ain-dara",
+      "name": "Temple of Ain Dara",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 36.459,
+      "lon": 36.865,
+      "damaged": 2018,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Ain Dara (archaeological site)",
+      "kind": "cultural",
+      "summary": "An Iron Age temple known for the giant footprints carved into its threshold and its basalt lions. Turkish airstrikes during the offensive on Afrin in 2018 destroyed much of it."
+    },
+    {
+      "id": "habib-neccar",
+      "name": "Habib-i Neccar Mosque",
+      "country": "Turkey",
+      "region": "mediterranean",
+      "lat": 36.206,
+      "lon": 36.16,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "climate"
+      ],
+      "wiki": "Habib-i Neccar Mosque",
+      "kind": "cultural",
+      "summary": "Considered one of the first mosques in Anatolia, in the old city of Antakya, ancient Antioch. It collapsed in the earthquake of February 2023 that devastated the city."
+    },
+    {
+      "id": "tinmel",
+      "name": "Tinmel Mosque",
+      "country": "Morocco",
+      "region": "mediterranean",
+      "lat": 30.983,
+      "lon": -8.229,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "climate"
+      ],
+      "wiki": "Tinmel Mosque",
+      "kind": "cultural",
+      "summary": "The 12th-century mosque of the Almohads in the High Atlas, birthplace of their empire. The Al Haouz earthquake of September 2023 brought down much of it; it is being rebuilt."
+    },
+    {
+      "id": "mariupol-theatre",
+      "name": "Mariupol Drama Theatre",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 47.096,
+      "lon": 37.549,
+      "damaged": 2022,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Donetsk Academic Regional Drama Theatre",
+      "kind": "cultural",
+      "summary": "A neoclassical theatre from 1960 that became a shelter in the siege of Mariupol. A Russian airstrike destroyed it on 16 March 2022, though the word CHILDREN was painted on the ground outside."
+    },
+    {
+      "id": "derzhprom",
+      "name": "Derzhprom",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 50.006,
+      "lon": 36.229,
+      "damaged": 2022,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Derzhprom",
+      "kind": "cultural",
+      "summary": "Kharkiv's constructivist landmark, one of the first skyscrapers in the Soviet Union and on Ukraine's tentative list. Russian shelling damaged its facades and blew out its windows in 2022."
+    },
+    {
+      "id": "sviatohirsk",
+      "name": "Sviatohirsk Lavra",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 49.031,
+      "lon": 37.566,
+      "damaged": 2022,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Sviatohirsk Lavra",
+      "kind": "cultural",
+      "summary": "A cave monastery on the chalk cliffs above the Donets river. Its wooden All Saints Skete burned down under shelling in 2022."
+    },
+    {
+      "id": "sudan-museum",
+      "name": "National Museum of Sudan",
+      "country": "Sudan",
+      "region": "africa",
+      "lat": 15.609,
+      "lon": 32.52,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "National Museum of Sudan",
+      "kind": "cultural",
+      "summary": "Home of Nubian and Kushite treasures, including temples saved from Lake Nasser. Taken over by the Rapid Support Forces in the war that began in 2023; much of its collection was looted."
+    },
+    {
+      "id": "brazil-museum",
+      "name": "National Museum of Brazil",
+      "country": "Brazil",
+      "region": "americas",
+      "lat": -22.906,
+      "lon": -43.226,
+      "damaged": 2018,
+      "status": "damaged",
+      "threats": [
+        "neglect"
+      ],
+      "wiki": "2018 National Museum of Brazil fire",
+      "kind": "cultural",
+      "summary": "Latin America's largest natural history collection, in a former imperial palace. A fire in 2018, after years of underfunding, destroyed most of its 20 million objects, including the oldest human remains found in Brazil."
     }
   ]
 }
