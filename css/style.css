@@ -56,7 +56,7 @@ svg { display: block; }
 .status:not(.on) .glyph { opacity: .3; }
 .status .n { margin-left: auto; font: 12px var(--mono); color: var(--dust); }
 
-.tabs { display: flex; gap: 18px; border-bottom: 1px solid var(--rule); }
+.tabs { display: flex; flex-wrap: wrap; column-gap: 16px; border-bottom: 1px solid var(--rule); }
 .tab { border: 0; background: none; padding: 6px 0 8px; margin-bottom: -1px; font-size: 13px; color: var(--dust);
   border-bottom: 1px solid transparent; }
 .tab[aria-selected="true"] { color: var(--bone); border-color: var(--ochre); }
