@@ -10,6 +10,7 @@
   --watched: #e39a35;
   --recovered: #6fae9c;
   --delisted: #8a8378;
+  --damaged: #d97757;
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -33,11 +34,11 @@ svg { display: block; }
 .brand h1 { margin: 0; font: 600 27px/1 var(--serif); letter-spacing: .01em; }
 .brand p { margin: 5px 0 0; font: italic 500 15px var(--serif); color: var(--dust); }
 
-.tally { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; border-block: 1px solid var(--rule); }
-.tally div { padding: 12px 0 10px 18px; border-left: 1px solid var(--rule); }
+.tally { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0; border-block: 1px solid var(--rule); }
+.tally div { padding: 12px 0 10px 14px; border-left: 1px solid var(--rule); }
 .tally div:first-child { border-left: 0; }
-.tally dd { margin: 0; font: 600 30px/1 var(--serif); }
-.tally dt { margin-top: 6px; font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--dust);
+.tally dd { margin: 0; font: 600 28px/1 var(--serif); }
+.tally dt { margin-top: 6px; font-size: 8.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--dust);
   display: flex; align-items: center; gap: 6px; }
 
 .controls { padding: 16px 24px 12px; border-bottom: 1px solid var(--rule); display: grid; gap: 12px; }
@@ -49,7 +50,7 @@ svg { display: block; }
 .search kbd { position: absolute; right: 0; top: 8px; font-size: 11px; color: var(--dust); border: 1px solid var(--rule);
   border-radius: 3px; padding: 0 5px; }
 
-.statuses { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+.statuses { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; gap: 4px 12px; }
 .status { display: flex; align-items: center; gap: 9px; padding: 3px 0; border: 0; background: none; text-align: left;
   color: var(--dust); font-size: 13px; }
 .status.on { color: var(--bone); }
@@ -91,6 +92,8 @@ svg { display: block; }
 .glyph.in-danger { background: var(--danger); transform: rotate(45deg) scale(.85); }
 .glyph.watched { border: 1.5px solid var(--watched); transform: rotate(45deg) scale(.85); }
 .glyph.recovered { border: 1.5px solid var(--recovered); border-radius: 50%; }
+.glyph.damaged { background: var(--damaged); clip-path: polygon(50% 4%, 100% 92%, 0 92%); }
+.marker .glyph.damaged { box-shadow: none; width: 13px; height: 13px; }
 .glyph.heritage { width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: var(--bone); opacity: .7; }
 .layer { display: flex; align-items: center; gap: 9px; border: 0; background: none; padding: 2px 0; font-size: 13px; color: var(--dust); text-align: left; }
 .layer .n { margin-left: auto; font: 12px var(--mono); }
@@ -184,7 +187,7 @@ body.reading #timeline { right: 444px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; }
 .tags span { border: 1px solid var(--rule); padding: 2px 8px; font: 10.5px var(--mono); letter-spacing: .06em;
   text-transform: uppercase; color: var(--dust); }
-.links { display: grid; grid-template-columns: 1fr 1fr 1fr; border: 1px solid var(--rule); }
+.links { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--rule); }
 .links a, .links button { padding: 11px 6px; text-align: center; text-decoration: none; font: 12px var(--sans);
   border: 0; border-left: 1px solid var(--rule); background: none; }
 .links > :first-child { border-left: 0; }

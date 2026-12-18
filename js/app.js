@@ -8,6 +8,7 @@ const STATUSES = {
   watched: 'Under watch',
   recovered: 'Recovered',
   delisted: 'Delisted',
+  damaged: 'Damaged, unlisted',
 };
 const REGIONS = {
   all: 'All', europe: 'Europe', mediterranean: 'Mediterranean', 'middle-east': 'Middle East',
@@ -41,8 +42,9 @@ const markers = new Map();
 
 // A site's status in a given year, or null if it was not on any list yet.
 function statusIn(site, year) {
-  const start = site.endangered ?? site.watched ?? site.removed;
+  const start = site.endangered ?? site.watched ?? site.damaged ?? site.removed;
   if (year < start) return null;
+  if (site.status === 'damaged') return 'damaged';
   if (site.removed && year >= site.removed) return site.status;
   return site.status === 'watched' ? 'watched' : 'in-danger';
 }
@@ -123,7 +125,7 @@ function drawTally() {
   const n = Object.fromEntries(Object.keys(STATUSES).map((k) => [k, 0]));
   for (const s of sites) { const st = statusIn(s, state.year); if (st) n[st]++; }
   $('#tally').innerHTML = Object.entries(STATUSES).map(([k, label]) =>
-    `<div><dd>${n[k]}</dd><dt>${glyph(k)}${{ 'in-danger': 'Danger', watched: 'Watch' }[k] ?? label}</dt></div>`).join('');
+    `<div><dd>${n[k]}</dd><dt>${glyph(k)}${{ 'in-danger': 'Danger', watched: 'Watch', damaged: 'Damaged' }[k] ?? label}</dt></div>`).join('');
   return n;
 }
 
@@ -142,7 +144,7 @@ $('#statuses').addEventListener('click', (e) => { const b = e.target.closest('[d
 $('#threats').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) { toggle(state.threats, b.dataset.k); render(); } });
 $('#regions').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) { state.region = b.dataset.k; render(); } });
 
-const ORDER = { 'in-danger': 0, watched: 1, delisted: 2, recovered: 3 };
+const ORDER = { 'in-danger': 0, damaged: 1, watched: 2, delisted: 3, recovered: 4 };
 
 function heritageMatches() {
   const q = fold(state.query.trim());
@@ -224,6 +226,7 @@ $('#play').addEventListener('click', () => {
 /* ---------------- Dossier ---------------- */
 
 function lifeline(s) {
+  if (s.status === 'damaged') return '';
   const span = THIS_YEAR - s.inscribed || 1;
   const x = (y) => ((y - s.inscribed) / span) * 100;
   const from = s.endangered ?? s.watched ?? s.removed;
@@ -247,13 +250,16 @@ function open(id, { fly = false } = {}) {
   state.selected = id;
   history.replaceState(null, '', `${location.search}#${id}`);
   const status = s.status;
-  const facts = [
+  const facts = s.status === 'damaged' ? [
+    ['World Heritage', 'Not inscribed'],
+    ['Damaged', s.damaged],
+  ] : [
     ['Inscribed', s.inscribed],
     s.endangered ? ['On danger list', s.endangered] : s.watched ? ['Under watch since', s.watched] : ['On danger list', 'Never'],
     [s.status === 'delisted' ? 'Delisted' : s.removed ? 'Removed from list' : 'Years on list',
       s.removed ?? (s.endangered ? `${THIS_YEAR - s.endangered}` : '—')],
-    ['Coordinates', `${fmtCoord(s.lat, 'N', 'S')} ${fmtCoord(s.lon, 'E', 'W')}`],
   ];
+  facts.push(['Coordinates', `${fmtCoord(s.lat, 'N', 'S')} ${fmtCoord(s.lon, 'E', 'W')}`]);
   $('#dossier-body').innerHTML = `
     <div class="eyebrow">${glyph(status)}${STATUSES[status]} · ${s.kind === 'natural' ? 'Natural' : 'Cultural'} site · No. ${String(s.no).padStart(2, '0')}</div>
     <h2>${esc(s.name)}</h2>
@@ -263,7 +269,7 @@ function open(id, { fly = false } = {}) {
     <p class="summary">${esc(s.summary)}</p>
     <div class="tags">${s.threats.map((t) => `<span>${THREATS[t]}</span>`).join('')}</div>
     <div class="links">
-      <a href="${s.whc ? `https://whc.unesco.org/en/list/${s.whc}/` : 'https://whc.unesco.org/en/danger/'}" target="_blank" rel="noopener">UNESCO ↗</a>
+      ${s.whc ? `<a href="https://whc.unesco.org/en/list/${s.whc}/" target="_blank" rel="noopener">UNESCO ↗</a>` : ''}
       <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.wiki.replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikipedia ↗</a>
       <button id="copy">Copy link</button>
     </div>`;
