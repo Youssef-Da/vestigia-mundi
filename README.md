@@ -26,7 +26,7 @@
 
 **Vestigia Mundi** (Latin for "traces of the world") maps the places UNESCO considers at risk of losing what made them World Heritage in the first place: cities shelled in civil wars, temples blown up on camera, rock art chipped off for collectors, historic centres crowded by towers. It also keeps the other side of the story: the sites that were restored and left the list, and the two that were stripped of their status altogether.
 
-It covers **78 sites in more than 40 countries**, cultural and natural: 52 in danger today, 21 that recovered, 2 under watch and the 3 that were delisted. Armed conflict is a threat at 35 of the 52.
+It covers **95 sites in more than 40 countries**, cultural and natural: 52 in danger today, 21 that recovered, 2 under watch, the 3 that were delisted, and 17 places wrecked outside the official list, from the Great Omari Mosque in Gaza to the theatre of Mariupol. Armed conflict is a threat at 35 of the 52. Behind them, the rest of the World Heritage List shows as a field of fine dots.
 
 <table>
   <tr>
@@ -78,16 +78,17 @@ Each site is drawn with a different shape, so the map still reads without colour
 | <img src="docs/img/glyph-watched.svg" width="14" alt=""> | **Under watch** | UNESCO's advisers asked for it to be listed, but the Committee has not done so (Venice). |
 | <img src="docs/img/glyph-recovered.svg" width="14" alt=""> | **Recovered** | Was on the list and came off after conservation work (Dubrovnik, Bam, Bethlehem…). |
 | <img src="docs/img/glyph-delisted.svg" width="14" alt=""> | **Delisted** | Lost World Heritage status for good (Oman's oryx sanctuary in 2007, Dresden in 2009, Liverpool in 2021). |
+| <img src="docs/img/glyph-damaged.svg" width="14" alt=""> | **Damaged, unlisted** | Destroyed or badly damaged, but not on the danger list because it was never inscribed (Nimrud, the al-Nuri Mosque, the National Museum of Sudan…). |
 | <img src="docs/img/glyph-heritage.svg" width="14" alt=""> | **World Heritage** | Every other site on the list, about 1,100 of them, as a fine dot. They can be hidden, and searching finds them too. |
 
 Filters narrow the map by status, region and threat: armed conflict, looting, poaching, mining, oil and dams, development, climate and disaster, neglect and tourism. Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to close a dossier. Every dossier has its own address (`#palmyra`, `#odesa`) and the timeline can be linked to a year (`?year=2005`).
 
 ## The sites
 
-The atlas holds every site on the List of World Heritage in Danger, plus the ones that came off it and the three that lost their status. Each name links to its UNESCO record.
+The atlas holds every site on the List of World Heritage in Danger, the ones that came off it, the three that lost their status, and heritage destroyed or damaged outside the list. Each name links to its UNESCO record, or to Wikipedia for sites that were never inscribed.
 
 <details>
-<summary><b>Europe</b> · 8 sites</summary>
+<summary><b>Europe</b> · 11 sites</summary>
 
 | Site | Country | Type | Status | Years |
 |---|---|---|---|---|
@@ -96,6 +97,9 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra](https://whc.unesco.org/en/list/527/) | Ukraine | Cultural | In danger | since 2023 |
 | [L'viv: the Ensemble of the Historic Centre](https://whc.unesco.org/en/list/865/) | Ukraine | Cultural | In danger | since 2023 |
 | [The Historic Centre of Odesa](https://whc.unesco.org/en/list/1703/) | Ukraine | Cultural | In danger | since 2023 |
+| [Derzhprom](https://en.wikipedia.org/wiki/Derzhprom) | Ukraine | Cultural | Damaged, unlisted | damaged 2022 |
+| [Mariupol Drama Theatre](https://en.wikipedia.org/wiki/Donetsk_Academic_Regional_Drama_Theatre) | Ukraine | Cultural | Damaged, unlisted | damaged 2022 |
+| [Sviatohirsk Lavra](https://en.wikipedia.org/wiki/Sviatohirsk_Lavra) | Ukraine | Cultural | Damaged, unlisted | damaged 2022 |
 | [Dresden Elbe Valley](https://whc.unesco.org/en/list/1156/) | Germany | Cultural | Delisted | 2006–2009 |
 | [Liverpool – Maritime Mercantile City](https://whc.unesco.org/en/list/1150/) | United Kingdom | Cultural | Delisted | 2012–2021 |
 | [Cologne Cathedral](https://whc.unesco.org/en/list/292/) | Germany | Cultural | Recovered | 2004–2006 |
@@ -103,7 +107,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 </details>
 
 <details>
-<summary><b>Mediterranean</b> · 10 sites</summary>
+<summary><b>Mediterranean</b> · 12 sites</summary>
 
 | Site | Country | Type | Status | Years |
 |---|---|---|---|---|
@@ -111,6 +115,8 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Archaeological Site of Leptis Magna](https://whc.unesco.org/en/list/183/) | Libya | Cultural | In danger | since 2016 |
 | [Archaeological Site of Sabratha](https://whc.unesco.org/en/list/184/) | Libya | Cultural | In danger | since 2016 |
 | [Rock-Art Sites of Tadrart Acacus](https://whc.unesco.org/en/list/287/) | Libya | Cultural | In danger | since 2016 |
+| [Tinmel Mosque](https://en.wikipedia.org/wiki/Tinmel_Mosque) | Morocco | Cultural | Damaged, unlisted | damaged 2023 |
+| [Habib-i Neccar Mosque](https://en.wikipedia.org/wiki/Habib-i_Neccar_Mosque) | Turkey | Cultural | Damaged, unlisted | damaged 2023 |
 | [Venice and its Lagoon](https://whc.unesco.org/en/list/394/) | Italy | Cultural | Under watch | since 2021 |
 | [Butrint](https://whc.unesco.org/en/list/570/) | Albania | Cultural | Recovered | 1997–2005 |
 | [Old City of Dubrovnik](https://whc.unesco.org/en/list/95/) | Croatia | Cultural | Recovered | 1991–1998 |
@@ -121,7 +127,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 </details>
 
 <details>
-<summary><b>Middle East</b> · 21 sites</summary>
+<summary><b>Middle East</b> · 31 sites</summary>
 
 | Site | Country | Type | Status | Years |
 |---|---|---|---|---|
@@ -131,7 +137,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Rachid Karami International Fair, Tripoli](https://whc.unesco.org/en/list/1702/) | Lebanon | Cultural | In danger | since 2023 |
 | [Battir: Land of Olives and Vines](https://whc.unesco.org/en/list/1492/) | Palestine | Cultural | In danger | since 2014 |
 | [Hebron/Al-Khalil Old Town](https://whc.unesco.org/en/list/1565/) | Palestine | Cultural | In danger | since 2017 |
-| [Saint Hilarion Monastery (Tell Umm Amer)](https://whc.unesco.org/en/danger/) | Palestine (Gaza) | Cultural | In danger | since 2024 |
+| [Saint Hilarion Monastery (Tell Umm Amer)](https://en.wikipedia.org/wiki/Saint_Hilarion_Monastery) | Palestine (Gaza) | Cultural | In danger | since 2024 |
 | [Old City of Jerusalem and its Walls](https://whc.unesco.org/en/list/148/) | Palestine (occupied East Jerusalem) | Cultural | In danger | since 1982 |
 | [Ancient City of Aleppo](https://whc.unesco.org/en/list/21/) | Syria | Cultural | In danger | since 2013 |
 | [Ancient City of Bosra](https://whc.unesco.org/en/list/22/) | Syria | Cultural | In danger | since 2013 |
@@ -143,6 +149,16 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/) | Yemen | Cultural | In danger | since 2023 |
 | [Old City of Sana'a](https://whc.unesco.org/en/list/385/) | Yemen | Cultural | In danger | since 2015 |
 | [Old Walled City of Shibam](https://whc.unesco.org/en/list/192/) | Yemen | Cultural | In danger | since 2015 |
+| [Great Mosque of al-Nuri](https://en.wikipedia.org/wiki/Great_Mosque_of_al-Nuri_(Mosul)) | Iraq | Cultural | Damaged, unlisted | damaged 2017 |
+| [Mosque of the Prophet Yunus](https://en.wikipedia.org/wiki/Mosque_of_the_Prophet_Yunus) | Iraq | Cultural | Damaged, unlisted | damaged 2014 |
+| [Mosul Museum](https://en.wikipedia.org/wiki/Mosul_Museum) | Iraq | Cultural | Damaged, unlisted | damaged 2015 |
+| [Nimrud](https://en.wikipedia.org/wiki/Nimrud) | Iraq | Cultural | Damaged, unlisted | damaged 2015 |
+| [Nineveh](https://en.wikipedia.org/wiki/Nineveh) | Iraq | Cultural | Damaged, unlisted | damaged 2015 |
+| [Church of Saint Porphyrius](https://en.wikipedia.org/wiki/Church_of_Saint_Porphyrius) | Palestine (Gaza) | Cultural | Damaged, unlisted | damaged 2023 |
+| [Great Omari Mosque](https://en.wikipedia.org/wiki/Great_Mosque_of_Gaza) | Palestine (Gaza) | Cultural | Damaged, unlisted | damaged 2023 |
+| [Pasha's Palace (Qasr al-Basha)](https://en.wikipedia.org/wiki/Qasr_al-Basha) | Palestine (Gaza) | Cultural | Damaged, unlisted | damaged 2023 |
+| [Monastery of Mar Elian](https://en.wikipedia.org/wiki/Al-Qaryatayn) | Syria | Cultural | Damaged, unlisted | damaged 2015 |
+| [Temple of Ain Dara](https://en.wikipedia.org/wiki/Ain_Dara_(archaeological_site)) | Syria | Cultural | Damaged, unlisted | damaged 2018 |
 | [Arabian Oryx Sanctuary](https://whc.unesco.org/en/list/654/) | Oman | Natural | Delisted | delisted 2007 |
 | [Bam and its Cultural Landscape](https://whc.unesco.org/en/list/1208/) | Iran | Cultural | Recovered | 2004–2013 |
 | [Birthplace of Jesus, Bethlehem](https://whc.unesco.org/en/list/1433/) | Palestine | Cultural | Recovered | 2012–2019 |
@@ -150,7 +166,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 </details>
 
 <details>
-<summary><b>Africa</b> · 18 sites</summary>
+<summary><b>Africa</b> · 19 sites</summary>
 
 | Site | Country | Type | Status | Years |
 |---|---|---|---|---|
@@ -166,6 +182,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Tomb of Askia](https://whc.unesco.org/en/list/1139/) | Mali | Cultural | In danger | since 2012 |
 | [Aïr and Ténéré Natural Reserves](https://whc.unesco.org/en/list/573/) | Niger | Natural | In danger | since 1992 |
 | [Selous Game Reserve](https://whc.unesco.org/en/list/199/) | Tanzania | Natural | In danger | since 2014 |
+| [National Museum of Sudan](https://en.wikipedia.org/wiki/National_Museum_of_Sudan) | Sudan | Cultural | Damaged, unlisted | damaged 2023 |
 | [Comoé National Park](https://whc.unesco.org/en/list/227/) | Côte d'Ivoire | Natural | Recovered | 2003–2017 |
 | [Salonga National Park](https://whc.unesco.org/en/list/280/) | DR Congo | Natural | Recovered | 1999–2021 |
 | [Simien National Park](https://whc.unesco.org/en/list/9/) | Ethiopia | Natural | Recovered | 1996–2017 |
@@ -194,7 +211,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 </details>
 
 <details>
-<summary><b>Americas</b> · 11 sites</summary>
+<summary><b>Americas</b> · 12 sites</summary>
 
 | Site | Country | Type | Status | Years |
 |---|---|---|---|---|
@@ -205,6 +222,7 @@ The atlas holds every site on the List of World Heritage in Danger, plus the one
 | [Chan Chan Archaeological Zone](https://whc.unesco.org/en/list/366/) | Peru | Cultural | In danger | since 1986 |
 | [Everglades National Park](https://whc.unesco.org/en/list/76/) | United States | Natural | In danger | since 2010 |
 | [Coro and its Port](https://whc.unesco.org/en/list/658/) | Venezuela | Cultural | In danger | since 2005 |
+| [National Museum of Brazil](https://en.wikipedia.org/wiki/2018_National_Museum_of_Brazil_fire) | Brazil | Cultural | Damaged, unlisted | damaged 2018 |
 | [Belize Barrier Reef Reserve System](https://whc.unesco.org/en/list/764/) | Belize | Natural | Recovered | 2009–2018 |
 | [Humberstone and Santa Laura Saltpeter Works](https://whc.unesco.org/en/list/1178/) | Chile | Cultural | Recovered | 2005–2019 |
 | [Los Katíos National Park](https://whc.unesco.org/en/list/711/) | Colombia | Natural | Recovered | 2009–2015 |
@@ -281,7 +299,9 @@ The list was last checked on **18 December 2026** against UNESCO's records. The 
 
 - [x] Europe, the Mediterranean and the Middle East
 - [x] Africa, Asia and the Pacific, and the Americas
-- [ ] Heritage damaged outside the official list: museums, mosques, churches and libraries in war zones
+- [x] Heritage damaged outside the official list
+- [x] The whole World Heritage List as a background layer
+- [ ] More damaged heritage: Gaza's libraries and archives, Sudan, Yemen and Lebanon
 - [ ] Before-and-after comparisons from satellite imagery
 - [ ] Spanish and Catalan versions
 
