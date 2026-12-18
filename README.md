@@ -77,7 +77,8 @@ Each site is drawn with a different shape, so the map still reads without colour
 | <img src="docs/img/glyph-in-danger.svg" width="14" alt=""> | **In danger** | On UNESCO's List of World Heritage in Danger today. |
 | <img src="docs/img/glyph-watched.svg" width="14" alt=""> | **Under watch** | UNESCO's advisers asked for it to be listed, but the Committee has not done so (Venice). |
 | <img src="docs/img/glyph-recovered.svg" width="14" alt=""> | **Recovered** | Was on the list and came off after conservation work (Dubrovnik, Bam, Bethlehem…). |
-| <img src="docs/img/glyph-delisted.svg" width="14" alt=""> | **Delisted** | Lost World Heritage status for good (Dresden in 2009, Liverpool in 2021). |
+| <img src="docs/img/glyph-delisted.svg" width="14" alt=""> | **Delisted** | Lost World Heritage status for good (Oman's oryx sanctuary in 2007, Dresden in 2009, Liverpool in 2021). |
+| <img src="docs/img/glyph-heritage.svg" width="14" alt=""> | **World Heritage** | Every other site on the list, about 1,100 of them, as a fine dot. They can be hidden, and searching finds them too. |
 
 Filters narrow the map by status, region and threat: armed conflict, looting, poaching, mining, oil and dams, development, climate and disaster, neglect and tourism. Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to close a dossier. Every dossier has its own address (`#palmyra`, `#odesa`) and the timeline can be linked to a year (`?year=2005`).
 
@@ -220,15 +221,18 @@ vestigia-mundi/
 ├── index.html
 ├── css/style.css          # layout and the archival look
 ├── js/app.js              # map, filters, timeline and dossiers
-├── data/sites.json        # one entry per site
+├── data/sites.json        # the sites in danger, written by hand
+├── data/heritage.json     # every other World Heritage site, generated
 ├── assets/mark.svg        # the mark, also used as favicon
 ├── docs/img/              # README images
+├── tools/heritage/        # builds heritage.json from Wikidata
 └── tools/banner/          # source of the README banner
 ```
 
 - **Map:** [Leaflet](https://leafletjs.com) over Esri World Imagery, toned down with a CSS filter so the markers carry the colour.
 - **Photos:** the lead image of each Wikipedia article, asked for in **a single request** for all sites and cached in the browser for a week. Author and licence come from the Commons API when a dossier opens.
-- **Data:** written by hand from UNESCO's [danger list](https://whc.unesco.org/en/danger/) and the decisions of the World Heritage Committee. Each site links to its official UNESCO record.
+- **The rest of the list:** `tools/heritage/build.py` asks Wikidata for every item with a UNESCO World Heritage number (P757), keeps one point per site and writes `data/heritage.json`. Wikidata is used because UNESCO's own feed sits behind a bot challenge.
+- **Data:** the sites in danger are written by hand from UNESCO's [danger list](https://whc.unesco.org/en/danger/) and the decisions of the World Heritage Committee. Each site links to its official UNESCO record.
 
 ### Run it locally
 
