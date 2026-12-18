@@ -55,6 +55,7 @@ function filtered() {
 
 const map = L.map('map', { zoomControl: true, minZoom: 3, maxZoom: 15, worldCopyJump: true, attributionControl: true })
   .setView([38, 26], 4);
+map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
   attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
   maxZoom: 15,
@@ -158,6 +159,11 @@ function setYear(y) {
   $('#year').value = state.year;
   render();
 }
+function drawTicks() {
+  const pos = (y) => ((y - FIRST_YEAR) / (THIS_YEAR - FIRST_YEAR)) * 100;
+  $('#ticks').innerHTML = [FIRST_YEAR, 1990, 2000, 2010, THIS_YEAR].map((y) => `<span style="left:${pos(y)}%">${y}</span>`).join('');
+}
+
 $('#year').addEventListener('input', (e) => setYear(+e.target.value));
 
 let timer = null;
@@ -327,6 +333,7 @@ function render() {
   $('#reviewed').textContent = `Reviewed ${new Date(data.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
   const y = +new URLSearchParams(location.search).get('year');
   if (y) { state.year = Math.min(THIS_YEAR, Math.max(FIRST_YEAR, y)); $('#year').value = state.year; }
+  drawTicks();
   render();
   map.fitBounds(sites.map((s) => [s.lat, s.lon]), { paddingTopLeft: [40, 60], paddingBottomRight: [40, 120] });
   try { await loadPhotos(); } catch (e) { console.warn('Photos unavailable', e); }
