@@ -9,10 +9,14 @@ const STATUSES = {
   recovered: 'Recovered',
   delisted: 'Delisted',
 };
-const REGIONS = { all: 'All', europe: 'Europe', mediterranean: 'Mediterranean', 'middle-east': 'Middle East' };
+const REGIONS = {
+  all: 'All', europe: 'Europe', mediterranean: 'Mediterranean', 'middle-east': 'Middle East',
+  africa: 'Africa', 'asia-pacific': 'Asia & Pacific', americas: 'Americas',
+};
 const THREATS = {
   conflict: 'Armed conflict', looting: 'Looting', development: 'Development',
   climate: 'Climate & disaster', neglect: 'Neglect', tourism: 'Tourism',
+  poaching: 'Poaching', extraction: 'Mining, oil & dams',
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -34,7 +38,7 @@ const markers = new Map();
 
 // A site's status in a given year, or null if it was not on any list yet.
 function statusIn(site, year) {
-  const start = site.endangered ?? site.watched;
+  const start = site.endangered ?? site.watched ?? site.removed;
   if (year < start) return null;
   if (site.removed && year >= site.removed) return site.status;
   return site.status === 'watched' ? 'watched' : 'in-danger';
@@ -53,8 +57,8 @@ function filtered() {
 
 /* ---------------- Map ---------------- */
 
-const map = L.map('map', { zoomControl: true, minZoom: 3, maxZoom: 15, worldCopyJump: true, attributionControl: true })
-  .setView([38, 26], 4);
+const map = L.map('map', { zoomControl: true, minZoom: 2, maxZoom: 15, worldCopyJump: true, attributionControl: true })
+  .setView([20, 20], 2);
 map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
   attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
@@ -185,7 +189,7 @@ $('#play').addEventListener('click', () => {
 function lifeline(s) {
   const span = THIS_YEAR - s.inscribed || 1;
   const x = (y) => ((y - s.inscribed) / span) * 100;
-  const from = s.endangered ?? s.watched;
+  const from = s.endangered ?? s.watched ?? s.removed;
   const to = s.removed ?? THIS_YEAR;
   const color = { 'in-danger': 'var(--danger)', watched: 'var(--watched)', recovered: 'var(--danger)', delisted: 'var(--danger)' }[s.status];
   const after = s.status === 'recovered' ? `<rect x="${x(to)}%" y="11" width="${100 - x(to)}%" height="4" fill="var(--recovered)"/>` : '';
@@ -208,13 +212,13 @@ function open(id, { fly = false } = {}) {
   const status = s.status;
   const facts = [
     ['Inscribed', s.inscribed],
-    [s.endangered ? 'On danger list' : 'Under watch since', s.endangered ?? s.watched],
+    s.endangered ? ['On danger list', s.endangered] : s.watched ? ['Under watch since', s.watched] : ['On danger list', 'Never'],
     [s.status === 'delisted' ? 'Delisted' : s.removed ? 'Removed from list' : 'Years on list',
       s.removed ?? (s.endangered ? `${THIS_YEAR - s.endangered}` : '—')],
     ['Coordinates', `${fmtCoord(s.lat, 'N', 'S')} ${fmtCoord(s.lon, 'E', 'W')}`],
   ];
   $('#dossier-body').innerHTML = `
-    <div class="eyebrow">${glyph(status)}${STATUSES[status]} · No. ${String(s.no).padStart(2, '0')}</div>
+    <div class="eyebrow">${glyph(status)}${STATUSES[status]} · ${s.kind === 'natural' ? 'Natural' : 'Cultural'} site · No. ${String(s.no).padStart(2, '0')}</div>
     <h2>${esc(s.name)}</h2>
     <p class="country">${esc(s.country)}</p>
     <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
@@ -290,19 +294,23 @@ document.addEventListener('keydown', (e) => {
 
 /* ---------------- Photos ---------------- */
 
-// One request to Wikipedia for every lead image, cached for a week.
+// Lead images from Wikipedia, in as few requests as possible, cached for a week.
 async function loadPhotos() {
-  const KEY = 'vestigia:photos:v2';
+  const KEY = 'vestigia:photos:v3';
   try {
     const cached = JSON.parse(localStorage.getItem(KEY));
     if (cached && Date.now() - cached.t < 7 * 864e5) { photos = cached.photos; return; }
   } catch { /* ignore a broken cache */ }
-  const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', prop: 'pageimages', piprop: 'thumbnail|name',
-    pithumbsize: '960', redirects: '1', titles: sites.map((s) => s.wiki).join('|') });
-  const j = await (await fetch(`https://en.wikipedia.org/w/api.php?${q}`)).json();
+  // The API takes at most 50 titles per request.
   const alias = {};
-  for (const r of [...(j.query.normalized ?? []), ...(j.query.redirects ?? [])]) alias[r.from] = r.to;
-  const pages = Object.fromEntries(Object.values(j.query.pages).map((p) => [p.title, p]));
+  const pages = {};
+  for (let i = 0; i < sites.length; i += 50) {
+    const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', prop: 'pageimages', piprop: 'thumbnail|name',
+      pithumbsize: '960', pilimit: '50', redirects: '1', titles: sites.slice(i, i + 50).map((s) => s.wiki).join('|') });
+    const j = await (await fetch(`https://en.wikipedia.org/w/api.php?${q}`)).json();
+    for (const r of [...(j.query.normalized ?? []), ...(j.query.redirects ?? [])]) alias[r.from] = r.to;
+    for (const p of Object.values(j.query.pages)) pages[p.title] = p;
+  }
   for (const s of sites) {
     let t = s.wiki;
     while (alias[t]) t = alias[t];
