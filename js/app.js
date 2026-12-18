@@ -1,248 +1,336 @@
-// Vestigia Mundi: mapa del patrimonio en peligro
-const ESTADOS = {
-  'en-peligro': { nombre: 'En peligro', color: 'var(--peligro)' },
-  'vigilado':   { nombre: 'Vigilado', color: 'var(--vigilado)' },
-  'recuperado': { nombre: 'Recuperado', color: 'var(--recuperado)' },
-  'perdido':    { nombre: 'Perdido', color: 'var(--perdido)' },
-};
-const REGIONES = { todas: 'Todas', europa: 'Europa', mediterraneo: 'Mediterráneo', 'oriente-medio': 'Oriente Medio' };
-const AMENAZAS = {
-  conflicto: '⚔️ Conflicto', expolio: '⛏️ Expolio', urbanismo: '🏗️ Urbanismo',
-  clima: '🌊 Clima y desastres', abandono: '🕸️ Abandono', turismo: '🧳 Turismo',
-};
-const ANIO_MAX = 2026;
+'use strict';
 
-const $ = (s) => document.querySelector(s);
-const filtro = { estados: new Set(Object.keys(ESTADOS)), region: 'todas', amenazas: new Set(), texto: '', anio: ANIO_MAX };
-let sitios = [];
-let fotos = {};
-let seleccionado = null;
-const marcadores = {};
+const FIRST_YEAR = 1979;
+const THIS_YEAR = 2026;
 
-// Estado de un sitio en un año concreto (null si aún no estaba en la lista)
-function estadoEn(s, anio) {
-  const desde = s.peligro ?? s.desde;
-  if (anio < desde) return null;
-  if (s.retirado && anio >= s.retirado) return s.estado;
-  return s.estado === 'vigilado' ? 'vigilado' : 'en-peligro';
+const STATUSES = {
+  'in-danger': 'In danger',
+  watched: 'Under watch',
+  recovered: 'Recovered',
+  delisted: 'Delisted',
+};
+const REGIONS = { all: 'All', europe: 'Europe', mediterranean: 'Mediterranean', 'middle-east': 'Middle East' };
+const THREATS = {
+  conflict: 'Armed conflict', looting: 'Looting', development: 'Development',
+  climate: 'Climate & disaster', neglect: 'Neglect', tourism: 'Tourism',
+};
+
+const $ = (sel) => document.querySelector(sel);
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const fold = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const glyph = (status) => `<i class="glyph ${status}"></i>`;
+
+const state = {
+  statuses: new Set(Object.keys(STATUSES)),
+  region: 'all',
+  threats: new Set(),
+  query: '',
+  year: THIS_YEAR,
+  selected: null,
+};
+let sites = [];
+let photos = {};
+const markers = new Map();
+
+// A site's status in a given year, or null if it was not on any list yet.
+function statusIn(site, year) {
+  const start = site.endangered ?? site.watched;
+  if (year < start) return null;
+  if (site.removed && year >= site.removed) return site.status;
+  return site.status === 'watched' ? 'watched' : 'in-danger';
 }
 
-const sinAcentos = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-
-function visibles() {
-  const q = sinAcentos(filtro.texto);
-  return sitios.filter((s) => {
-    const e = estadoEn(s, filtro.anio);
-    if (!e || !filtro.estados.has(e)) return false;
-    if (filtro.region !== 'todas' && s.region !== filtro.region) return false;
-    if (filtro.amenazas.size && !s.amenazas.some((a) => filtro.amenazas.has(a))) return false;
-    return !q || sinAcentos(`${s.nombre} ${s.pais}`).includes(q);
+function filtered() {
+  const q = fold(state.query.trim());
+  return sites.filter((s) => {
+    const st = statusIn(s, state.year);
+    if (!st || !state.statuses.has(st)) return false;
+    if (state.region !== 'all' && s.region !== state.region) return false;
+    if (state.threats.size && !s.threats.some((t) => state.threats.has(t))) return false;
+    return !q || fold(`${s.name} ${s.country}`).includes(q);
   });
 }
 
-// ---------- Mapa ----------
-const mapa = L.map('mapa', { zoomControl: true, worldCopyJump: true, minZoom: 3 }).setView([38, 25], 4);
-const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
-L.tileLayer(`${ESRI}World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}`, {
-  attribution: 'Mapa base &copy; <a href="https://www.esri.com">Esri</a>, HERE, Garmin, &copy; OpenStreetMap', maxZoom: 16,
-}).addTo(mapa);
+/* ---------------- Map ---------------- */
 
-function icono(estado, sel) {
-  const pulso = estado === 'en-peligro' ? ' pulso' : '';
-  return L.divIcon({
-    className: '', iconSize: [16, 16],
-    html: `<div class="punto${pulso}${sel ? ' sel' : ''}" style="--c:${ESTADOS[estado].color}"></div>`,
-  });
+const map = L.map('map', { zoomControl: true, minZoom: 3, maxZoom: 15, worldCopyJump: true, attributionControl: true })
+  .setView([38, 26], 4);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+  attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
+  maxZoom: 15,
+}).addTo(map);
+
+function markerIcon(status, selected) {
+  const cls = ['marker', status === 'in-danger' ? 'pulse' : '', selected ? 'selected' : ''].join(' ');
+  return L.divIcon({ className: '', iconSize: [22, 22], html: `<div class="${cls}">${glyph(status)}</div>` });
 }
 
-function pintarMapa(lista) {
-  const ids = new Set(lista.map((s) => s.id));
-  for (const s of sitios) {
-    const m = marcadores[s.id];
-    if (!ids.has(s.id)) { if (m) m.remove(); continue; }
-    const e = estadoEn(s, filtro.anio);
-    if (m) { m.setIcon(icono(e, seleccionado === s.id)); m.addTo(mapa); continue; }
-    marcadores[s.id] = L.marker([s.lat, s.lon], { icon: icono(e, false), riseOnHover: true })
-      .bindTooltip(s.nombre, { className: 'etiqueta', direction: 'top', offset: [0, -10] })
-      .on('click', () => abrir(s.id))
-      .addTo(mapa);
+function drawMap(visible) {
+  const ids = new Set(visible.map((s) => s.id));
+  for (const s of sites) {
+    let m = markers.get(s.id);
+    if (!ids.has(s.id)) { m?.remove(); continue; }
+    const icon = markerIcon(statusIn(s, state.year), state.selected === s.id);
+    if (!m) {
+      m = L.marker([s.lat, s.lon], { icon, riseOnHover: true, keyboard: false })
+        .bindTooltip(esc(s.name), { className: 'label', direction: 'top', offset: [0, -10] })
+        .on('click', () => open(s.id));
+      markers.set(s.id, m);
+    } else {
+      m.setIcon(icon);
+    }
+    m.addTo(map);
   }
 }
 
-// ---------- Panel ----------
-function pintarCifras() {
-  const cuenta = { 'en-peligro': 0, vigilado: 0, recuperado: 0, perdido: 0 };
-  for (const s of sitios) { const e = estadoEn(s, filtro.anio); if (e) cuenta[e]++; }
-  $('#cifras').innerHTML = Object.entries(ESTADOS).map(([k, v]) =>
-    `<div class="cifra"><b style="color:${v.color}">${cuenta[k]}</b><span>${v.nombre}</span></div>`).join('');
+const fmtCoord = (v, pos, neg) => `${Math.abs(v).toFixed(2)}°${v >= 0 ? pos : neg}`;
+map.on('mousemove', (e) => {
+  $('#cursor').textContent = `${fmtCoord(e.latlng.lat, 'N', 'S')}  ${fmtCoord(e.latlng.wrap().lng, 'E', 'W')}`;
+});
+
+/* ---------------- Register ---------------- */
+
+function drawTally() {
+  const n = Object.fromEntries(Object.keys(STATUSES).map((k) => [k, 0]));
+  for (const s of sites) { const st = statusIn(s, state.year); if (st) n[st]++; }
+  $('#tally').innerHTML = Object.entries(STATUSES).map(([k, label]) =>
+    `<div><dd>${n[k]}</dd><dt>${glyph(k)}${{ 'in-danger': 'Danger', watched: 'Watch' }[k] ?? label}</dt></div>`).join('');
+  return n;
 }
 
-function chips(contenedor, opciones, activo, alPulsar, conColor) {
-  const el = $(contenedor);
-  el.innerHTML = Object.entries(opciones).map(([k, v]) => {
-    const nombre = typeof v === 'string' ? v : v.nombre;
-    const punto = conColor ? `<i style="background:${v.color}"></i>` : '';
-    return `<button class="chip${activo(k) ? ' on' : ''}" data-k="${k}">${punto}${nombre}</button>`;
+function drawControls(counts) {
+  $('#statuses').innerHTML = Object.entries(STATUSES).map(([k, label]) =>
+    `<button class="status${state.statuses.has(k) ? ' on' : ''}" data-k="${k}" aria-pressed="${state.statuses.has(k)}">
+      ${glyph(k)}${label}<span class="n">${counts[k]}</span></button>`).join('');
+  $('#regions').innerHTML = Object.entries(REGIONS).map(([k, label]) =>
+    `<button class="tab" role="tab" data-k="${k}" aria-selected="${state.region === k}">${label}</button>`).join('');
+  $('#threats').innerHTML = Object.entries(THREATS).map(([k, label]) =>
+    `<button class="threat${state.threats.has(k) ? ' on' : ''}" data-k="${k}" aria-pressed="${state.threats.has(k)}">${label}</button>`).join('');
+}
+
+const toggle = (set, k) => (set.has(k) ? set.delete(k) : set.add(k));
+$('#statuses').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) { toggle(state.statuses, b.dataset.k); render(); } });
+$('#threats').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) { toggle(state.threats, b.dataset.k); render(); } });
+$('#regions').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) { state.region = b.dataset.k; render(); } });
+
+const ORDER = { 'in-danger': 0, watched: 1, delisted: 2, recovered: 3 };
+
+function drawList(visible) {
+  if (!visible.length) { $('#list').innerHTML = '<li class="empty">No sites match these filters.</li>'; return; }
+  const groups = Object.keys(REGIONS).filter((r) => r !== 'all');
+  $('#list').innerHTML = groups.map((r) => {
+    const rows = visible.filter((s) => s.region === r).sort((a, b) =>
+      ORDER[statusIn(a, state.year)] - ORDER[statusIn(b, state.year)] || a.name.localeCompare(b.name));
+    if (!rows.length) return '';
+    return `<li><h3><span>${REGIONS[r]}</span><span>${rows.length}</span></h3><ol class="group">${rows.map((s) => {
+      const p = photos[s.id];
+      return `<li class="item${state.selected === s.id ? ' selected' : ''}" data-id="${s.id}">
+        <span class="no">${String(s.no).padStart(2, '0')}</span>
+        <span class="thumb"${p ? ` style="background-image:url('${p.thumb}')"` : ''}></span>
+        <span><b>${esc(s.name)}</b><small>${glyph(statusIn(s, state.year))}${esc(s.country)}</small></span></li>`;
+    }).join('')}</ol></li>`;
   }).join('');
-  el.onclick = (ev) => { const b = ev.target.closest('.chip'); if (b) { alPulsar(b.dataset.k); pintarFiltros(); pintar(); } };
 }
 
-function pintarFiltros() {
-  chips('#f-estado', ESTADOS, (k) => filtro.estados.has(k), (k) => {
-    filtro.estados.has(k) ? filtro.estados.delete(k) : filtro.estados.add(k);
-  }, true);
-  chips('#f-region', REGIONES, (k) => filtro.region === k, (k) => { filtro.region = k; });
-  chips('#f-amenaza', AMENAZAS, (k) => filtro.amenazas.has(k), (k) => {
-    filtro.amenazas.has(k) ? filtro.amenazas.delete(k) : filtro.amenazas.add(k);
-  });
+$('#list').addEventListener('click', (e) => {
+  const li = e.target.closest('.item');
+  if (!li) return;
+  open(li.dataset.id, { fly: true });
+  $('#register').classList.remove('open');
+});
+$('#search').addEventListener('input', (e) => { state.query = e.target.value; render(); });
+$('#menu').addEventListener('click', () => $('#register').classList.toggle('open'));
+
+/* ---------------- Timeline ---------------- */
+
+function drawBars() {
+  const years = THIS_YEAR - FIRST_YEAR + 1;
+  const counts = Array.from({ length: years }, (_, i) => sites.filter((s) => statusIn(s, FIRST_YEAR + i) === 'in-danger').length);
+  const max = Math.max(...counts);
+  const svg = $('#bars');
+  svg.setAttribute('viewBox', `0 0 ${years} ${max}`);
+  svg.innerHTML = counts.map((v, i) =>
+    `<rect x="${i + 0.15}" y="${max - v}" width="0.7" height="${v}" class="${FIRST_YEAR + i <= state.year ? 'on' : ''}"><title>${FIRST_YEAR + i}: ${v} in danger</title></rect>`).join('');
 }
 
-function pintarLista(lista) {
-  if (!lista.length) { $('#lista').innerHTML = '<li class="vacio">Ningún sitio con estos filtros.</li>'; return; }
-  const orden = { 'en-peligro': 0, vigilado: 1, perdido: 2, recuperado: 3 };
-  lista = [...lista].sort((a, b) =>
-    orden[estadoEn(a, filtro.anio)] - orden[estadoEn(b, filtro.anio)] || a.nombre.localeCompare(b.nombre, 'es'));
-  $('#lista').innerHTML = lista.map((s) => {
-    const f = fotos[s.id];
-    const fondo = f ? `background-image:url('${f.mini}')` : '';
-    return `<li data-id="${s.id}" class="${seleccionado === s.id ? 'sel' : ''}">
-      <div class="miniatura" style="--c:${ESTADOS[estadoEn(s, filtro.anio)].color};${fondo}"></div>
-      <div><b>${s.nombre}</b><small>${s.pais}</small></div></li>`;
-  }).join('');
+function setYear(y) {
+  state.year = Math.min(THIS_YEAR, Math.max(FIRST_YEAR, y));
+  $('#year').value = state.year;
+  render();
+}
+$('#year').addEventListener('input', (e) => setYear(+e.target.value));
+
+let timer = null;
+const playIcon = (playing) => ($('#play').innerHTML = playing
+  ? '<svg viewBox="0 0 16 16"><path d="M4 3h3v10H4zM9 3h3v10H9z"/></svg>'
+  : '<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg>');
+$('#play').addEventListener('click', () => {
+  if (timer) { clearInterval(timer); timer = null; playIcon(false); return; }
+  if (state.year >= THIS_YEAR) setYear(FIRST_YEAR);
+  playIcon(true);
+  timer = setInterval(() => {
+    setYear(state.year + 1);
+    if (state.year >= THIS_YEAR) { clearInterval(timer); timer = null; playIcon(false); }
+  }, 240);
+});
+
+/* ---------------- Dossier ---------------- */
+
+function lifeline(s) {
+  const span = THIS_YEAR - s.inscribed || 1;
+  const x = (y) => ((y - s.inscribed) / span) * 100;
+  const from = s.endangered ?? s.watched;
+  const to = s.removed ?? THIS_YEAR;
+  const color = { 'in-danger': 'var(--danger)', watched: 'var(--watched)', recovered: 'var(--danger)', delisted: 'var(--danger)' }[s.status];
+  const after = s.status === 'recovered' ? `<rect x="${x(to)}%" y="11" width="${100 - x(to)}%" height="4" fill="var(--recovered)"/>` : '';
+  const end = s.status === 'delisted'
+    ? `<line x1="${x(to)}%" x2="${x(to)}%" y1="6" y2="20" stroke="var(--delisted)" stroke-width="2"/>` : '';
+  return `<svg role="img" aria-label="Timeline of the site">
+    <rect x="0" y="12" width="${s.status === 'delisted' ? x(to) : 100}%" height="2" fill="var(--rule)"/>
+    <rect x="${x(from)}%" y="11" width="${Math.max(x(to) - x(from), 0.8)}%" height="4" fill="${color}"/>${after}${end}
+    <text x="0" y="32">${s.inscribed}</text>
+    ${from > s.inscribed + span * 0.12 && from < THIS_YEAR - span * 0.12 ? `<text x="${x(from)}%" y="32" text-anchor="middle">${from}</text>` : ''}
+    ${s.removed && s.removed < THIS_YEAR - span * 0.12 ? `<text x="${x(to)}%" y="32" text-anchor="middle">${to}</text>` : ''}
+    <text x="100%" y="32" text-anchor="end">${s.status === 'delisted' ? '' : THIS_YEAR}</text></svg>`;
 }
 
-$('#lista').onclick = (ev) => {
-  const li = ev.target.closest('li[data-id]');
-  if (li) { abrir(li.dataset.id, true); $('#panel').classList.remove('abierto'); }
-};
-$('#buscar').oninput = (ev) => { filtro.texto = ev.target.value; pintar(); };
-$('#abrir-panel').onclick = () => $('#panel').classList.toggle('abierto');
-
-// ---------- Línea del tiempo ----------
-function pintarBarras() {
-  const svg = $('#barras');
-  const n = ANIO_MAX - 1979 + 1;
-  const datos = Array.from({ length: n }, (_, i) =>
-    sitios.filter((s) => estadoEn(s, 1979 + i) === 'en-peligro').length);
-  const max = Math.max(...datos);
-  svg.setAttribute('viewBox', `0 0 ${n} ${max}`);
-  svg.innerHTML = datos.map((v, i) =>
-    `<rect x="${i + 0.12}" y="${max - v}" width="0.76" height="${v}" class="${1979 + i <= filtro.anio ? 'on' : ''}"><title>${1979 + i}: ${v} en peligro</title></rect>`).join('');
-}
-
-$('#anio').oninput = (ev) => { filtro.anio = +ev.target.value; pintar(); };
-let reloj = null;
-$('#play').onclick = () => {
-  if (reloj) { clearInterval(reloj); reloj = null; $('#play').textContent = '▶'; return; }
-  if (filtro.anio >= ANIO_MAX) filtro.anio = 1979;
-  $('#play').textContent = '❚❚';
-  reloj = setInterval(() => {
-    filtro.anio++;
-    $('#anio').value = filtro.anio;
-    pintar();
-    if (filtro.anio >= ANIO_MAX) $('#play').click();
-  }, 260);
-};
-
-// ---------- Ficha ----------
-function abrir(id, volar) {
-  const s = sitios.find((x) => x.id === id);
+function open(id, { fly = false } = {}) {
+  const s = sites.find((x) => x.id === id);
   if (!s) return;
-  seleccionado = id;
-  history.replaceState(null, '', `#${id}`);
-  const e = estadoEn(s, ANIO_MAX);
-  const f = fotos[s.id];
-  const foto = $('#ficha-foto');
-  if (f) {
-    foto.className = 'foto';
-    foto.style.backgroundImage = `url('${f.grande}')`;
-    foto.innerHTML = `<a class="credito" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.archivo)}" target="_blank" rel="noopener">📷 Wikimedia Commons</a>`;
-  } else {
-    foto.className = 'foto sin';
-    foto.style.backgroundImage = '';
-    foto.innerHTML = '<img src="assets/logo.svg" alt="">';
-  }
-  const anios = s.retirado
-    ? `${s.peligro} – ${s.retirado}`
-    : s.peligro ? `desde ${s.peligro}` : `vigilado desde ${s.desde}`;
-  const fuera = s.retirado ? `${s.retirado - s.peligro} años` : s.peligro ? `${ANIO_MAX - s.peligro} años` : '—';
-  $('#ficha-cuerpo').innerHTML = `
-    <h2>${s.nombre}</h2>
-    <p class="pais">${s.pais} · ${REGIONES[s.region]}</p>
-    <span class="estado" style="--c:${ESTADOS[e].color}">${ESTADOS[e].nombre} · ${anios}</span>
-    <div class="datos">
-      <div><b>${s.inscrito}</b><span>Patrimonio</span></div>
-      <div><b>${s.peligro ?? '—'}</b><span>En peligro</span></div>
-      <div><b>${fuera}</b><span>En la lista</span></div>
-    </div>
-    <div class="amenazas">${s.amenazas.map((a) => `<span>${AMENAZAS[a]}</span>`).join('')}</div>
-    <p>${s.resumen}</p>
-    <div class="enlaces">
-      <a href="${s.whc ? `https://whc.unesco.org/es/list/${s.whc}/` : 'https://whc.unesco.org/es/peligro/'}" target="_blank" rel="noopener">Ficha UNESCO</a>
-      <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.wiki.replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikipedia</a>
+  state.selected = id;
+  history.replaceState(null, '', `${location.search}#${id}`);
+  const status = s.status;
+  const facts = [
+    ['Inscribed', s.inscribed],
+    [s.endangered ? 'On danger list' : 'Under watch since', s.endangered ?? s.watched],
+    [s.status === 'delisted' ? 'Delisted' : s.removed ? 'Removed from list' : 'Years on list',
+      s.removed ?? (s.endangered ? `${THIS_YEAR - s.endangered}` : '—')],
+    ['Coordinates', `${fmtCoord(s.lat, 'N', 'S')} ${fmtCoord(s.lon, 'E', 'W')}`],
+  ];
+  $('#dossier-body').innerHTML = `
+    <div class="eyebrow">${glyph(status)}${STATUSES[status]} · No. ${String(s.no).padStart(2, '0')}</div>
+    <h2>${esc(s.name)}</h2>
+    <p class="country">${esc(s.country)}</p>
+    <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+    <div class="lifeline">${lifeline(s)}</div>
+    <p class="summary">${esc(s.summary)}</p>
+    <div class="tags">${s.threats.map((t) => `<span>${THREATS[t]}</span>`).join('')}</div>
+    <div class="links">
+      <a href="${s.whc ? `https://whc.unesco.org/en/list/${s.whc}/` : 'https://whc.unesco.org/en/danger/'}" target="_blank" rel="noopener">UNESCO ↗</a>
+      <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.wiki.replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikipedia ↗</a>
+      <button id="copy">Copy link</button>
     </div>`;
-  $('#ficha').hidden = false;
-  if (volar) mapa.flyTo([s.lat, s.lon], Math.max(mapa.getZoom(), 6), { duration: 0.8 });
-  pintar();
+  $('#copy').onclick = async () => {
+    await navigator.clipboard?.writeText(location.href);
+    $('#copy').textContent = 'Copied';
+  };
+  drawPhoto(s);
+  $('#dossier').hidden = false;
+  document.body.classList.add('reading');
+  $('#dossier').scrollTop = 0;
+  if (fly) map.flyTo([s.lat, s.lon], Math.max(map.getZoom(), 7), { duration: 0.9 });
+  render();
 }
 
-function cerrar() {
-  $('#ficha').hidden = true;
-  seleccionado = null;
-  history.replaceState(null, '', location.pathname);
-  pintar();
-}
-$('#cerrar').onclick = cerrar;
-document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') cerrar(); });
-
-// ---------- Fotos (Wikipedia, una sola petición, con caché) ----------
-async function cargarFotos() {
-  const CLAVE = 'vestigia-fotos-v1';
-  try {
-    const guardado = JSON.parse(localStorage.getItem(CLAVE) || 'null');
-    if (guardado && Date.now() - guardado.t < 7 * 864e5) { fotos = guardado.fotos; return; }
-  } catch { /* caché dañada: se vuelve a pedir */ }
-  const params = new URLSearchParams({
-    action: 'query', format: 'json', origin: '*', prop: 'pageimages', piprop: 'thumbnail|name',
-    pithumbsize: '960', redirects: '1', titles: sitios.map((s) => s.wiki).join('|'),
+function drawPhoto(s) {
+  const fig = $('#photo');
+  const p = photos[s.id];
+  if (!p) {
+    fig.className = 'photo none';
+    fig.innerHTML = '<div class="img"><img src="assets/mark.svg" alt=""></div>';
+    return;
+  }
+  fig.className = 'photo';
+  const page = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.file)}`;
+  fig.innerHTML = `<div class="img" role="img" aria-label="${esc(s.name)}" style="background-image:url('${p.large}')"></div>
+    <figcaption><a href="${page}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>`;
+  credit(p.file).then((c) => {
+    if (c && state.selected === s.id) {
+      fig.querySelector('figcaption').innerHTML = `Photo: ${esc(c.artist)} · <a href="${page}" target="_blank" rel="noopener">${esc(c.license)}</a>`;
+    }
   });
-  const r = await fetch(`https://en.wikipedia.org/w/api.php?${params}`);
-  const j = await r.json();
+}
+
+// Author and licence of a Commons file, asked only when its dossier is opened.
+const credits = {};
+async function credit(file) {
+  if (file in credits) return credits[file];
+  try {
+    const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', prop: 'imageinfo',
+      iiprop: 'extmetadata', iiextmetadatafilter: 'Artist|LicenseShortName', titles: `File:${file}` });
+    const j = await (await fetch(`https://commons.wikimedia.org/w/api.php?${q}`)).json();
+    const meta = Object.values(j.query.pages)[0]?.imageinfo?.[0]?.extmetadata;
+    const tmp = document.createElement('div');
+    tmp.innerHTML = meta?.Artist?.value ?? 'Unknown';
+    credits[file] = { artist: tmp.textContent.trim().slice(0, 80), license: meta?.LicenseShortName?.value ?? 'See licence' };
+  } catch {
+    credits[file] = null;
+  }
+  return credits[file];
+}
+
+function close() {
+  $('#dossier').hidden = true;
+  document.body.classList.remove('reading');
+  state.selected = null;
+  history.replaceState(null, '', location.pathname + location.search);
+  render();
+}
+$('#close').addEventListener('click', close);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') close();
+  if (e.key === '/' && document.activeElement !== $('#search')) { e.preventDefault(); $('#search').focus(); }
+});
+
+/* ---------------- Photos ---------------- */
+
+// One request to Wikipedia for every lead image, cached for a week.
+async function loadPhotos() {
+  const KEY = 'vestigia:photos:v2';
+  try {
+    const cached = JSON.parse(localStorage.getItem(KEY));
+    if (cached && Date.now() - cached.t < 7 * 864e5) { photos = cached.photos; return; }
+  } catch { /* ignore a broken cache */ }
+  const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', prop: 'pageimages', piprop: 'thumbnail|name',
+    pithumbsize: '960', redirects: '1', titles: sites.map((s) => s.wiki).join('|') });
+  const j = await (await fetch(`https://en.wikipedia.org/w/api.php?${q}`)).json();
   const alias = {};
-  for (const x of [...(j.query.normalized || []), ...(j.query.redirects || [])]) alias[x.from] = x.to;
-  const paginas = {};
-  for (const p of Object.values(j.query.pages)) paginas[p.title] = p;
-  for (const s of sitios) {
+  for (const r of [...(j.query.normalized ?? []), ...(j.query.redirects ?? [])]) alias[r.from] = r.to;
+  const pages = Object.fromEntries(Object.values(j.query.pages).map((p) => [p.title, p]));
+  for (const s of sites) {
     let t = s.wiki;
     while (alias[t]) t = alias[t];
-    const p = paginas[t];
+    const p = pages[t];
     if (p?.thumbnail) {
-      const grande = p.thumbnail.source;
-      fotos[s.id] = { grande, mini: grande.replace(/\/\d+px-/, '/250px-'), archivo: p.pageimage };
+      const large = p.thumbnail.source;
+      photos[s.id] = { large, thumb: large.replace(/\/\d+px-/, '/250px-'), file: p.pageimage };
     }
   }
-  localStorage.setItem(CLAVE, JSON.stringify({ t: Date.now(), fotos }));
+  localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), photos }));
 }
 
-// ---------- Arranque ----------
-function pintar() {
-  const lista = visibles();
-  pintarCifras();
-  pintarLista(lista);
-  pintarMapa(lista);
-  pintarBarras();
-  $('#anio-txt').textContent = filtro.anio;
+/* ---------------- Boot ---------------- */
+
+function render() {
+  const counts = drawTally();
+  drawControls(counts);
+  const visible = filtered();
+  drawList(visible);
+  drawMap(visible);
+  drawBars();
+  $('#year-label').textContent = state.year;
 }
 
 (async () => {
-  const datos = await (await fetch('data/sitios.json')).json();
-  sitios = datos.sitios;
-  $('#actualizado').textContent = `revisado el ${new Date(datos.actualizado).toLocaleDateString('es-ES')}`;
-  pintarFiltros();
-  pintar();
-  mapa.fitBounds(sitios.map((s) => [s.lat, s.lon]), { padding: [40, 40] });
-  try { await cargarFotos(); } catch (e) { console.warn('Sin fotos de Wikipedia', e); }
-  pintar();
+  const data = await (await fetch('data/sites.json')).json();
+  sites = data.sites.map((s, i) => ({ ...s, no: i + 1 }));
+  $('#reviewed').textContent = `Reviewed ${new Date(data.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+  const y = +new URLSearchParams(location.search).get('year');
+  if (y) { state.year = Math.min(THIS_YEAR, Math.max(FIRST_YEAR, y)); $('#year').value = state.year; }
+  render();
+  map.fitBounds(sites.map((s) => [s.lat, s.lon]), { paddingTopLeft: [40, 60], paddingBottomRight: [40, 120] });
+  try { await loadPhotos(); } catch (e) { console.warn('Photos unavailable', e); }
+  render();
   const id = location.hash.slice(1);
-  if (id) abrir(id, true);
+  if (id) open(id, { fly: true });
 })();
