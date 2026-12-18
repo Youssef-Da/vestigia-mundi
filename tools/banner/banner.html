@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  README banner. Render it at 1600x520 with headless Chrome:
+  google-chrome --headless=new --window-size=1600,520 --screenshot=docs/img/banner.png tools/banner/banner.html
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1600px; height: 520px; overflow: hidden; background: #0d0c0a; color: #ebe3d3; position: relative;
+    font-family: "IBM Plex Mono", monospace; }
+  .map { position: absolute; right: -40px; top: -150px; width: 1060px; height: 900px; background: url(map.png) center/cover;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 38%), linear-gradient(transparent 0, #000 25%, #000 75%, transparent);
+    -webkit-mask-composite: source-in; mask-composite: intersect; opacity: .95; }
+  .grain { position: absolute; inset: 0; background: radial-gradient(ellipse at 75% 50%, transparent 30%, rgba(13,12,10,.55) 80%); }
+  .corner { position: absolute; width: 26px; height: 26px; border-color: rgba(201,164,95,.6); border-style: solid; }
+  .tl { top: 24px; left: 24px; border-width: 1px 0 0 1px; } .tr { top: 24px; right: 24px; border-width: 1px 1px 0 0; }
+  .bl { bottom: 24px; left: 24px; border-width: 0 0 1px 1px; } .br { bottom: 24px; right: 24px; border-width: 0 1px 1px 0; }
+  .meta { position: absolute; left: 64px; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: rgba(235,227,211,.5); }
+  .top { top: 34px; } .bottom { bottom: 34px; }
+  .content { position: absolute; left: 96px; top: 112px; width: 760px; }
+  .mark { width: 92px; height: 92px; margin-bottom: 26px; }
+  h1 { font: 600 112px/0.9 "Cormorant Garamond", serif; letter-spacing: -.01em; }
+  p { margin-top: 22px; font: italic 500 32px/1.25 "Cormorant Garamond", serif; color: #cfc4ae; }
+  p em { color: #e0482f; font-style: italic; }
+  .pills { display: flex; gap: 10px; margin-top: 30px; }
+  .pill { padding: 8px 14px; border: 1px solid #2f2922; font-size: 12.5px; letter-spacing: .18em; text-transform: uppercase; color: #cfc4ae;
+    display: flex; align-items: center; gap: 10px; background: rgba(13,12,10,.6); }
+  .pill i { width: 9px; height: 9px; background: #e0482f; transform: rotate(45deg); }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: linear-gradient(90deg, transparent, #e0482f 30%, #e0482f 70%, transparent); opacity: .7; }
+</style>
+</head>
+<body>
+  <div class="map"></div>
+  <div class="grain"></div>
+  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+  <div class="meta top">Vestigia · Mvndi · Atlas</div>
+  <div class="content">
+    <h1>Vestigia<br>Mundi</h1>
+    <p>An atlas of the world heritage <em>we are losing</em>.</p>
+    <div class="pills">
+      <span class="pill"><i></i>27 in danger</span>
+      <span class="pill">38 sites</span>
+      <span class="pill">1979 — 2026</span>
+      <span class="pill">Open source</span>
+    </div>
+  </div>
+  <div class="meta bottom">34.55°N 38.27°E · Palmyra · On the danger list since 2013</div>
+  <div class="rule"></div>
+</body>
+</html>
