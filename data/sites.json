@@ -3,232 +3,1453 @@
   "source": "UNESCO List of World Heritage in Danger and decisions of the World Heritage Committee",
   "sites": [
     {
-      "id": "aleppo", "name": "Ancient City of Aleppo", "country": "Syria", "region": "middle-east",
-      "lat": 36.199, "lon": 37.163, "inscribed": 1986, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict"], "whc": 21, "wiki": "Ancient City of Aleppo",
+      "id": "aleppo",
+      "name": "Ancient City of Aleppo",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 36.199,
+      "lon": 37.163,
+      "inscribed": 1986,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 21,
+      "wiki": "Ancient City of Aleppo",
       "summary": "One of the oldest continuously inhabited cities on Earth. Fighting between 2012 and 2016 burned much of the covered souq and brought down the minaret of the Umayyad Mosque; the 2023 earthquake cracked the citadel walls."
     },
     {
-      "id": "bosra", "name": "Ancient City of Bosra", "country": "Syria", "region": "middle-east",
-      "lat": 32.518, "lon": 36.481, "inscribed": 1980, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict"], "whc": 22, "wiki": "Bosra",
+      "id": "bosra",
+      "name": "Ancient City of Bosra",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 32.518,
+      "lon": 36.481,
+      "inscribed": 1980,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 22,
+      "wiki": "Bosra",
       "summary": "Capital of the Roman province of Arabia. Its second-century theatre survived almost intact because an Ayyubid fortress was built around it. The town saw shelling and occupation during the war."
     },
     {
-      "id": "damascus", "name": "Ancient City of Damascus", "country": "Syria", "region": "middle-east",
-      "lat": 33.511, "lon": 36.306, "inscribed": 1979, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict", "development"], "whc": 20, "wiki": "Ancient City of Damascus",
+      "id": "damascus",
+      "name": "Ancient City of Damascus",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 33.511,
+      "lon": 36.306,
+      "inscribed": 1979,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development"
+      ],
+      "whc": 20,
+      "wiki": "Ancient City of Damascus",
       "summary": "A walled city built around the Umayyad Mosque, with some 125 protected monuments. Fires in the old souqs, abandoned courtyard houses and unregulated building wear away its historic fabric."
     },
     {
-      "id": "dead-cities", "name": "Ancient Villages of Northern Syria", "country": "Syria", "region": "middle-east",
-      "lat": 36.33, "lon": 36.84, "inscribed": 2011, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict", "looting"], "whc": 1348, "wiki": "Dead Cities",
+      "id": "dead-cities",
+      "name": "Ancient Villages of Northern Syria",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 36.33,
+      "lon": 36.84,
+      "inscribed": 2011,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "whc": 1348,
+      "wiki": "Dead Cities",
       "summary": "Around forty abandoned Byzantine villages, the so-called Dead Cities, with churches from the 1st to the 7th century. Two years after inscription the area became a front line, then a refuge for displaced families, and was looted."
     },
     {
-      "id": "krak", "name": "Crac des Chevaliers and Qal'at Salah El-Din", "country": "Syria", "region": "middle-east",
-      "lat": 34.757, "lon": 36.295, "inscribed": 2006, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict"], "whc": 1229, "wiki": "Krak des Chevaliers",
+      "id": "krak",
+      "name": "Crac des Chevaliers and Qal'at Salah El-Din",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 34.757,
+      "lon": 36.295,
+      "inscribed": 2006,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 1229,
+      "wiki": "Krak des Chevaliers",
       "summary": "The best-preserved Crusader castles anywhere. Airstrikes in 2013 and 2014 hit the Crac's chapel and towers; restoration began in 2018 but structural damage remains."
     },
     {
-      "id": "palmyra", "name": "Site of Palmyra", "country": "Syria", "region": "middle-east",
-      "lat": 34.551, "lon": 38.268, "inscribed": 1980, "endangered": 2013, "status": "in-danger",
-      "threats": ["conflict", "looting"], "whc": 23, "wiki": "Palmyra",
+      "id": "palmyra",
+      "name": "Site of Palmyra",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 34.551,
+      "lon": 38.268,
+      "inscribed": 1980,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "whc": 23,
+      "wiki": "Palmyra",
       "summary": "A caravan oasis between Rome and Persia. In 2015 ISIS blew up the temples of Bel and Baalshamin and the Monumental Arch, and murdered the site's retired chief archaeologist, Khaled al-Asaad."
     },
     {
-      "id": "hatra", "name": "Hatra", "country": "Iraq", "region": "middle-east",
-      "lat": 35.588, "lon": 42.718, "inscribed": 1985, "endangered": 2015, "status": "in-danger",
-      "threats": ["conflict", "looting"], "whc": 277, "wiki": "Hatra",
+      "id": "hatra",
+      "name": "Hatra",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 35.588,
+      "lon": 42.718,
+      "inscribed": 1985,
+      "endangered": 2015,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "whc": 277,
+      "wiki": "Hatra",
       "summary": "A fortified Parthian city that twice held off Roman sieges. ISIS filmed itself smashing its sculptures with sledgehammers in 2015."
     },
     {
-      "id": "ashur", "name": "Ashur (Qal'at Sherqat)", "country": "Iraq", "region": "middle-east",
-      "lat": 35.457, "lon": 43.262, "inscribed": 2003, "endangered": 2003, "status": "in-danger",
-      "threats": ["development", "conflict", "neglect"], "whc": 1130, "wiki": "Assur",
+      "id": "ashur",
+      "name": "Ashur (Qal'at Sherqat)",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 35.457,
+      "lon": 43.262,
+      "inscribed": 2003,
+      "endangered": 2003,
+      "status": "in-danger",
+      "threats": [
+        "development",
+        "conflict",
+        "neglect"
+      ],
+      "whc": 1130,
+      "wiki": "Assur",
       "summary": "First capital of the Assyrian Empire. It went on the danger list the same year it was inscribed, because the planned Makhool dam would flood part of the site."
     },
     {
-      "id": "samarra", "name": "Samarra Archaeological City", "country": "Iraq", "region": "middle-east",
-      "lat": 34.205, "lon": 43.88, "inscribed": 2007, "endangered": 2007, "status": "in-danger",
-      "threats": ["conflict", "neglect"], "whc": 276, "wiki": "Great Mosque of Samarra",
+      "id": "samarra",
+      "name": "Samarra Archaeological City",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 34.205,
+      "lon": 43.88,
+      "inscribed": 2007,
+      "endangered": 2007,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "neglect"
+      ],
+      "whc": 276,
+      "wiki": "Great Mosque of Samarra",
       "summary": "Ninth-century Abbasid capital, home of the spiral Malwiya minaret. Inscribed directly on the danger list because war made it impossible to manage."
     },
     {
-      "id": "jerusalem", "name": "Old City of Jerusalem and its Walls", "country": "Palestine (occupied East Jerusalem)", "region": "middle-east",
-      "lat": 31.777, "lon": 35.234, "inscribed": 1981, "endangered": 1982, "status": "in-danger",
-      "threats": ["conflict", "development"], "whc": 148, "wiki": "Old City (Jerusalem)",
+      "id": "jerusalem",
+      "name": "Old City of Jerusalem and its Walls",
+      "country": "Palestine (occupied East Jerusalem)",
+      "region": "middle-east",
+      "lat": 31.777,
+      "lon": 35.234,
+      "inscribed": 1981,
+      "endangered": 1982,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development"
+      ],
+      "whc": 148,
+      "wiki": "Old City (Jerusalem)",
       "summary": "Sacred to Judaism, Christianity and Islam. On the danger list since 1982 because of excavations, demolitions and changes imposed under occupation."
     },
     {
-      "id": "battir", "name": "Battir: Land of Olives and Vines", "country": "Palestine", "region": "middle-east",
-      "lat": 31.726, "lon": 35.135, "inscribed": 2014, "endangered": 2014, "status": "in-danger",
-      "threats": ["conflict", "development"], "whc": 1492, "wiki": "Battir",
+      "id": "battir",
+      "name": "Battir: Land of Olives and Vines",
+      "country": "Palestine",
+      "region": "middle-east",
+      "lat": 31.726,
+      "lon": 35.135,
+      "inscribed": 2014,
+      "endangered": 2014,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development"
+      ],
+      "whc": 1492,
+      "wiki": "Battir",
       "summary": "Stone terraces still watered by a Roman-era irrigation system shared by eight families. Threatened by the separation wall and settlement expansion."
     },
     {
-      "id": "hebron", "name": "Hebron/Al-Khalil Old Town", "country": "Palestine", "region": "middle-east",
-      "lat": 31.524, "lon": 35.11, "inscribed": 2017, "endangered": 2017, "status": "in-danger",
-      "threats": ["conflict"], "whc": 1565, "wiki": "Old City of Hebron",
+      "id": "hebron",
+      "name": "Hebron/Al-Khalil Old Town",
+      "country": "Palestine",
+      "region": "middle-east",
+      "lat": 31.524,
+      "lon": 35.11,
+      "inscribed": 2017,
+      "endangered": 2017,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 1565,
+      "wiki": "Old City of Hebron",
       "summary": "A Mamluk town built around the Ibrahimi Mosque. Inscribed in danger because of the occupation, settlements in its centre and closed streets that have emptied the market."
     },
     {
-      "id": "saint-hilarion", "name": "Saint Hilarion Monastery (Tell Umm Amer)", "country": "Palestine (Gaza)", "region": "middle-east",
-      "lat": 31.448, "lon": 34.387, "inscribed": 2024, "endangered": 2024, "status": "in-danger",
-      "threats": ["conflict"], "wiki": "Saint Hilarion Monastery",
+      "id": "saint-hilarion",
+      "name": "Saint Hilarion Monastery (Tell Umm Amer)",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.448,
+      "lon": 34.387,
+      "inscribed": 2024,
+      "endangered": 2024,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Saint Hilarion Monastery",
       "summary": "One of the oldest monasteries in the Middle East, founded in the 4th century. Inscribed by emergency procedure, and in danger from day one, during the war on Gaza."
     },
     {
-      "id": "bethlehem", "name": "Birthplace of Jesus, Bethlehem", "country": "Palestine", "region": "middle-east",
-      "lat": 31.704, "lon": 35.207, "inscribed": 2012, "endangered": 2012, "removed": 2019, "status": "recovered",
-      "threats": ["neglect"], "whc": 1433, "wiki": "Church of the Nativity",
+      "id": "bethlehem",
+      "name": "Birthplace of Jesus, Bethlehem",
+      "country": "Palestine",
+      "region": "middle-east",
+      "lat": 31.704,
+      "lon": 35.207,
+      "inscribed": 2012,
+      "endangered": 2012,
+      "removed": 2019,
+      "status": "recovered",
+      "threats": [
+        "neglect"
+      ],
+      "whc": 1433,
+      "wiki": "Church of the Nativity",
       "summary": "Water was leaking through the roof of the Church of the Nativity onto its mosaics. After the roof and walls were restored, the site left the danger list in 2019."
     },
     {
-      "id": "sanaa", "name": "Old City of Sana'a", "country": "Yemen", "region": "middle-east",
-      "lat": 15.353, "lon": 44.215, "inscribed": 1986, "endangered": 2015, "status": "in-danger",
-      "threats": ["conflict", "climate"], "whc": 385, "wiki": "Old City of Sanaa",
+      "id": "sanaa",
+      "name": "Old City of Sana'a",
+      "country": "Yemen",
+      "region": "middle-east",
+      "lat": 15.353,
+      "lon": 44.215,
+      "inscribed": 1986,
+      "endangered": 2015,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "climate"
+      ],
+      "whc": 385,
+      "wiki": "Old City of Sanaa",
       "summary": "Rammed-earth tower houses up to nine storeys high, lived in for 2,500 years. Airstrikes and, more and more, torrential rain have brought houses down."
     },
     {
-      "id": "zabid", "name": "Historic Town of Zabid", "country": "Yemen", "region": "middle-east",
-      "lat": 14.198, "lon": 43.315, "inscribed": 1993, "endangered": 2000, "status": "in-danger",
-      "threats": ["development", "neglect", "conflict"], "whc": 611, "wiki": "Zabid",
+      "id": "zabid",
+      "name": "Historic Town of Zabid",
+      "country": "Yemen",
+      "region": "middle-east",
+      "lat": 14.198,
+      "lon": 43.315,
+      "inscribed": 1993,
+      "endangered": 2000,
+      "status": "in-danger",
+      "threats": [
+        "development",
+        "neglect",
+        "conflict"
+      ],
+      "whc": 611,
+      "wiki": "Zabid",
       "summary": "Yemen's capital from the 13th to the 15th century and a centre of Islamic learning. Many of its traditional houses have been replaced by concrete."
     },
     {
-      "id": "shibam", "name": "Old Walled City of Shibam", "country": "Yemen", "region": "middle-east",
-      "lat": 15.927, "lon": 48.626, "inscribed": 1982, "endangered": 2015, "status": "in-danger",
-      "threats": ["conflict", "climate"], "whc": 192, "wiki": "Shibam",
+      "id": "shibam",
+      "name": "Old Walled City of Shibam",
+      "country": "Yemen",
+      "region": "middle-east",
+      "lat": 15.927,
+      "lon": 48.626,
+      "inscribed": 1982,
+      "endangered": 2015,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "climate"
+      ],
+      "whc": 192,
+      "wiki": "Shibam",
       "summary": "The \"Manhattan of the desert\": 16th-century mud-brick high-rises. Exposed to war, flash floods and the loss of the skills needed to maintain them."
     },
     {
-      "id": "marib", "name": "Landmarks of the Ancient Kingdom of Saba, Marib", "country": "Yemen", "region": "middle-east",
-      "lat": 15.394, "lon": 45.27, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
-      "threats": ["conflict"], "whc": 1700, "wiki": "Marib Dam",
+      "id": "marib",
+      "name": "Landmarks of the Ancient Kingdom of Saba, Marib",
+      "country": "Yemen",
+      "region": "middle-east",
+      "lat": 15.394,
+      "lon": 45.27,
+      "inscribed": 2023,
+      "endangered": 2023,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 1700,
+      "wiki": "Marib Dam",
       "summary": "Temples and the remains of the great dam of the Sabaean kingdom, first millennium BCE. Inscribed by emergency procedure, close to an active front line."
     },
     {
-      "id": "bam", "name": "Bam and its Cultural Landscape", "country": "Iran", "region": "middle-east",
-      "lat": 29.118, "lon": 58.369, "inscribed": 2004, "endangered": 2004, "removed": 2013, "status": "recovered",
-      "threats": ["climate"], "whc": 1208, "wiki": "Arg-e Bam",
+      "id": "bam",
+      "name": "Bam and its Cultural Landscape",
+      "country": "Iran",
+      "region": "middle-east",
+      "lat": 29.118,
+      "lon": 58.369,
+      "inscribed": 2004,
+      "endangered": 2004,
+      "removed": 2013,
+      "status": "recovered",
+      "threats": [
+        "climate"
+      ],
+      "whc": 1208,
+      "wiki": "Arg-e Bam",
       "summary": "The largest adobe citadel in the world was flattened by the 2003 earthquake, which killed more than 26,000 people. After a decade of rebuilding it left the list in 2013."
     },
     {
-      "id": "tripoli-fair", "name": "Rachid Karami International Fair, Tripoli", "country": "Lebanon", "region": "middle-east",
-      "lat": 34.425, "lon": 35.826, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
-      "threats": ["neglect"], "whc": 1702, "wiki": "Rashid Karami International Exhibition Center",
+      "id": "tripoli-fair",
+      "name": "Rachid Karami International Fair, Tripoli",
+      "country": "Lebanon",
+      "region": "middle-east",
+      "lat": 34.425,
+      "lon": 35.826,
+      "inscribed": 2023,
+      "endangered": 2023,
+      "status": "in-danger",
+      "threats": [
+        "neglect"
+      ],
+      "whc": 1702,
+      "wiki": "Rashid Karami International Exhibition Center",
       "summary": "Oscar Niemeyer's modernist fairground, left unfinished when the civil war began in 1975. Its concrete shells are decaying for lack of money to conserve them."
     },
     {
-      "id": "cyrene", "name": "Archaeological Site of Cyrene", "country": "Libya", "region": "mediterranean",
-      "lat": 32.825, "lon": 21.858, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
-      "threats": ["conflict", "development", "looting"], "whc": 190, "wiki": "Cyrene, Libya",
+      "id": "cyrene",
+      "name": "Archaeological Site of Cyrene",
+      "country": "Libya",
+      "region": "mediterranean",
+      "lat": 32.825,
+      "lon": 21.858,
+      "inscribed": 1982,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development",
+        "looting"
+      ],
+      "whc": 190,
+      "wiki": "Cyrene, Libya",
       "summary": "A Greek colony founded in the 7th century BCE and one of the great cities of the Hellenistic world. Illegal building and looting have spread since 2011."
     },
     {
-      "id": "leptis", "name": "Archaeological Site of Leptis Magna", "country": "Libya", "region": "mediterranean",
-      "lat": 32.638, "lon": 14.293, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
-      "threats": ["conflict", "looting"], "whc": 183, "wiki": "Leptis Magna",
+      "id": "leptis",
+      "name": "Archaeological Site of Leptis Magna",
+      "country": "Libya",
+      "region": "mediterranean",
+      "lat": 32.638,
+      "lon": 14.293,
+      "inscribed": 1982,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "whc": 183,
+      "wiki": "Leptis Magna",
       "summary": "Birthplace of the emperor Septimius Severus and among the most complete Roman cities in the Mediterranean. In danger because of Libya's instability since 2011."
     },
     {
-      "id": "sabratha", "name": "Archaeological Site of Sabratha", "country": "Libya", "region": "mediterranean",
-      "lat": 32.805, "lon": 12.485, "inscribed": 1982, "endangered": 2016, "status": "in-danger",
-      "threats": ["conflict"], "whc": 184, "wiki": "Sabratha",
+      "id": "sabratha",
+      "name": "Archaeological Site of Sabratha",
+      "country": "Libya",
+      "region": "mediterranean",
+      "lat": 32.805,
+      "lon": 12.485,
+      "inscribed": 1982,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 184,
+      "wiki": "Sabratha",
       "summary": "A Phoenician and Roman port with a three-storey theatre facing the sea. Militias fought next to the site in 2017."
     },
     {
-      "id": "acacus", "name": "Rock-Art Sites of Tadrart Acacus", "country": "Libya", "region": "mediterranean",
-      "lat": 25.0, "lon": 10.5, "inscribed": 1985, "endangered": 2016, "status": "in-danger",
-      "threats": ["looting", "neglect"], "whc": 287, "wiki": "Tadrart Acacus",
+      "id": "acacus",
+      "name": "Rock-Art Sites of Tadrart Acacus",
+      "country": "Libya",
+      "region": "mediterranean",
+      "lat": 25.0,
+      "lon": 10.5,
+      "inscribed": 1985,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "looting",
+        "neglect"
+      ],
+      "whc": 287,
+      "wiki": "Tadrart Acacus",
       "summary": "Thousands of paintings and engravings up to 12,000 years old that record a green Sahara. Some have been covered in graffiti or chipped off the rock."
     },
     {
-      "id": "ghadames", "name": "Old Town of Ghadamès", "country": "Libya", "region": "mediterranean",
-      "lat": 30.133, "lon": 9.5, "inscribed": 1986, "endangered": 2016, "removed": 2025, "status": "recovered",
-      "threats": ["conflict", "neglect"], "whc": 362, "wiki": "Ghadames",
+      "id": "ghadames",
+      "name": "Old Town of Ghadamès",
+      "country": "Libya",
+      "region": "mediterranean",
+      "lat": 30.133,
+      "lon": 9.5,
+      "inscribed": 1986,
+      "endangered": 2016,
+      "removed": 2025,
+      "status": "recovered",
+      "threats": [
+        "conflict",
+        "neglect"
+      ],
+      "whc": 362,
+      "wiki": "Ghadames",
       "summary": "\"The pearl of the desert\", an oasis town with covered streets that stay cool at midday. Conservation work took it off the danger list in 2025."
     },
     {
-      "id": "abu-mena", "name": "Abu Mena", "country": "Egypt", "region": "mediterranean",
-      "lat": 30.841, "lon": 29.662, "inscribed": 1979, "endangered": 2001, "removed": 2025, "status": "recovered",
-      "threats": ["climate", "neglect"], "whc": 90, "wiki": "Abu Mena",
+      "id": "abu-mena",
+      "name": "Abu Mena",
+      "country": "Egypt",
+      "region": "mediterranean",
+      "lat": 30.841,
+      "lon": 29.662,
+      "inscribed": 1979,
+      "endangered": 2001,
+      "removed": 2025,
+      "status": "recovered",
+      "threats": [
+        "climate",
+        "neglect"
+      ],
+      "whc": 90,
+      "wiki": "Abu Mena",
       "summary": "A 5th-century Christian pilgrimage city. Irrigation for nearby farms raised the water table and made buildings collapse; once the water was brought under control it left the list in 2025."
     },
     {
-      "id": "butrint", "name": "Butrint", "country": "Albania", "region": "mediterranean",
-      "lat": 39.746, "lon": 20.02, "inscribed": 1992, "endangered": 1997, "removed": 2005, "status": "recovered",
-      "threats": ["looting", "neglect"], "whc": 570, "wiki": "Butrint",
+      "id": "butrint",
+      "name": "Butrint",
+      "country": "Albania",
+      "region": "mediterranean",
+      "lat": 39.746,
+      "lon": 20.02,
+      "inscribed": 1992,
+      "endangered": 1997,
+      "removed": 2005,
+      "status": "recovered",
+      "threats": [
+        "looting",
+        "neglect"
+      ],
+      "whc": 570,
+      "wiki": "Butrint",
       "summary": "Greek, Roman, Byzantine and Venetian layers in one place. The collapse of order in Albania in 1997 led to looting; a new national park took it off the list in 2005."
     },
     {
-      "id": "dubrovnik", "name": "Old City of Dubrovnik", "country": "Croatia", "region": "mediterranean",
-      "lat": 42.641, "lon": 18.108, "inscribed": 1979, "endangered": 1991, "removed": 1998, "status": "recovered",
-      "threats": ["conflict", "tourism"], "whc": 95, "wiki": "Dubrovnik",
+      "id": "dubrovnik",
+      "name": "Old City of Dubrovnik",
+      "country": "Croatia",
+      "region": "mediterranean",
+      "lat": 42.641,
+      "lon": 18.108,
+      "inscribed": 1979,
+      "endangered": 1991,
+      "removed": 1998,
+      "status": "recovered",
+      "threats": [
+        "conflict",
+        "tourism"
+      ],
+      "whc": 95,
+      "wiki": "Dubrovnik",
       "summary": "Shelled in 1991 during the siege by the Yugoslav army. Restored and off the list since 1998; today the pressure comes from mass tourism."
     },
     {
-      "id": "kotor", "name": "Natural and Culturo-Historical Region of Kotor", "country": "Montenegro", "region": "mediterranean",
-      "lat": 42.425, "lon": 18.771, "inscribed": 1979, "endangered": 1979, "removed": 2003, "status": "recovered",
-      "threats": ["climate", "development"], "whc": 125, "wiki": "Kotor",
+      "id": "kotor",
+      "name": "Natural and Culturo-Historical Region of Kotor",
+      "country": "Montenegro",
+      "region": "mediterranean",
+      "lat": 42.425,
+      "lon": 18.771,
+      "inscribed": 1979,
+      "endangered": 1979,
+      "removed": 2003,
+      "status": "recovered",
+      "threats": [
+        "climate",
+        "development"
+      ],
+      "whc": 125,
+      "wiki": "Kotor",
       "summary": "Badly damaged by the 1979 earthquake and kept on the list for 24 years. The current concern is construction around the bay."
     },
     {
-      "id": "venice", "name": "Venice and its Lagoon", "country": "Italy", "region": "mediterranean",
-      "lat": 45.438, "lon": 12.335, "inscribed": 1987, "watched": 2021, "status": "watched",
-      "threats": ["tourism", "climate", "development"], "whc": 394, "wiki": "Venice",
+      "id": "venice",
+      "name": "Venice and its Lagoon",
+      "country": "Italy",
+      "region": "mediterranean",
+      "lat": 45.438,
+      "lon": 12.335,
+      "inscribed": 1987,
+      "watched": 2021,
+      "status": "watched",
+      "threats": [
+        "tourism",
+        "climate",
+        "development"
+      ],
+      "whc": 394,
+      "wiki": "Venice",
       "summary": "UNESCO's advisers recommended adding Venice to the danger list in 2021 and again in 2023, citing mass tourism and rising seas. The Committee declined both times but keeps it under review."
     },
     {
-      "id": "kyiv", "name": "Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra", "country": "Ukraine", "region": "europe",
-      "lat": 50.453, "lon": 30.514, "inscribed": 1990, "endangered": 2023, "status": "in-danger",
-      "threats": ["conflict"], "whc": 527, "wiki": "Saint Sophia Cathedral, Kyiv",
+      "id": "kyiv",
+      "name": "Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 50.453,
+      "lon": 30.514,
+      "inscribed": 1990,
+      "endangered": 2023,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 527,
+      "wiki": "Saint Sophia Cathedral, Kyiv",
       "summary": "An 11th-century cathedral built to rival Hagia Sophia in Constantinople, and the cave monastery of the Lavra. On the danger list since 2023 because of Russian strikes on the city."
     },
     {
-      "id": "lviv", "name": "L'viv: the Ensemble of the Historic Centre", "country": "Ukraine", "region": "europe",
-      "lat": 49.842, "lon": 24.032, "inscribed": 1998, "endangered": 2023, "status": "in-danger",
-      "threats": ["conflict"], "whc": 865, "wiki": "Lviv",
+      "id": "lviv",
+      "name": "L'viv: the Ensemble of the Historic Centre",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 49.842,
+      "lon": 24.032,
+      "inscribed": 1998,
+      "endangered": 2023,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 865,
+      "wiki": "Lviv",
       "summary": "Where Polish, Jewish, Armenian and Ukrainian traditions meet. On the danger list since 2023; a missile damaged buildings in the historic centre in 2024."
     },
     {
-      "id": "odesa", "name": "The Historic Centre of Odesa", "country": "Ukraine", "region": "europe",
-      "lat": 46.485, "lon": 30.74, "inscribed": 2023, "endangered": 2023, "status": "in-danger",
-      "threats": ["conflict"], "whc": 1703, "wiki": "Odesa",
+      "id": "odesa",
+      "name": "The Historic Centre of Odesa",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 46.485,
+      "lon": 30.74,
+      "inscribed": 2023,
+      "endangered": 2023,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 1703,
+      "wiki": "Odesa",
       "summary": "A 19th-century port city, home of the Potemkin Stairs. Inscribed by emergency procedure in January 2023; that July a missile wrecked part of the Transfiguration Cathedral."
     },
     {
-      "id": "kosovo", "name": "Medieval Monuments in Kosovo", "country": "Kosovo", "region": "europe",
-      "lat": 42.547, "lon": 20.266, "inscribed": 2004, "endangered": 2006, "status": "in-danger",
-      "threats": ["conflict", "neglect"], "whc": 724, "wiki": "Visoki Dečani",
+      "id": "kosovo",
+      "name": "Medieval Monuments in Kosovo",
+      "country": "Kosovo",
+      "region": "europe",
+      "lat": 42.547,
+      "lon": 20.266,
+      "inscribed": 2004,
+      "endangered": 2006,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "neglect"
+      ],
+      "whc": 724,
+      "wiki": "Visoki Dečani",
       "summary": "Four Orthodox churches and monasteries with 13th- and 14th-century Byzantine frescoes. In danger because of political tension and the attacks of 2004."
     },
     {
-      "id": "vienna", "name": "Historic Centre of Vienna", "country": "Austria", "region": "europe",
-      "lat": 48.208, "lon": 16.373, "inscribed": 2001, "endangered": 2017, "status": "in-danger",
-      "threats": ["development"], "whc": 1033, "wiki": "St. Stephen's Cathedral, Vienna",
+      "id": "vienna",
+      "name": "Historic Centre of Vienna",
+      "country": "Austria",
+      "region": "europe",
+      "lat": 48.208,
+      "lon": 16.373,
+      "inscribed": 2001,
+      "endangered": 2017,
+      "status": "in-danger",
+      "threats": [
+        "development"
+      ],
+      "whc": 1033,
+      "wiki": "St. Stephen's Cathedral, Vienna",
       "summary": "Baroque palaces, the Ringstrasse and the city of music. Put on the list over a high-rise project at the Heumarkt that would break the skyline of the historic centre."
     },
     {
-      "id": "dresden", "name": "Dresden Elbe Valley", "country": "Germany", "region": "europe",
-      "lat": 51.065, "lon": 13.77, "inscribed": 2004, "endangered": 2006, "removed": 2009, "status": "delisted",
-      "threats": ["development"], "whc": 1156, "wiki": "Dresden Elbe Valley",
+      "id": "dresden",
+      "name": "Dresden Elbe Valley",
+      "country": "Germany",
+      "region": "europe",
+      "lat": 51.065,
+      "lon": 13.77,
+      "inscribed": 2004,
+      "endangered": 2006,
+      "removed": 2009,
+      "status": "delisted",
+      "threats": [
+        "development"
+      ],
+      "whc": 1156,
+      "wiki": "Dresden Elbe Valley",
       "summary": "Stripped of World Heritage status in 2009 after the city built the four-lane Waldschlösschen Bridge across the protected landscape."
     },
     {
-      "id": "liverpool", "name": "Liverpool – Maritime Mercantile City", "country": "United Kingdom", "region": "europe",
-      "lat": 53.405, "lon": -2.995, "inscribed": 2004, "endangered": 2012, "removed": 2021, "status": "delisted",
-      "threats": ["development"], "whc": 1150, "wiki": "Liverpool Maritime Mercantile City",
+      "id": "liverpool",
+      "name": "Liverpool – Maritime Mercantile City",
+      "country": "United Kingdom",
+      "region": "europe",
+      "lat": 53.405,
+      "lon": -2.995,
+      "inscribed": 2004,
+      "endangered": 2012,
+      "removed": 2021,
+      "status": "delisted",
+      "threats": [
+        "development"
+      ],
+      "whc": 1150,
+      "wiki": "Liverpool Maritime Mercantile City",
       "summary": "Stripped of its status in 2021 over the Liverpool Waters towers and a new football stadium on the historic docks."
     },
     {
-      "id": "cologne", "name": "Cologne Cathedral", "country": "Germany", "region": "europe",
-      "lat": 50.941, "lon": 6.958, "inscribed": 1996, "endangered": 2004, "removed": 2006, "status": "recovered",
-      "threats": ["development"], "whc": 292, "wiki": "Cologne Cathedral",
+      "id": "cologne",
+      "name": "Cologne Cathedral",
+      "country": "Germany",
+      "region": "europe",
+      "lat": 50.941,
+      "lon": 6.958,
+      "inscribed": 1996,
+      "endangered": 2004,
+      "removed": 2006,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 292,
+      "wiki": "Cologne Cathedral",
       "summary": "Put on the list over plans for high-rises across the Rhine that would crowd the cathedral's skyline. Cologne scaled them back and the site left the list in 2006."
+    },
+    {
+      "id": "timbuktu",
+      "name": "Timbuktu",
+      "country": "Mali",
+      "region": "africa",
+      "lat": 16.773,
+      "lon": -3.007,
+      "inscribed": 1988,
+      "endangered": 2012,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 119,
+      "wiki": "Timbuktu",
+      "kind": "cultural",
+      "summary": "A centre of Islamic scholarship whose earthen mosques and saints' tombs date from the 14th century. Armed groups smashed 14 of its mausoleums in 2012; they were rebuilt by local masons, but insecurity keeps the city on the list."
+    },
+    {
+      "id": "askia",
+      "name": "Tomb of Askia",
+      "country": "Mali",
+      "region": "africa",
+      "lat": 16.29,
+      "lon": -0.044,
+      "inscribed": 2004,
+      "endangered": 2012,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "neglect"
+      ],
+      "whc": 1139,
+      "wiki": "Tomb of Askia",
+      "kind": "cultural",
+      "summary": "A 17-metre mud-brick pyramid built in 1495 for the Songhai emperor Askia Mohammad I. Listed in danger after armed groups took Gao in 2012."
+    },
+    {
+      "id": "djenne",
+      "name": "Old Towns of Djenné",
+      "country": "Mali",
+      "region": "africa",
+      "lat": 13.906,
+      "lon": -4.555,
+      "inscribed": 1988,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development",
+        "neglect"
+      ],
+      "whc": 116,
+      "wiki": "Great Mosque of Djenné",
+      "kind": "cultural",
+      "summary": "Home of the largest mud-brick building in the world, replastered every year by the whole town. Insecurity, new buildings and erosion of the archaeological mounds put it on the list."
+    },
+    {
+      "id": "air-tenere",
+      "name": "Aïr and Ténéré Natural Reserves",
+      "country": "Niger",
+      "region": "africa",
+      "lat": 18.5,
+      "lon": 9.0,
+      "inscribed": 1991,
+      "endangered": 1992,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "poaching"
+      ],
+      "whc": 573,
+      "wiki": "Aïr and Ténéré National Nature Reserve",
+      "kind": "natural",
+      "summary": "The largest protected area in Africa, a desert of volcanic massifs and dunes. Rebellion in the 1990s and poaching wiped out most of its addax and dama gazelles."
+    },
+    {
+      "id": "nimba",
+      "name": "Mount Nimba Strict Nature Reserve",
+      "country": "Guinea and Côte d'Ivoire",
+      "region": "africa",
+      "lat": 7.6,
+      "lon": -8.4,
+      "inscribed": 1981,
+      "endangered": 1992,
+      "status": "in-danger",
+      "threats": [
+        "extraction",
+        "conflict"
+      ],
+      "whc": 155,
+      "wiki": "Mount Nimba Strict Nature Reserve",
+      "kind": "natural",
+      "summary": "A mountain of montane forest and grassland with species found nowhere else, such as the viviparous Nimba toad. An iron-ore mining concession and refugees from neighbouring wars put it on the list."
+    },
+    {
+      "id": "manovo",
+      "name": "Manovo-Gounda St Floris National Park",
+      "country": "Central African Republic",
+      "region": "africa",
+      "lat": 8.9,
+      "lon": 21.3,
+      "inscribed": 1988,
+      "endangered": 1997,
+      "status": "in-danger",
+      "threats": [
+        "poaching",
+        "conflict"
+      ],
+      "whc": 475,
+      "wiki": "Manovo-Gounda St. Floris National Park",
+      "kind": "natural",
+      "summary": "Once home to black rhinos, elephants and leopards. Heavily armed poachers and the country's civil war have emptied much of the savanna."
+    },
+    {
+      "id": "virunga",
+      "name": "Virunga National Park",
+      "country": "DR Congo",
+      "region": "africa",
+      "lat": -0.9,
+      "lon": 29.2,
+      "inscribed": 1979,
+      "endangered": 1994,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "poaching",
+        "extraction"
+      ],
+      "whc": 63,
+      "wiki": "Virunga National Park",
+      "kind": "natural",
+      "summary": "Africa's oldest national park and a refuge of the mountain gorilla. More than 200 rangers have been killed protecting it; armed groups, charcoal trade and oil exploration press on it."
+    },
+    {
+      "id": "garamba",
+      "name": "Garamba National Park",
+      "country": "DR Congo",
+      "region": "africa",
+      "lat": 4.15,
+      "lon": 29.25,
+      "inscribed": 1980,
+      "endangered": 1996,
+      "status": "in-danger",
+      "threats": [
+        "poaching",
+        "conflict"
+      ],
+      "whc": 136,
+      "wiki": "Garamba National Park",
+      "kind": "natural",
+      "summary": "The last home of the northern white rhino in the wild, until poachers killed them off in the 2000s. Elephants are still hunted from helicopters and by armed groups."
+    },
+    {
+      "id": "kahuzi-biega",
+      "name": "Kahuzi-Biega National Park",
+      "country": "DR Congo",
+      "region": "africa",
+      "lat": -2.3,
+      "lon": 28.75,
+      "inscribed": 1980,
+      "endangered": 1997,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "poaching"
+      ],
+      "whc": 137,
+      "wiki": "Kahuzi-Biéga National Park",
+      "kind": "natural",
+      "summary": "Lowland forest and bamboo slopes home to eastern lowland gorillas. Militias, mining and refugee movements after 1994 took a heavy toll."
+    },
+    {
+      "id": "okapi",
+      "name": "Okapi Wildlife Reserve",
+      "country": "DR Congo",
+      "region": "africa",
+      "lat": 1.5,
+      "lon": 28.5,
+      "inscribed": 1996,
+      "endangered": 1997,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "extraction",
+        "poaching"
+      ],
+      "whc": 718,
+      "wiki": "Okapi Wildlife Reserve",
+      "kind": "natural",
+      "summary": "A fifth of the Ituri forest, home to the okapi and thousands of Mbuti people. Gold mining and armed raids, including the killing of rangers and okapis in 2012, keep it on the list."
+    },
+    {
+      "id": "salonga",
+      "name": "Salonga National Park",
+      "country": "DR Congo",
+      "region": "africa",
+      "lat": -2.0,
+      "lon": 21.0,
+      "inscribed": 1984,
+      "endangered": 1999,
+      "removed": 2021,
+      "status": "recovered",
+      "threats": [
+        "poaching"
+      ],
+      "whc": 280,
+      "wiki": "Salonga National Park",
+      "kind": "natural",
+      "summary": "Africa's largest tropical rainforest reserve and a stronghold of the bonobo. Better patrols and the cancellation of oil concessions took it off the list in 2021."
+    },
+    {
+      "id": "simien",
+      "name": "Simien National Park",
+      "country": "Ethiopia",
+      "region": "africa",
+      "lat": 13.18,
+      "lon": 38.07,
+      "inscribed": 1978,
+      "endangered": 1996,
+      "removed": 2017,
+      "status": "recovered",
+      "threats": [
+        "development",
+        "poaching"
+      ],
+      "whc": 9,
+      "wiki": "Simien Mountains National Park",
+      "kind": "natural",
+      "summary": "Jagged highlands home to the Ethiopian wolf and the walia ibex. After a road was rerouted and villages moved out of the core, it left the list in 2017."
+    },
+    {
+      "id": "comoe",
+      "name": "Comoé National Park",
+      "country": "Côte d'Ivoire",
+      "region": "africa",
+      "lat": 8.75,
+      "lon": -3.8,
+      "inscribed": 1983,
+      "endangered": 2003,
+      "removed": 2017,
+      "status": "recovered",
+      "threats": [
+        "conflict",
+        "poaching"
+      ],
+      "whc": 227,
+      "wiki": "Comoé National Park",
+      "kind": "natural",
+      "summary": "One of West Africa's largest parks, overrun by poachers during the civil war. Recovering elephant and chimpanzee numbers took it off the list in 2017."
+    },
+    {
+      "id": "niokolo-koba",
+      "name": "Niokolo-Koba National Park",
+      "country": "Senegal",
+      "region": "africa",
+      "lat": 13.0,
+      "lon": -13.0,
+      "inscribed": 1981,
+      "endangered": 2007,
+      "removed": 2024,
+      "status": "recovered",
+      "threats": [
+        "poaching",
+        "development"
+      ],
+      "whc": 153,
+      "wiki": "Niokolo-Koba National Park",
+      "kind": "natural",
+      "summary": "Gallery forests and savanna along the Gambia river with the last lions of Senegal. After years of anti-poaching work, it came off the list in 2024."
+    },
+    {
+      "id": "selous",
+      "name": "Selous Game Reserve",
+      "country": "Tanzania",
+      "region": "africa",
+      "lat": -8.5,
+      "lon": 37.5,
+      "inscribed": 1982,
+      "endangered": 2014,
+      "status": "in-danger",
+      "threats": [
+        "poaching",
+        "extraction"
+      ],
+      "whc": 199,
+      "wiki": "Nyerere National Park",
+      "kind": "natural",
+      "summary": "One of the largest wildlife reserves in Africa. Poachers killed around 90% of its elephants in four decades, and the Julius Nyerere dam has flooded part of it."
+    },
+    {
+      "id": "turkana",
+      "name": "Lake Turkana National Parks",
+      "country": "Kenya",
+      "region": "africa",
+      "lat": 3.6,
+      "lon": 36.1,
+      "inscribed": 1997,
+      "endangered": 2018,
+      "status": "in-danger",
+      "threats": [
+        "extraction",
+        "climate"
+      ],
+      "whc": 801,
+      "wiki": "Lake Turkana National Parks",
+      "kind": "natural",
+      "summary": "The world's largest desert lake and a key site for human fossils. The Gibe III dam and sugar plantations upstream in Ethiopia are cutting off the water that feeds it."
+    },
+    {
+      "id": "atsinanana",
+      "name": "Rainforests of the Atsinanana",
+      "country": "Madagascar",
+      "region": "africa",
+      "lat": -15.7,
+      "lon": 50.0,
+      "inscribed": 2007,
+      "endangered": 2010,
+      "removed": 2025,
+      "status": "recovered",
+      "threats": [
+        "extraction",
+        "poaching"
+      ],
+      "whc": 1257,
+      "wiki": "Rainforests of the Atsinanana",
+      "kind": "natural",
+      "summary": "Six parks with lemurs and plants found nowhere else. Listed in danger after illegal rosewood logging boomed in 2009; it came off the list in 2025."
+    },
+    {
+      "id": "kilwa",
+      "name": "Ruins of Kilwa Kisiwani and Songo Mnara",
+      "country": "Tanzania",
+      "region": "africa",
+      "lat": -8.96,
+      "lon": 39.51,
+      "inscribed": 1981,
+      "endangered": 2004,
+      "removed": 2014,
+      "status": "recovered",
+      "threats": [
+        "neglect",
+        "climate"
+      ],
+      "whc": 144,
+      "wiki": "Kilwa Kisiwani",
+      "kind": "cultural",
+      "summary": "Swahili trading ports that once controlled the gold trade. Sea erosion and collapsing walls were stabilised and the site left the list in 2014."
+    },
+    {
+      "id": "everglades",
+      "name": "Everglades National Park",
+      "country": "United States",
+      "region": "americas",
+      "lat": 25.3,
+      "lon": -80.9,
+      "inscribed": 1979,
+      "endangered": 2010,
+      "status": "in-danger",
+      "threats": [
+        "development",
+        "climate"
+      ],
+      "whc": 76,
+      "wiki": "Everglades National Park",
+      "kind": "natural",
+      "summary": "A river of grass draining into Florida Bay. Back on the list since 2010, after an earlier spell from 1993 to 2007, because canals, farming and urban growth have cut its water by more than half."
+    },
+    {
+      "id": "gulf-california",
+      "name": "Islands and Protected Areas of the Gulf of California",
+      "country": "Mexico",
+      "region": "americas",
+      "lat": 31.0,
+      "lon": -114.3,
+      "inscribed": 2005,
+      "endangered": 2019,
+      "status": "in-danger",
+      "threats": [
+        "poaching"
+      ],
+      "whc": 1182,
+      "wiki": "Vaquita",
+      "kind": "natural",
+      "summary": "A sea Jacques Cousteau called the aquarium of the world. Illegal gillnets set for the totoaba fish have pushed the vaquita, the smallest porpoise, to around ten animals."
+    },
+    {
+      "id": "rio-platano",
+      "name": "Río Plátano Biosphere Reserve",
+      "country": "Honduras",
+      "region": "americas",
+      "lat": 15.7,
+      "lon": -84.9,
+      "inscribed": 1982,
+      "endangered": 2011,
+      "status": "in-danger",
+      "threats": [
+        "development",
+        "poaching"
+      ],
+      "whc": 196,
+      "wiki": "Río Plátano Biosphere Reserve",
+      "kind": "natural",
+      "summary": "One of the last large tropical forests in Central America. Cattle ranching, illegal logging and drug trafficking routes keep it on the list since 2011."
+    },
+    {
+      "id": "portobelo",
+      "name": "Fortifications of Portobelo and San Lorenzo",
+      "country": "Panama",
+      "region": "americas",
+      "lat": 9.55,
+      "lon": -79.65,
+      "inscribed": 1980,
+      "endangered": 2012,
+      "status": "in-danger",
+      "threats": [
+        "neglect",
+        "development"
+      ],
+      "whc": 135,
+      "wiki": "Portobelo, Colón",
+      "kind": "cultural",
+      "summary": "Spanish forts that guarded the silver route across the isthmus. Walls are crumbling into the sea for lack of maintenance and are hemmed in by new building."
+    },
+    {
+      "id": "coro",
+      "name": "Coro and its Port",
+      "country": "Venezuela",
+      "region": "americas",
+      "lat": 11.41,
+      "lon": -69.68,
+      "inscribed": 1993,
+      "endangered": 2005,
+      "status": "in-danger",
+      "threats": [
+        "climate",
+        "neglect"
+      ],
+      "whc": 658,
+      "wiki": "Santa Ana de Coro",
+      "kind": "cultural",
+      "summary": "The only surviving Caribbean town built mainly in earth, in a mix of Spanish and Dutch styles. Torrential rain in 2004 and 2005 damaged hundreds of houses."
+    },
+    {
+      "id": "chan-chan",
+      "name": "Chan Chan Archaeological Zone",
+      "country": "Peru",
+      "region": "americas",
+      "lat": -8.11,
+      "lon": -79.07,
+      "inscribed": 1986,
+      "endangered": 1986,
+      "status": "in-danger",
+      "threats": [
+        "climate",
+        "neglect"
+      ],
+      "whc": 366,
+      "wiki": "Chan Chan",
+      "kind": "cultural",
+      "summary": "Capital of the Chimú kingdom and the largest adobe city of the pre-Columbian Americas. On the list since its inscription: El Niño rains melt its walls."
+    },
+    {
+      "id": "potosi",
+      "name": "City of Potosí",
+      "country": "Bolivia",
+      "region": "americas",
+      "lat": -19.59,
+      "lon": -65.75,
+      "inscribed": 1987,
+      "endangered": 2014,
+      "status": "in-danger",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 420,
+      "wiki": "Potosí",
+      "kind": "cultural",
+      "summary": "The silver mountain that financed the Spanish Empire. Centuries of uncontrolled mining are making the summit of Cerro Rico cave in."
+    },
+    {
+      "id": "humberstone",
+      "name": "Humberstone and Santa Laura Saltpeter Works",
+      "country": "Chile",
+      "region": "americas",
+      "lat": -20.2,
+      "lon": -69.8,
+      "inscribed": 2005,
+      "endangered": 2005,
+      "removed": 2019,
+      "status": "recovered",
+      "threats": [
+        "neglect",
+        "climate"
+      ],
+      "whc": 1178,
+      "wiki": "Humberstone and Santa Laura Saltpeter Works",
+      "kind": "cultural",
+      "summary": "Company towns of the saltpetre boom in the Atacama desert. Listed in danger on inscription; emergency repairs took them off in 2019."
+    },
+    {
+      "id": "belize-reef",
+      "name": "Belize Barrier Reef Reserve System",
+      "country": "Belize",
+      "region": "americas",
+      "lat": 17.3,
+      "lon": -87.8,
+      "inscribed": 1996,
+      "endangered": 2009,
+      "removed": 2018,
+      "status": "recovered",
+      "threats": [
+        "extraction",
+        "development"
+      ],
+      "whc": 764,
+      "wiki": "Great Blue Hole",
+      "kind": "natural",
+      "summary": "The largest barrier reef in the northern hemisphere. Belize banned offshore oil drilling in 2017 and the reef came off the list a year later."
+    },
+    {
+      "id": "galapagos",
+      "name": "Galápagos Islands",
+      "country": "Ecuador",
+      "region": "americas",
+      "lat": -0.6,
+      "lon": -90.5,
+      "inscribed": 1978,
+      "endangered": 2007,
+      "removed": 2010,
+      "status": "recovered",
+      "threats": [
+        "tourism",
+        "development"
+      ],
+      "whc": 1,
+      "wiki": "Galápagos Islands",
+      "kind": "natural",
+      "summary": "The first site ever inscribed on the World Heritage List. Tourism, migration and invasive species put it in danger for three years."
+    },
+    {
+      "id": "los-katios",
+      "name": "Los Katíos National Park",
+      "country": "Colombia",
+      "region": "americas",
+      "lat": 7.8,
+      "lon": -77.1,
+      "inscribed": 1994,
+      "endangered": 2009,
+      "removed": 2015,
+      "status": "recovered",
+      "threats": [
+        "extraction",
+        "conflict"
+      ],
+      "whc": 711,
+      "wiki": "Los Katíos National Park",
+      "kind": "natural",
+      "summary": "Forests and wetlands on the border with Panama, hit by illegal logging and armed conflict. It came off the list in 2015."
+    },
+    {
+      "id": "jam",
+      "name": "Minaret and Archaeological Remains of Jam",
+      "country": "Afghanistan",
+      "region": "asia-pacific",
+      "lat": 34.396,
+      "lon": 64.516,
+      "inscribed": 2002,
+      "endangered": 2002,
+      "status": "in-danger",
+      "threats": [
+        "looting",
+        "climate",
+        "neglect"
+      ],
+      "whc": 211,
+      "wiki": "Minaret of Jam",
+      "kind": "cultural",
+      "summary": "A 65-metre brick minaret from the 12th century in a remote valley. Looters dig the ruins around it and the river is undermining its foundations."
+    },
+    {
+      "id": "bamiyan",
+      "name": "Cultural Landscape of the Bamiyan Valley",
+      "country": "Afghanistan",
+      "region": "asia-pacific",
+      "lat": 34.83,
+      "lon": 67.83,
+      "inscribed": 2003,
+      "endangered": 2003,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "neglect"
+      ],
+      "whc": 208,
+      "wiki": "Buddhas of Bamiyan",
+      "kind": "cultural",
+      "summary": "The valley where the Taliban blew up two giant 6th-century Buddhas in 2001. Caves, monasteries and fragile cliffs remain at risk."
+    },
+    {
+      "id": "shakhrisyabz",
+      "name": "Historic Centre of Shakhrisyabz",
+      "country": "Uzbekistan",
+      "region": "asia-pacific",
+      "lat": 39.05,
+      "lon": 66.83,
+      "inscribed": 2000,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "development"
+      ],
+      "whc": 885,
+      "wiki": "Shahrisabz",
+      "kind": "cultural",
+      "summary": "Birthplace of Timur, with the ruins of his Ak-Saray palace. Whole historic quarters were cleared in 2014 for a tourist park."
+    },
+    {
+      "id": "sumatra",
+      "name": "Tropical Rainforest Heritage of Sumatra",
+      "country": "Indonesia",
+      "region": "asia-pacific",
+      "lat": 3.7,
+      "lon": 97.4,
+      "inscribed": 2004,
+      "endangered": 2011,
+      "status": "in-danger",
+      "threats": [
+        "development",
+        "poaching"
+      ],
+      "whc": 1167,
+      "wiki": "Tropical Rainforest Heritage of Sumatra",
+      "kind": "natural",
+      "summary": "The only place where orangutans, tigers, rhinos and elephants share a forest. Roads, plantations and poaching are fragmenting it."
+    },
+    {
+      "id": "rennell",
+      "name": "East Rennell",
+      "country": "Solomon Islands",
+      "region": "asia-pacific",
+      "lat": -11.7,
+      "lon": 160.3,
+      "inscribed": 1998,
+      "endangered": 2013,
+      "status": "in-danger",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 854,
+      "wiki": "East Rennell",
+      "kind": "natural",
+      "summary": "The largest raised coral atoll in the world, run by its customary owners. Logging nearby and invasive rats threaten its birds and lake."
+    },
+    {
+      "id": "nan-madol",
+      "name": "Nan Madol",
+      "country": "Micronesia",
+      "region": "asia-pacific",
+      "lat": 6.84,
+      "lon": 158.33,
+      "inscribed": 2016,
+      "endangered": 2016,
+      "status": "in-danger",
+      "threats": [
+        "climate",
+        "neglect"
+      ],
+      "whc": 1503,
+      "wiki": "Nan Madol",
+      "kind": "cultural",
+      "summary": "Nearly a hundred artificial islets of basalt built between 1200 and 1500. Mangroves and silt are filling the canals and pushing the walls apart."
+    },
+    {
+      "id": "angkor",
+      "name": "Angkor",
+      "country": "Cambodia",
+      "region": "asia-pacific",
+      "lat": 13.41,
+      "lon": 103.87,
+      "inscribed": 1992,
+      "endangered": 1992,
+      "removed": 2004,
+      "status": "recovered",
+      "threats": [
+        "looting",
+        "neglect"
+      ],
+      "whc": 668,
+      "wiki": "Angkor Wat",
+      "kind": "cultural",
+      "summary": "Capital of the Khmer Empire, inscribed and listed in danger together after decades of war and looting. Twelve years of international work took it off the list in 2004."
+    },
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu Valley",
+      "country": "Nepal",
+      "region": "asia-pacific",
+      "lat": 27.7,
+      "lon": 85.31,
+      "inscribed": 1979,
+      "endangered": 2003,
+      "removed": 2007,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 121,
+      "wiki": "Kathmandu Durbar Square",
+      "kind": "cultural",
+      "summary": "Seven groups of Hindu and Buddhist monuments. Uncontrolled building put it in danger until 2007; the 2015 earthquake later brought down several temples."
+    },
+    {
+      "id": "cordilleras",
+      "name": "Rice Terraces of the Philippine Cordilleras",
+      "country": "Philippines",
+      "region": "asia-pacific",
+      "lat": 16.93,
+      "lon": 121.06,
+      "inscribed": 1995,
+      "endangered": 2001,
+      "removed": 2012,
+      "status": "recovered",
+      "threats": [
+        "neglect"
+      ],
+      "whc": 722,
+      "wiki": "Rice Terraces of the Philippine Cordilleras",
+      "kind": "cultural",
+      "summary": "Terraces carved into the mountains by the Ifugao over 2,000 years. Abandoned as young people left, they were restored by local programmes."
+    },
+    {
+      "id": "great-barrier-reef",
+      "name": "Great Barrier Reef",
+      "country": "Australia",
+      "region": "asia-pacific",
+      "lat": -18.3,
+      "lon": 147.7,
+      "inscribed": 1981,
+      "watched": 2021,
+      "status": "watched",
+      "threats": [
+        "climate",
+        "development"
+      ],
+      "whc": 154,
+      "wiki": "Great Barrier Reef",
+      "kind": "natural",
+      "summary": "Six mass bleaching events since 2016. UNESCO's advisers recommended listing it in danger in 2021 and 2023; Australia lobbied against it and the Committee declined."
+    },
+    {
+      "id": "oman-oryx",
+      "name": "Arabian Oryx Sanctuary",
+      "country": "Oman",
+      "region": "middle-east",
+      "lat": 19.9,
+      "lon": 56.7,
+      "inscribed": 1994,
+      "removed": 2007,
+      "status": "delisted",
+      "threats": [
+        "extraction",
+        "poaching"
+      ],
+      "whc": 654,
+      "wiki": "Arabian Oryx Sanctuary",
+      "kind": "natural",
+      "summary": "The first site ever removed from the World Heritage List. Oman cut the sanctuary by 90% to open it to oil prospecting, after poaching had brought the oryx down to four breeding pairs."
     }
   ]
 }
