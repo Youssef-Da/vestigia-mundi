@@ -19,14 +19,14 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/timeline.gif" alt="The timeline plays from 1979 to 2026 and the map fills with sites in danger, mostly across Syria, Iraq, Palestine, Yemen, Libya and Ukraine" width="100%">
+  <img src="docs/img/timeline.gif" alt="The timeline plays from 1979 to 2026 and the world map fills with sites in danger, densest across the Middle East, the Sahel and the Congo basin" width="100%">
 </p>
 
 ---
 
 **Vestigia Mundi** (Latin for "traces of the world") maps the places UNESCO considers at risk of losing what made them World Heritage in the first place: cities shelled in civil wars, temples blown up on camera, rock art chipped off for collectors, historic centres crowded by towers. It also keeps the other side of the story: the sites that were restored and left the list, and the two that were stripped of their status altogether.
 
-The first phase covers **Europe, the Mediterranean and the Middle East**, the part of the world where the danger list has grown fastest since 2011.
+It covers **78 sites in more than 40 countries**, cultural and natural: 52 in danger today, 21 that recovered, 2 under watch and the 3 that were delisted. Armed conflict is a threat at 35 of the 52.
 
 <table>
   <tr>
@@ -36,7 +36,7 @@ The first phase covers **Europe, the Mediterranean and the Middle East**, the pa
     </td>
     <td width="33%" valign="top">
       <h4>Forty-seven years in one slider</h4>
-      Drag the timeline or press play to watch the list grow, from Kotor after the 1979 earthquake to Syria in 2013, Libya in 2016 and Ukraine in 2023.
+      Drag the timeline or press play to watch the list grow, from Kotor after the 1979 earthquake to the Congo basin in the 1990s, Syria in 2013, Libya in 2016 and Ukraine in 2023.
     </td>
     <td width="33%" valign="top">
       <h4>Photos with proper credit</h4>
@@ -55,9 +55,15 @@ The first phase covers **Europe, the Mediterranean and the Middle East**, the pa
     <td align="center"><sub>On a phone: Odesa</sub></td>
   </tr>
   <tr>
-    <td width="68%"><img src="docs/img/year-2005.png" alt="The atlas set to 2005, with only a handful of sites in danger"></td>
+    <td colspan="2"><img src="docs/img/dossier-virunga.png" alt="Dossier of Virunga National Park, a natural site in DR Congo"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Natural sites too: Virunga, where more than 200 rangers have been killed</sub></td>
+  </tr>
+  <tr>
+    <td width="68%"><img src="docs/img/year-2005.png" alt="The atlas set to 2005, with far fewer sites in danger"></td>
     <td width="32%" valign="middle">
-      <sub>The same map in 2005. Six sites were in danger across the whole region; today there are 27, and armed conflict is a threat at 24 of them.</sub>
+      <sub>The same map in 2005: 24 sites in danger. Today there are 52, and most of the new ones are in war zones.</sub>
     </td>
   </tr>
 </table>
@@ -73,69 +79,135 @@ Each site is drawn with a different shape, so the map still reads without colour
 | <img src="docs/img/glyph-recovered.svg" width="14" alt=""> | **Recovered** | Was on the list and came off after conservation work (Dubrovnik, Bam, Bethlehem…). |
 | <img src="docs/img/glyph-delisted.svg" width="14" alt=""> | **Delisted** | Lost World Heritage status for good (Dresden in 2009, Liverpool in 2021). |
 
-Filters narrow the map by status, region and threat: armed conflict, looting, development, climate and disaster, neglect and tourism. Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to close a dossier. Every dossier has its own address (`#palmyra`, `#odesa`) and the timeline can be linked to a year (`?year=2005`).
+Filters narrow the map by status, region and threat: armed conflict, looting, poaching, mining, oil and dams, development, climate and disaster, neglect and tourism. Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to close a dossier. Every dossier has its own address (`#palmyra`, `#odesa`) and the timeline can be linked to a year (`?year=2005`).
 
 ## The sites
+
+The atlas holds every site on the List of World Heritage in Danger, plus the ones that came off it and the three that lost their status. Each name links to its UNESCO record.
 
 <details>
 <summary><b>Europe</b> · 8 sites</summary>
 
-| Site | Country | Status | Years |
-|---|---|---|---|
-| [Historic Centre of Vienna](https://whc.unesco.org/en/list/1033/) | Austria | In danger | since 2017 |
-| [Medieval Monuments in Kosovo](https://whc.unesco.org/en/list/724/) | Kosovo | In danger | since 2006 |
-| [Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra](https://whc.unesco.org/en/list/527/) | Ukraine | In danger | since 2023 |
-| [L'viv: the Ensemble of the Historic Centre](https://whc.unesco.org/en/list/865/) | Ukraine | In danger | since 2023 |
-| [The Historic Centre of Odesa](https://whc.unesco.org/en/list/1703/) | Ukraine | In danger | since 2023 |
-| [Dresden Elbe Valley](https://whc.unesco.org/en/list/1156/) | Germany | Delisted | 2006–2009 |
-| [Liverpool – Maritime Mercantile City](https://whc.unesco.org/en/list/1150/) | United Kingdom | Delisted | 2012–2021 |
-| [Cologne Cathedral](https://whc.unesco.org/en/list/292/) | Germany | Recovered | 2004–2006 |
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [Historic Centre of Vienna](https://whc.unesco.org/en/list/1033/) | Austria | Cultural | In danger | since 2017 |
+| [Medieval Monuments in Kosovo](https://whc.unesco.org/en/list/724/) | Kosovo | Cultural | In danger | since 2006 |
+| [Kyiv: Saint-Sophia Cathedral and Kyiv-Pechersk Lavra](https://whc.unesco.org/en/list/527/) | Ukraine | Cultural | In danger | since 2023 |
+| [L'viv: the Ensemble of the Historic Centre](https://whc.unesco.org/en/list/865/) | Ukraine | Cultural | In danger | since 2023 |
+| [The Historic Centre of Odesa](https://whc.unesco.org/en/list/1703/) | Ukraine | Cultural | In danger | since 2023 |
+| [Dresden Elbe Valley](https://whc.unesco.org/en/list/1156/) | Germany | Cultural | Delisted | 2006–2009 |
+| [Liverpool – Maritime Mercantile City](https://whc.unesco.org/en/list/1150/) | United Kingdom | Cultural | Delisted | 2012–2021 |
+| [Cologne Cathedral](https://whc.unesco.org/en/list/292/) | Germany | Cultural | Recovered | 2004–2006 |
 
 </details>
 
 <details>
 <summary><b>Mediterranean</b> · 10 sites</summary>
 
-| Site | Country | Status | Years |
-|---|---|---|---|
-| [Archaeological Site of Cyrene](https://whc.unesco.org/en/list/190/) | Libya | In danger | since 2016 |
-| [Archaeological Site of Leptis Magna](https://whc.unesco.org/en/list/183/) | Libya | In danger | since 2016 |
-| [Archaeological Site of Sabratha](https://whc.unesco.org/en/list/184/) | Libya | In danger | since 2016 |
-| [Rock-Art Sites of Tadrart Acacus](https://whc.unesco.org/en/list/287/) | Libya | In danger | since 2016 |
-| [Venice and its Lagoon](https://whc.unesco.org/en/list/394/) | Italy | Under watch | since 2021 |
-| [Butrint](https://whc.unesco.org/en/list/570/) | Albania | Recovered | 1997–2005 |
-| [Old City of Dubrovnik](https://whc.unesco.org/en/list/95/) | Croatia | Recovered | 1991–1998 |
-| [Abu Mena](https://whc.unesco.org/en/list/90/) | Egypt | Recovered | 2001–2025 |
-| [Old Town of Ghadamès](https://whc.unesco.org/en/list/362/) | Libya | Recovered | 2016–2025 |
-| [Natural and Culturo-Historical Region of Kotor](https://whc.unesco.org/en/list/125/) | Montenegro | Recovered | 1979–2003 |
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [Archaeological Site of Cyrene](https://whc.unesco.org/en/list/190/) | Libya | Cultural | In danger | since 2016 |
+| [Archaeological Site of Leptis Magna](https://whc.unesco.org/en/list/183/) | Libya | Cultural | In danger | since 2016 |
+| [Archaeological Site of Sabratha](https://whc.unesco.org/en/list/184/) | Libya | Cultural | In danger | since 2016 |
+| [Rock-Art Sites of Tadrart Acacus](https://whc.unesco.org/en/list/287/) | Libya | Cultural | In danger | since 2016 |
+| [Venice and its Lagoon](https://whc.unesco.org/en/list/394/) | Italy | Cultural | Under watch | since 2021 |
+| [Butrint](https://whc.unesco.org/en/list/570/) | Albania | Cultural | Recovered | 1997–2005 |
+| [Old City of Dubrovnik](https://whc.unesco.org/en/list/95/) | Croatia | Cultural | Recovered | 1991–1998 |
+| [Abu Mena](https://whc.unesco.org/en/list/90/) | Egypt | Cultural | Recovered | 2001–2025 |
+| [Old Town of Ghadamès](https://whc.unesco.org/en/list/362/) | Libya | Cultural | Recovered | 2016–2025 |
+| [Natural and Culturo-Historical Region of Kotor](https://whc.unesco.org/en/list/125/) | Montenegro | Cultural | Recovered | 1979–2003 |
 
 </details>
 
-<details open>
-<summary><b>Middle East</b> · 20 sites</summary>
+<details>
+<summary><b>Middle East</b> · 21 sites</summary>
 
-| Site | Country | Status | Years |
-|---|---|---|---|
-| [Ashur (Qal'at Sherqat)](https://whc.unesco.org/en/list/1130/) | Iraq | In danger | since 2003 |
-| [Hatra](https://whc.unesco.org/en/list/277/) | Iraq | In danger | since 2015 |
-| [Samarra Archaeological City](https://whc.unesco.org/en/list/276/) | Iraq | In danger | since 2007 |
-| [Rachid Karami International Fair, Tripoli](https://whc.unesco.org/en/list/1702/) | Lebanon | In danger | since 2023 |
-| [Battir: Land of Olives and Vines](https://whc.unesco.org/en/list/1492/) | Palestine | In danger | since 2014 |
-| [Hebron/Al-Khalil Old Town](https://whc.unesco.org/en/list/1565/) | Palestine | In danger | since 2017 |
-| [Saint Hilarion Monastery (Tell Umm Amer)](https://whc.unesco.org/en/danger/) | Palestine (Gaza) | In danger | since 2024 |
-| [Old City of Jerusalem and its Walls](https://whc.unesco.org/en/list/148/) | Palestine (occupied East Jerusalem) | In danger | since 1982 |
-| [Ancient City of Aleppo](https://whc.unesco.org/en/list/21/) | Syria | In danger | since 2013 |
-| [Ancient City of Bosra](https://whc.unesco.org/en/list/22/) | Syria | In danger | since 2013 |
-| [Ancient City of Damascus](https://whc.unesco.org/en/list/20/) | Syria | In danger | since 2013 |
-| [Ancient Villages of Northern Syria](https://whc.unesco.org/en/list/1348/) | Syria | In danger | since 2013 |
-| [Crac des Chevaliers and Qal'at Salah El-Din](https://whc.unesco.org/en/list/1229/) | Syria | In danger | since 2013 |
-| [Site of Palmyra](https://whc.unesco.org/en/list/23/) | Syria | In danger | since 2013 |
-| [Historic Town of Zabid](https://whc.unesco.org/en/list/611/) | Yemen | In danger | since 2000 |
-| [Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/) | Yemen | In danger | since 2023 |
-| [Old City of Sana'a](https://whc.unesco.org/en/list/385/) | Yemen | In danger | since 2015 |
-| [Old Walled City of Shibam](https://whc.unesco.org/en/list/192/) | Yemen | In danger | since 2015 |
-| [Bam and its Cultural Landscape](https://whc.unesco.org/en/list/1208/) | Iran | Recovered | 2004–2013 |
-| [Birthplace of Jesus, Bethlehem](https://whc.unesco.org/en/list/1433/) | Palestine | Recovered | 2012–2019 |
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [Ashur (Qal'at Sherqat)](https://whc.unesco.org/en/list/1130/) | Iraq | Cultural | In danger | since 2003 |
+| [Hatra](https://whc.unesco.org/en/list/277/) | Iraq | Cultural | In danger | since 2015 |
+| [Samarra Archaeological City](https://whc.unesco.org/en/list/276/) | Iraq | Cultural | In danger | since 2007 |
+| [Rachid Karami International Fair, Tripoli](https://whc.unesco.org/en/list/1702/) | Lebanon | Cultural | In danger | since 2023 |
+| [Battir: Land of Olives and Vines](https://whc.unesco.org/en/list/1492/) | Palestine | Cultural | In danger | since 2014 |
+| [Hebron/Al-Khalil Old Town](https://whc.unesco.org/en/list/1565/) | Palestine | Cultural | In danger | since 2017 |
+| [Saint Hilarion Monastery (Tell Umm Amer)](https://whc.unesco.org/en/danger/) | Palestine (Gaza) | Cultural | In danger | since 2024 |
+| [Old City of Jerusalem and its Walls](https://whc.unesco.org/en/list/148/) | Palestine (occupied East Jerusalem) | Cultural | In danger | since 1982 |
+| [Ancient City of Aleppo](https://whc.unesco.org/en/list/21/) | Syria | Cultural | In danger | since 2013 |
+| [Ancient City of Bosra](https://whc.unesco.org/en/list/22/) | Syria | Cultural | In danger | since 2013 |
+| [Ancient City of Damascus](https://whc.unesco.org/en/list/20/) | Syria | Cultural | In danger | since 2013 |
+| [Ancient Villages of Northern Syria](https://whc.unesco.org/en/list/1348/) | Syria | Cultural | In danger | since 2013 |
+| [Crac des Chevaliers and Qal'at Salah El-Din](https://whc.unesco.org/en/list/1229/) | Syria | Cultural | In danger | since 2013 |
+| [Site of Palmyra](https://whc.unesco.org/en/list/23/) | Syria | Cultural | In danger | since 2013 |
+| [Historic Town of Zabid](https://whc.unesco.org/en/list/611/) | Yemen | Cultural | In danger | since 2000 |
+| [Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/) | Yemen | Cultural | In danger | since 2023 |
+| [Old City of Sana'a](https://whc.unesco.org/en/list/385/) | Yemen | Cultural | In danger | since 2015 |
+| [Old Walled City of Shibam](https://whc.unesco.org/en/list/192/) | Yemen | Cultural | In danger | since 2015 |
+| [Arabian Oryx Sanctuary](https://whc.unesco.org/en/list/654/) | Oman | Natural | Delisted | delisted 2007 |
+| [Bam and its Cultural Landscape](https://whc.unesco.org/en/list/1208/) | Iran | Cultural | Recovered | 2004–2013 |
+| [Birthplace of Jesus, Bethlehem](https://whc.unesco.org/en/list/1433/) | Palestine | Cultural | Recovered | 2012–2019 |
+
+</details>
+
+<details>
+<summary><b>Africa</b> · 18 sites</summary>
+
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [Manovo-Gounda St Floris National Park](https://whc.unesco.org/en/list/475/) | Central African Republic | Natural | In danger | since 1997 |
+| [Garamba National Park](https://whc.unesco.org/en/list/136/) | DR Congo | Natural | In danger | since 1996 |
+| [Kahuzi-Biega National Park](https://whc.unesco.org/en/list/137/) | DR Congo | Natural | In danger | since 1997 |
+| [Okapi Wildlife Reserve](https://whc.unesco.org/en/list/718/) | DR Congo | Natural | In danger | since 1997 |
+| [Virunga National Park](https://whc.unesco.org/en/list/63/) | DR Congo | Natural | In danger | since 1994 |
+| [Mount Nimba Strict Nature Reserve](https://whc.unesco.org/en/list/155/) | Guinea and Côte d'Ivoire | Natural | In danger | since 1992 |
+| [Lake Turkana National Parks](https://whc.unesco.org/en/list/801/) | Kenya | Natural | In danger | since 2018 |
+| [Old Towns of Djenné](https://whc.unesco.org/en/list/116/) | Mali | Cultural | In danger | since 2016 |
+| [Timbuktu](https://whc.unesco.org/en/list/119/) | Mali | Cultural | In danger | since 2012 |
+| [Tomb of Askia](https://whc.unesco.org/en/list/1139/) | Mali | Cultural | In danger | since 2012 |
+| [Aïr and Ténéré Natural Reserves](https://whc.unesco.org/en/list/573/) | Niger | Natural | In danger | since 1992 |
+| [Selous Game Reserve](https://whc.unesco.org/en/list/199/) | Tanzania | Natural | In danger | since 2014 |
+| [Comoé National Park](https://whc.unesco.org/en/list/227/) | Côte d'Ivoire | Natural | Recovered | 2003–2017 |
+| [Salonga National Park](https://whc.unesco.org/en/list/280/) | DR Congo | Natural | Recovered | 1999–2021 |
+| [Simien National Park](https://whc.unesco.org/en/list/9/) | Ethiopia | Natural | Recovered | 1996–2017 |
+| [Rainforests of the Atsinanana](https://whc.unesco.org/en/list/1257/) | Madagascar | Natural | Recovered | 2010–2025 |
+| [Niokolo-Koba National Park](https://whc.unesco.org/en/list/153/) | Senegal | Natural | Recovered | 2007–2024 |
+| [Ruins of Kilwa Kisiwani and Songo Mnara](https://whc.unesco.org/en/list/144/) | Tanzania | Cultural | Recovered | 2004–2014 |
+
+</details>
+
+<details>
+<summary><b>Asia & Pacific</b> · 10 sites</summary>
+
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [Cultural Landscape of the Bamiyan Valley](https://whc.unesco.org/en/list/208/) | Afghanistan | Cultural | In danger | since 2003 |
+| [Minaret and Archaeological Remains of Jam](https://whc.unesco.org/en/list/211/) | Afghanistan | Cultural | In danger | since 2002 |
+| [Tropical Rainforest Heritage of Sumatra](https://whc.unesco.org/en/list/1167/) | Indonesia | Natural | In danger | since 2011 |
+| [Nan Madol](https://whc.unesco.org/en/list/1503/) | Micronesia | Cultural | In danger | since 2016 |
+| [East Rennell](https://whc.unesco.org/en/list/854/) | Solomon Islands | Natural | In danger | since 2013 |
+| [Historic Centre of Shakhrisyabz](https://whc.unesco.org/en/list/885/) | Uzbekistan | Cultural | In danger | since 2016 |
+| [Great Barrier Reef](https://whc.unesco.org/en/list/154/) | Australia | Natural | Under watch | since 2021 |
+| [Angkor](https://whc.unesco.org/en/list/668/) | Cambodia | Cultural | Recovered | 1992–2004 |
+| [Kathmandu Valley](https://whc.unesco.org/en/list/121/) | Nepal | Cultural | Recovered | 2003–2007 |
+| [Rice Terraces of the Philippine Cordilleras](https://whc.unesco.org/en/list/722/) | Philippines | Cultural | Recovered | 2001–2012 |
+
+</details>
+
+<details>
+<summary><b>Americas</b> · 11 sites</summary>
+
+| Site | Country | Type | Status | Years |
+|---|---|---|---|---|
+| [City of Potosí](https://whc.unesco.org/en/list/420/) | Bolivia | Cultural | In danger | since 2014 |
+| [Río Plátano Biosphere Reserve](https://whc.unesco.org/en/list/196/) | Honduras | Natural | In danger | since 2011 |
+| [Islands and Protected Areas of the Gulf of California](https://whc.unesco.org/en/list/1182/) | Mexico | Natural | In danger | since 2019 |
+| [Fortifications of Portobelo and San Lorenzo](https://whc.unesco.org/en/list/135/) | Panama | Cultural | In danger | since 2012 |
+| [Chan Chan Archaeological Zone](https://whc.unesco.org/en/list/366/) | Peru | Cultural | In danger | since 1986 |
+| [Everglades National Park](https://whc.unesco.org/en/list/76/) | United States | Natural | In danger | since 2010 |
+| [Coro and its Port](https://whc.unesco.org/en/list/658/) | Venezuela | Cultural | In danger | since 2005 |
+| [Belize Barrier Reef Reserve System](https://whc.unesco.org/en/list/764/) | Belize | Natural | Recovered | 2009–2018 |
+| [Humberstone and Santa Laura Saltpeter Works](https://whc.unesco.org/en/list/1178/) | Chile | Cultural | Recovered | 2005–2019 |
+| [Los Katíos National Park](https://whc.unesco.org/en/list/711/) | Colombia | Natural | Recovered | 2009–2015 |
+| [Galápagos Islands](https://whc.unesco.org/en/list/1/) | Ecuador | Natural | Recovered | 2007–2010 |
 
 </details>
 
@@ -203,10 +275,8 @@ The list was last checked on **18 December 2026** against UNESCO's records. The 
 
 ## Roadmap
 
-- [x] Phase I: Europe, the Mediterranean and the Middle East
-- [ ] Phase II: Sub-Saharan Africa
-- [ ] Phase III: Asia and the Pacific
-- [ ] Phase IV: the Americas
+- [x] Europe, the Mediterranean and the Middle East
+- [x] Africa, Asia and the Pacific, and the Americas
 - [ ] Heritage damaged outside the official list: museums, mosques, churches and libraries in war zones
 - [ ] Before-and-after comparisons from satellite imagery
 - [ ] Spanish and Catalan versions
