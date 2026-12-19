@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "source": "UNESCO List of World Heritage in Danger and decisions of the World Heritage Committee",
   "sites": [
     {
@@ -620,13 +620,14 @@
       "lon": 16.373,
       "inscribed": 2001,
       "endangered": 2017,
-      "status": "in-danger",
+      "status": "recovered",
       "threats": [
         "development"
       ],
       "whc": 1033,
       "wiki": "St. Stephen's Cathedral, Vienna",
-      "summary": "Baroque palaces, the Ringstrasse and the city of music. Put on the list over a high-rise project at the Heumarkt that would break the skyline of the historic centre."
+      "summary": "Baroque palaces, the Ringstrasse and the city of music. Put on the list in 2017 over a high-rise project at the Heumarkt that would have broken the skyline of the historic centre; the Committee took it off in 2026.",
+      "removed": 2026
     },
     {
       "id": "dresden",
@@ -1727,6 +1728,136 @@
       "wiki": "2018 National Museum of Brazil fire",
       "kind": "cultural",
       "summary": "Latin America's largest natural history collection, in a former imperial palace. A fire in 2018, after years of underfunding, destroyed most of its 20 million objects, including the oldest human remains found in Brazil."
+    },
+    {
+      "id": "rosia-montana",
+      "name": "Roșia Montană Mining Landscape",
+      "country": "Romania",
+      "region": "europe",
+      "lat": 46.306,
+      "lon": 23.13,
+      "inscribed": 2021,
+      "endangered": 2021,
+      "status": "in-danger",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 1552,
+      "wiki": "Roșia Montană",
+      "kind": "cultural",
+      "summary": "More than seven kilometres of Roman gold-mine galleries cut by hand into the Apuseni Mountains in the 2nd century. It went on both lists on the same day in 2021, because a Canadian company's plan for an open-pit cyanide mine that would have levelled four mountains had not been formally dropped."
+    },
+    {
+      "id": "chersonese",
+      "name": "Ancient City of Tauric Chersonese and its Chora",
+      "country": "Ukraine (occupied Crimea)",
+      "region": "europe",
+      "lat": 44.611,
+      "lon": 33.491,
+      "inscribed": 2013,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development"
+      ],
+      "whc": 1411,
+      "wiki": "Chersonesus",
+      "kind": "cultural",
+      "summary": "A Greek colony founded on the Black Sea in the 5th century BC, whose farmland is still divided into the original plots. Russia, which has occupied Crimea since 2014, has built a vast museum and church complex at the edge of the ancient city without UNESCO's consent; the site went on the danger list in 2026."
+    },
+    {
+      "id": "paramaribo",
+      "name": "Historic Inner City of Paramaribo",
+      "country": "Suriname",
+      "region": "americas",
+      "lat": 5.826,
+      "lon": -55.154,
+      "inscribed": 2002,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "neglect",
+        "development"
+      ],
+      "whc": 940,
+      "wiki": "Paramaribo",
+      "kind": "cultural",
+      "summary": "A Dutch colonial town of white timber houses on the Suriname River, built largely by enslaved Africans. Many of the wooden buildings stand empty and rotting, others have burned or been replaced, and in 2026 the Committee put the centre on the danger list."
+    },
+    {
+      "id": "tyre",
+      "name": "Tyre",
+      "country": "Lebanon",
+      "region": "middle-east",
+      "lat": 33.269,
+      "lon": 35.196,
+      "inscribed": 1984,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 299,
+      "wiki": "Tyre, Lebanon",
+      "kind": "cultural",
+      "summary": "The Phoenician port that founded Carthage, with a Roman hippodrome, necropolis and colonnaded streets running into the sea. Israeli bombing in 2024 hit the city around the ruins; UNESCO gave it enhanced protection that year and added it to the danger list in 2026."
+    },
+    {
+      "id": "mount-amel",
+      "name": "Mount Amel Castles",
+      "country": "Lebanon",
+      "region": "middle-east",
+      "lat": 33.325,
+      "lon": 35.532,
+      "inscribed": 2026,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 1810,
+      "wiki": "Beaufort Castle, Lebanon",
+      "kind": "cultural",
+      "summary": "Crusader and Mamluk castles on the hills of south Lebanon, Beaufort above the Litani gorge the best known. Inscribed in 2026 and placed straight on the danger list, in a border zone shelled throughout the war of 2023 and 2024 and still under Israeli strikes."
+    },
+    {
+      "id": "sebastia",
+      "name": "Sebastia",
+      "country": "Palestine (occupied West Bank)",
+      "region": "middle-east",
+      "lat": 32.276,
+      "lon": 35.193,
+      "inscribed": 2026,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "conflict",
+        "development"
+      ],
+      "whc": 1809,
+      "wiki": "Sebastia, Nablus",
+      "kind": "cultural",
+      "summary": "The hill town Herod rebuilt as Sebaste, with a Roman theatre and colonnade above a Palestinian village that keeps the traditional tomb of John the Baptist. Israeli plans to take over the archaeological park and repeated settler raids led UNESCO to inscribe it directly on the danger list in 2026."
+    },
+    {
+      "id": "boma-badingilo",
+      "name": "Boma-Badingilo Migratory Landscape",
+      "country": "South Sudan",
+      "region": "africa",
+      "lat": 6.514,
+      "lon": 32.959,
+      "inscribed": 2026,
+      "endangered": 2026,
+      "status": "in-danger",
+      "threats": [
+        "poaching",
+        "conflict"
+      ],
+      "whc": 1808,
+      "wiki": "Boma-Badingilo Migratory Landscape",
+      "kind": "natural",
+      "summary": "The largest land migration on Earth: some six million white-eared kob, tiang and Mongalla gazelle crossing the savannas of eastern South Sudan. Inscribed in 2026 and placed on the danger list at once, because of poaching and the insecurity of a country that has barely known peace since independence."
     }
   ]
 }
