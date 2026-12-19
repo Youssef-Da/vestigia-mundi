@@ -2246,6 +2246,266 @@
       "wiki": "Yellowstone National Park",
       "kind": "natural",
       "summary": "The world's first national park, over a supervolcano. A gold mine planned just outside its border, together with sewage leaks and road traffic, put it on the list in 1995; the government bought out the mine and it came off in 2003."
+    },
+    {
+      "id": "hammam-sammara",
+      "name": "Hammam al-Sammara",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.5046,
+      "lon": 34.4627,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Hamam al-Sammara",
+      "kind": "cultural",
+      "summary": "The last working Ottoman bathhouse in Gaza, in use for some seven centuries. Destroyed by an Israeli strike in December 2023."
+    },
+    {
+      "id": "rashad-shawa",
+      "name": "Rashad al-Shawa Cultural Centre",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.5197,
+      "lon": 34.4425,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Rashad Shawa Cultural Center",
+      "kind": "cultural",
+      "summary": "Gaza's main theatre and library, designed in the 1980s and the stage of the city's cultural life. Bombed and burned by Israeli forces in November 2023."
+    },
+    {
+      "id": "anthedon",
+      "name": "Anthedon Harbour",
+      "country": "Palestine (Gaza)",
+      "region": "middle-east",
+      "lat": 31.546,
+      "lon": 34.457,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Anthedon",
+      "kind": "cultural",
+      "summary": "The first known port of Gaza, settled from the 8th century BC and on Palestine's tentative list for World Heritage. Satellite images show it cratered by Israeli bombardment from 2023."
+    },
+    {
+      "id": "nabatieh-souk",
+      "name": "Old market of Nabatieh",
+      "country": "Lebanon",
+      "region": "middle-east",
+      "lat": 33.378,
+      "lon": 35.484,
+      "damaged": 2024,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Nabatieh",
+      "kind": "cultural",
+      "summary": "An Ottoman-era market at the heart of the largest town in south Lebanon. Israeli air strikes in October 2024 flattened most of it."
+    },
+    {
+      "id": "sursock",
+      "name": "Sursock Museum",
+      "country": "Lebanon",
+      "region": "middle-east",
+      "lat": 33.8907,
+      "lon": 35.5164,
+      "damaged": 2020,
+      "status": "damaged",
+      "threats": [
+        "neglect"
+      ],
+      "wiki": "Sursock Museum",
+      "kind": "cultural",
+      "summary": "A 1912 villa housing Lebanon's leading modern art collection. The explosion of 2,750 tonnes of ammonium nitrate left for years in the port of Beirut tore through it in August 2020, along with hundreds of historic houses in Gemmayzeh and Mar Mikhael."
+    },
+    {
+      "id": "apamea",
+      "name": "Apamea",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 35.418,
+      "lon": 36.4,
+      "damaged": 2012,
+      "status": "damaged",
+      "threats": [
+        "looting",
+        "conflict"
+      ],
+      "wiki": "Apamea, Syria",
+      "kind": "cultural",
+      "summary": "A Hellenistic and Roman city with one of the longest colonnaded streets in the ancient world. From 2012 looters dug thousands of pits across it, visible from space as a field of craters."
+    },
+    {
+      "id": "dura-europos",
+      "name": "Dura-Europos",
+      "country": "Syria",
+      "region": "middle-east",
+      "lat": 34.747,
+      "lon": 40.73,
+      "damaged": 2014,
+      "status": "damaged",
+      "threats": [
+        "looting",
+        "conflict"
+      ],
+      "wiki": "Dura-Europos",
+      "kind": "cultural",
+      "summary": "A frontier city on the Euphrates where Greeks, Parthians and Romans lived side by side, with the oldest known house church and a painted synagogue. Under Islamic State control from 2014 it was dug over so thoroughly that most of the walled city is pitted."
+    },
+    {
+      "id": "khorsabad",
+      "name": "Dur-Sharrukin (Khorsabad)",
+      "country": "Iraq",
+      "region": "middle-east",
+      "lat": 36.509,
+      "lon": 43.229,
+      "damaged": 2015,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Dur-Sharrukin",
+      "kind": "cultural",
+      "summary": "The capital Sargon II built for himself in the 8th century BC, source of the winged bulls now in the Louvre and Chicago. Islamic State fighters bulldozed and looted what remained in 2015."
+    },
+    {
+      "id": "julfa-cemetery",
+      "name": "Armenian cemetery of Julfa",
+      "country": "Azerbaijan (Nakhchivan)",
+      "region": "europe",
+      "lat": 38.974,
+      "lon": 45.584,
+      "damaged": 2005,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Armenian cemetery in Julfa",
+      "kind": "cultural",
+      "summary": "Thousands of carved medieval cross-stones on the bank of the Aras River. Satellite images and photographs from across the river show them smashed and removed by Azerbaijani soldiers between 1998 and 2006; a military range now covers the ground."
+    },
+    {
+      "id": "ghazanchetsots",
+      "name": "Ghazanchetsots Cathedral",
+      "country": "Azerbaijan (Shusha)",
+      "region": "europe",
+      "lat": 39.7605,
+      "lon": 46.7514,
+      "damaged": 2020,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Ghazanchetsots Cathedral",
+      "kind": "cultural",
+      "summary": "The 19th-century Armenian cathedral of Shusha. Hit twice by Azerbaijani strikes in October 2020; after the city changed hands its domes were removed in what the authorities called a restoration."
+    },
+    {
+      "id": "al-nejashi",
+      "name": "Al-Nejashi Mosque",
+      "country": "Ethiopia",
+      "region": "africa",
+      "lat": 13.9,
+      "lon": 39.54,
+      "damaged": 2020,
+      "status": "damaged",
+      "threats": [
+        "conflict",
+        "looting"
+      ],
+      "wiki": "Al Nejashi Mosque",
+      "kind": "cultural",
+      "summary": "Held to be the first mosque in Africa, near the place where the Prophet's companions took refuge in the 7th century. Shelled and looted during the Tigray war in 2020."
+    },
+    {
+      "id": "gaziantep-castle",
+      "name": "Gaziantep Castle",
+      "country": "Turkey",
+      "region": "mediterranean",
+      "lat": 37.0665,
+      "lon": 37.3834,
+      "damaged": 2023,
+      "status": "damaged",
+      "threats": [
+        "climate"
+      ],
+      "wiki": "Gaziantep Castle",
+      "kind": "cultural",
+      "summary": "A Roman watchtower grown into a citadel over the old city. Parts of its walls and bastions collapsed in the earthquakes of February 2023."
+    },
+    {
+      "id": "port-au-prince-cathedral",
+      "name": "Cathedral of Our Lady of the Assumption",
+      "country": "Haiti",
+      "region": "americas",
+      "lat": 18.5442,
+      "lon": -72.3378,
+      "damaged": 2010,
+      "status": "damaged",
+      "threats": [
+        "climate"
+      ],
+      "wiki": "Cathedral of Our Lady of the Assumption, Port-au-Prince",
+      "kind": "cultural",
+      "summary": "The pink and white cathedral of Port-au-Prince, finished in 1914. The earthquake of January 2010 brought it down, killing the archbishop; only the walls still stand."
+    },
+    {
+      "id": "ivankiv-museum",
+      "name": "Ivankiv Historical and Local History Museum",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 50.937,
+      "lon": 29.897,
+      "damaged": 2022,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Ivankiv Historical and Local History Museum",
+      "kind": "cultural",
+      "summary": "A small museum north of Kyiv with works by the folk painter Maria Prymachenko. It burned during the Russian advance in February 2022; neighbours carried some of the paintings out of the fire."
+    },
+    {
+      "id": "skovoroda-museum",
+      "name": "Hryhorii Skovoroda Literary Memorial Museum",
+      "country": "Ukraine",
+      "region": "europe",
+      "lat": 50.14,
+      "lon": 35.97,
+      "damaged": 2022,
+      "status": "damaged",
+      "threats": [
+        "conflict"
+      ],
+      "wiki": "Hryhorii Skovoroda Literary Memorial Museum",
+      "kind": "cultural",
+      "summary": "The 18th-century manor where the philosopher Hryhorii Skovoroda died, near Kharkiv. A Russian missile destroyed it in May 2022."
+    },
+    {
+      "id": "glasgow-school-art",
+      "name": "Glasgow School of Art (Mackintosh Building)",
+      "country": "United Kingdom",
+      "region": "europe",
+      "lat": 55.866,
+      "lon": -4.2637,
+      "damaged": 2018,
+      "status": "damaged",
+      "threats": [
+        "neglect"
+      ],
+      "wiki": "Glasgow School of Art",
+      "kind": "cultural",
+      "summary": "Charles Rennie Mackintosh's masterpiece of 1909. Fire gutted its library in 2014, and a second fire in 2018, during the restoration, left only the outer walls."
     }
   ]
 }
