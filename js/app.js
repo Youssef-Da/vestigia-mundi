@@ -257,7 +257,7 @@ function open(id, { fly = false } = {}) {
     ['Inscribed', s.inscribed],
     s.endangered ? ['On danger list', s.endangered] : s.watched ? ['Under watch since', s.watched] : ['On danger list', 'Never'],
     [s.status === 'delisted' ? 'Delisted' : s.removed ? 'Removed from list' : 'Years on list',
-      s.removed ?? (s.endangered ? `${THIS_YEAR - s.endangered}` : '—')],
+      s.removed ?? (s.endangered ? (THIS_YEAR > s.endangered ? `${THIS_YEAR - s.endangered}` : 'Added this year') : '—')],
   ];
   facts.push(['Coordinates', `${fmtCoord(s.lat, 'N', 'S')} ${fmtCoord(s.lon, 'E', 'W')}`]);
   $('#dossier-body').innerHTML = `
