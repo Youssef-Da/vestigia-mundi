@@ -1858,6 +1858,394 @@
       "wiki": "Boma-Badingilo Migratory Landscape",
       "kind": "natural",
       "summary": "The largest land migration on Earth: some six million white-eared kob, tiang and Mongalla gazelle crossing the savannas of eastern South Sudan. Inscribed in 2026 and placed on the danger list at once, because of poaching and the insecurity of a country that has barely known peace since independence."
+    },
+    {
+      "id": "bagrati-gelati",
+      "name": "Gelati Monastery (formerly Bagrati Cathedral and Gelati)",
+      "country": "Georgia",
+      "region": "europe",
+      "lat": 42.295,
+      "lon": 42.768,
+      "inscribed": 1994,
+      "endangered": 2010,
+      "removed": 2017,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 710,
+      "wiki": "Gelati Monastery",
+      "kind": "cultural",
+      "summary": "In 2010 Georgia rebuilt the ruined 11th-century Bagrati Cathedral with concrete, steel and a glass lift, and UNESCO judged its authenticity lost. In 2017 the cathedral was cut out of the property, which became Gelati Monastery alone, and the site left the danger list."
+    },
+    {
+      "id": "mtskheta",
+      "name": "Historical Monuments of Mtskheta",
+      "country": "Georgia",
+      "region": "europe",
+      "lat": 41.842,
+      "lon": 44.72,
+      "inscribed": 1994,
+      "endangered": 2009,
+      "removed": 2016,
+      "status": "recovered",
+      "threats": [
+        "neglect",
+        "development"
+      ],
+      "whc": 708,
+      "wiki": "Mtskheta",
+      "kind": "cultural",
+      "summary": "The old capital of Georgia and the seat of its church, with the Svetitskhoveli Cathedral and Jvari Monastery. Listed for crumbling frescoes and stonework and for building in the protected setting; it came off in 2016 after a conservation plan."
+    },
+    {
+      "id": "bahla",
+      "name": "Bahla Fort",
+      "country": "Oman",
+      "region": "middle-east",
+      "lat": 22.964,
+      "lon": 57.301,
+      "inscribed": 1987,
+      "endangered": 1988,
+      "removed": 2004,
+      "status": "recovered",
+      "threats": [
+        "neglect",
+        "climate"
+      ],
+      "whc": 433,
+      "wiki": "Bahla Fort",
+      "kind": "cultural",
+      "summary": "A mud-brick fortress and 12 kilometres of oasis walls at the foot of the Jebel Akhdar. Rain was washing the walls away when it was listed a year after inscription; sixteen years of restoration took it off in 2004."
+    },
+    {
+      "id": "djoudj",
+      "name": "Djoudj National Bird Sanctuary",
+      "country": "Senegal",
+      "region": "africa",
+      "lat": 16.358,
+      "lon": -16.274,
+      "inscribed": 1981,
+      "endangered": 2000,
+      "removed": 2006,
+      "status": "recovered",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 25,
+      "wiki": "Djoudj National Bird Sanctuary",
+      "kind": "natural",
+      "summary": "Wetlands in the Senegal River delta where some three million birds spend the winter. Dams upstream and an invasive water fern choking the channels put it on the list twice, from 1984 to 1988 and again from 2000 to 2006."
+    },
+    {
+      "id": "lahore",
+      "name": "Fort and Shalamar Gardens in Lahore",
+      "country": "Pakistan",
+      "region": "asia-pacific",
+      "lat": 31.588,
+      "lon": 74.31,
+      "inscribed": 1981,
+      "endangered": 2000,
+      "removed": 2012,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 171,
+      "wiki": "Shalimar Gardens, Lahore",
+      "kind": "cultural",
+      "summary": "Mughal masterpieces: the citadel of Lahore and Shah Jahan's terraced garden. Road widening in 1999 destroyed the hydraulic tanks that fed the garden's fountains, and the site stayed on the list until 2012."
+    },
+    {
+      "id": "hampi",
+      "name": "Group of Monuments at Hampi",
+      "country": "India",
+      "region": "asia-pacific",
+      "lat": 15.335,
+      "lon": 76.462,
+      "inscribed": 1986,
+      "endangered": 1999,
+      "removed": 2006,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 241,
+      "wiki": "Hampi",
+      "kind": "cultural",
+      "summary": "The ruins of Vijayanagara, the last great Hindu empire of south India, scattered among granite boulders. Two road bridges across the Tungabhadra put it on the list; it came off once one was moved and traffic was rerouted."
+    },
+    {
+      "id": "ichkeul",
+      "name": "Ichkeul National Park",
+      "country": "Tunisia",
+      "region": "mediterranean",
+      "lat": 37.16,
+      "lon": 9.67,
+      "inscribed": 1980,
+      "endangered": 1996,
+      "removed": 2006,
+      "status": "recovered",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 8,
+      "wiki": "Ichkeul National Park",
+      "kind": "natural",
+      "summary": "The last of a chain of lakes that once ran across North Africa, a winter stop for hundreds of thousands of ducks and geese. Dams on its rivers turned the lake salty; it left the list in 2006 once fresh water was released again."
+    },
+    {
+      "id": "iguacu",
+      "name": "Iguaçu National Park",
+      "country": "Brazil",
+      "region": "americas",
+      "lat": -25.683,
+      "lon": -54.433,
+      "inscribed": 1986,
+      "endangered": 1999,
+      "removed": 2001,
+      "status": "recovered",
+      "threats": [
+        "development"
+      ],
+      "whc": 355,
+      "wiki": "Iguaçu National Park",
+      "kind": "natural",
+      "summary": "The Brazilian side of the Iguazu Falls and one of the last large stands of Atlantic forest. Local people forced open an old road through the park in the 1990s; it was listed until the courts closed the road again in 2001."
+    },
+    {
+      "id": "manas",
+      "name": "Manas Wildlife Sanctuary",
+      "country": "India",
+      "region": "asia-pacific",
+      "lat": 26.717,
+      "lon": 90.933,
+      "inscribed": 1985,
+      "endangered": 1992,
+      "removed": 2011,
+      "status": "recovered",
+      "threats": [
+        "conflict",
+        "poaching"
+      ],
+      "whc": 338,
+      "wiki": "Manas National Park",
+      "kind": "natural",
+      "summary": "Forest and grassland at the foot of the Himalaya, home of tigers, pygmy hogs and golden langurs. During the Bodo insurgency rebels took over the park and its rhinos were wiped out; after the 2003 peace accord rhinos were brought back and it left the list in 2011."
+    },
+    {
+      "id": "ngorongoro",
+      "name": "Ngorongoro Conservation Area",
+      "country": "Tanzania",
+      "region": "africa",
+      "lat": -3.21,
+      "lon": 35.46,
+      "inscribed": 1979,
+      "endangered": 1984,
+      "removed": 1989,
+      "status": "recovered",
+      "threats": [
+        "poaching",
+        "neglect"
+      ],
+      "whc": 39,
+      "wiki": "Ngorongoro Conservation Area",
+      "kind": "natural",
+      "summary": "A collapsed volcano with the densest population of large mammals in Africa. Listed in the 1980s for rhino poaching and neglect. More recently it has been at the centre of the removal of Maasai herders, tens of thousands of whom live inside it."
+    },
+    {
+      "id": "plitvice",
+      "name": "Plitvice Lakes National Park",
+      "country": "Croatia",
+      "region": "europe",
+      "lat": 44.88,
+      "lon": 15.616,
+      "inscribed": 1979,
+      "endangered": 1992,
+      "removed": 1997,
+      "status": "recovered",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 98,
+      "wiki": "Plitvice Lakes National Park",
+      "kind": "natural",
+      "summary": "Sixteen terraced lakes linked by waterfalls in a karst forest. Rebel Serb forces seized the park in 1991, in one of the first clashes of the Croatian war, and held it until 1995; it came off the list two years later."
+    },
+    {
+      "id": "abomey",
+      "name": "Royal Palaces of Abomey",
+      "country": "Benin",
+      "region": "africa",
+      "lat": 7.186,
+      "lon": 1.988,
+      "inscribed": 1985,
+      "endangered": 1985,
+      "removed": 2007,
+      "status": "recovered",
+      "threats": [
+        "climate",
+        "neglect"
+      ],
+      "whc": 323,
+      "wiki": "Royal Palaces of Abomey",
+      "kind": "cultural",
+      "summary": "The earthen palaces of the twelve kings of Dahomey, their walls covered with painted reliefs. A tornado in 1984 wrecked part of the complex, and it went on both lists at once; it came off in 2007 after the reliefs were restored."
+    },
+    {
+      "id": "rwenzori",
+      "name": "Rwenzori Mountains National Park",
+      "country": "Uganda",
+      "region": "africa",
+      "lat": 0.35,
+      "lon": 29.92,
+      "inscribed": 1994,
+      "endangered": 1999,
+      "removed": 2004,
+      "status": "recovered",
+      "threats": [
+        "conflict"
+      ],
+      "whc": 684,
+      "wiki": "Rwenzori Mountains National Park",
+      "kind": "natural",
+      "summary": "The Mountains of the Moon: glaciers on the Equator above giant heathers and lobelias. Rebels of the Allied Democratic Forces occupied the range from 1997 and the park closed; it reopened and left the list in 2004."
+    },
+    {
+      "id": "sangay",
+      "name": "Sangay National Park",
+      "country": "Ecuador",
+      "region": "americas",
+      "lat": -1.833,
+      "lon": -78.333,
+      "inscribed": 1983,
+      "endangered": 1992,
+      "removed": 2005,
+      "status": "recovered",
+      "threats": [
+        "development",
+        "poaching"
+      ],
+      "whc": 260,
+      "wiki": "Sangay National Park",
+      "kind": "natural",
+      "summary": "Two active volcanoes falling from glaciers to Amazon rainforest, home of the mountain tapir and the spectacled bear. Poaching, grazing and an unplanned road from Guamote to Macas kept it on the list from 1992 to 2005."
+    },
+    {
+      "id": "srebarna",
+      "name": "Srebarna Nature Reserve",
+      "country": "Bulgaria",
+      "region": "europe",
+      "lat": 44.111,
+      "lon": 27.072,
+      "inscribed": 1983,
+      "endangered": 1992,
+      "removed": 2003,
+      "status": "recovered",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 219,
+      "wiki": "Srebarna Nature Reserve",
+      "kind": "natural",
+      "summary": "A lake by the Danube where Dalmatian pelicans breed. A dyke had cut it off from the river's floods and it was drying out; a channel opened in 1994 brought the water back and it left the list in 2003."
+    },
+    {
+      "id": "tipasa",
+      "name": "Tipasa",
+      "country": "Algeria",
+      "region": "mediterranean",
+      "lat": 36.595,
+      "lon": 2.441,
+      "inscribed": 1982,
+      "endangered": 2002,
+      "removed": 2006,
+      "status": "recovered",
+      "threats": [
+        "development",
+        "neglect"
+      ],
+      "whc": 193,
+      "wiki": "Tipasa",
+      "kind": "cultural",
+      "summary": "A Punic trading post turned Roman town, with basilicas and a theatre on the shore west of Algiers. Unchecked building on the edge of the ruins put it on the list; it came off in 2006 with a new protection plan."
+    },
+    {
+      "id": "kasubi",
+      "name": "Tombs of Buganda Kings at Kasubi",
+      "country": "Uganda",
+      "region": "africa",
+      "lat": 0.329,
+      "lon": 32.553,
+      "inscribed": 2001,
+      "endangered": 2010,
+      "removed": 2023,
+      "status": "recovered",
+      "threats": [
+        "climate"
+      ],
+      "whc": 1022,
+      "wiki": "Kasubi Tombs",
+      "kind": "cultural",
+      "summary": "The thatched burial house of the kings of Buganda, one of the largest grass-roofed buildings in the world. It burned down in 2010; Baganda craftsmen rebuilt it with the old techniques and it left the list in 2023."
+    },
+    {
+      "id": "baku",
+      "name": "Walled City of Baku",
+      "country": "Azerbaijan",
+      "region": "europe",
+      "lat": 40.366,
+      "lon": 49.837,
+      "inscribed": 2000,
+      "endangered": 2003,
+      "removed": 2009,
+      "status": "recovered",
+      "threats": [
+        "climate",
+        "development"
+      ],
+      "whc": 958,
+      "wiki": "Old City (Baku)",
+      "kind": "cultural",
+      "summary": "The old town of Baku with the Maiden Tower and the Shirvanshahs' palace. Damage from the 2000 earthquake, then demolitions and new building inside the walls, kept it on the list from 2003 to 2009."
+    },
+    {
+      "id": "wieliczka",
+      "name": "Wieliczka Salt Mine",
+      "country": "Poland",
+      "region": "europe",
+      "lat": 49.983,
+      "lon": 20.054,
+      "inscribed": 1978,
+      "endangered": 1989,
+      "removed": 1998,
+      "status": "recovered",
+      "threats": [
+        "climate"
+      ],
+      "whc": 32,
+      "wiki": "Wieliczka Salt Mine",
+      "kind": "cultural",
+      "summary": "Seven centuries of salt mining, with chapels and statues carved by the miners themselves. Humidity was dissolving the carvings; a dehumidifying system installed in the 1990s saved them and the mine left the list in 1998."
+    },
+    {
+      "id": "yellowstone",
+      "name": "Yellowstone National Park",
+      "country": "United States",
+      "region": "americas",
+      "lat": 44.6,
+      "lon": -110.5,
+      "inscribed": 1978,
+      "endangered": 1995,
+      "removed": 2003,
+      "status": "recovered",
+      "threats": [
+        "extraction"
+      ],
+      "whc": 28,
+      "wiki": "Yellowstone National Park",
+      "kind": "natural",
+      "summary": "The world's first national park, over a supervolcano. A gold mine planned just outside its border, together with sewage leaks and road traffic, put it on the list in 1995; the government bought out the mine and it came off in 2003."
     }
   ]
 }
