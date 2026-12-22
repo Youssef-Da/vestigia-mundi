@@ -19,7 +19,7 @@
 **Vestigia Mundi** (Latin for "traces of the world") is a map of cities shelled in civil wars, libraries burned on purpose, temples blown up on camera, villages under reservoirs and reefs in water that is too warm. It also keeps the other half of the story: the bridges, mosques and cathedrals that were put back stone by stone, and the sites that left the danger list because someone did the work.
 
 <!-- figures -->
-**314 records** in 97 countries and territories, 58 of them on the danger list today, each with its date, its cause and its sources (845 different links). Behind them, as fine dots, the other 1,134 sites of the World Heritage List.
+**314 records** in 97 countries and territories, 58 of them on the danger list today, each with its date, its cause and its sources (846 different links). Behind them, as fine dots, the other 1,134 sites of the World Heritage List.
 <!-- /figures -->
 
 It runs in the browser with nothing to install and no account.

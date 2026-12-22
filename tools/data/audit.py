@@ -23,6 +23,7 @@ FAR_KM = {"cultural": 2, "mixed": 25, "natural": 25}
 
 def fetch(url, tries=4):
     """Status and body; waits when the server asks to slow down."""
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as r:
