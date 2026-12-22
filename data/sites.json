@@ -2935,7 +2935,6 @@
       "lat": 47.0961,
       "lon": 37.5486,
       "damaged": 2022,
-      "restored": 2025,
       "status": "damaged",
       "threats": [
         "conflict"

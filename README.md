@@ -62,8 +62,8 @@ Each status has its own shape, so the map can be read without colour.
 | <img src="docs/img/glyph-in-danger.svg" width="16" alt=""> | In danger | 58 | On UNESCO's List of World Heritage in Danger today |
 | <img src="docs/img/glyph-watched.svg" width="16" alt=""> | Under watch | 16 | World Heritage for which UNESCO has formally raised the danger list without deciding it |
 | <img src="docs/img/glyph-at-risk.svg" width="16" alt=""> | At risk | 16 | Under a documented threat, without that formal warning |
-| <img src="docs/img/glyph-damaged.svg" width="16" alt=""> | Damaged | 139 | Damaged or destroyed by a documented event |
-| <img src="docs/img/glyph-restored.svg" width="16" alt=""> | Restored | 40 | Damaged or destroyed, then repaired, rebuilt or reopened |
+| <img src="docs/img/glyph-damaged.svg" width="16" alt=""> | Damaged | 140 | Damaged or destroyed by a documented event |
+| <img src="docs/img/glyph-restored.svg" width="16" alt=""> | Restored | 39 | Damaged or destroyed, then repaired, rebuilt or reopened |
 | <img src="docs/img/glyph-recovered.svg" width="16" alt=""> | Recovered | 42 | Taken off the danger list |
 | <img src="docs/img/glyph-delisted.svg" width="16" alt=""> | Delisted | 3 | Removed from the World Heritage List |
 <!-- /legend -->
@@ -80,10 +80,11 @@ The rest is a selection, and it will always be one. A place enters when three th
 2. **Something happened that can be dated**: a strike, a fire, an earthquake, a demolition, a dam, or a threat that a competent body has put in writing.
 3. **Someone else reported it**: at least one source other than Wikipedia, which the dossier links.
 
-Three habits in the writing:
+Four habits in the writing:
 
 - **Say who did it when the sources do, and say who claims it when they disagree.** Preah Vihear, the Khan's Palace and Charar-e-Sharief carry both versions.
 - **Name places by international law.** Gaza, Hebron and Battir are in Palestine; Bakhchysarai and Chersonese are in Ukraine, under occupation.
+- **Work by an occupying power does not count as restoration.** The theatre of Mariupol and the Khan's Palace stay marked as damaged, and their dossiers say what was rebuilt or replaced, and by whom.
 - **"Under watch" and "at risk" are different.** The first needs a formal step on the danger list by the World Heritage Committee or its advisers. The second rests on the source in the dossier.
 
 ## Where the data comes from
@@ -160,6 +161,7 @@ Every record by region, generated from the data. Names open the dossier.
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Kuindzhi Art Museum](https://youssef-da.github.io/vestigia-mundi/#kuindzhi) | Ukraine | 2022 |
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Kyiv City Teacher's House](https://youssef-da.github.io/vestigia-mundi/#teachers-house) | Ukraine | 2022 |
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Las Médulas](https://youssef-da.github.io/vestigia-mundi/#medulas) | Spain | 2025 |
+| <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Mariupol Drama Theatre](https://youssef-da.github.io/vestigia-mundi/#mariupol-theatre) | Ukraine | 2022 |
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Palace of the Crimean Khans](https://youssef-da.github.io/vestigia-mundi/#khans-palace) | Ukraine (occupied Crimea) | 2017 |
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Sviatohirsk Lavra](https://youssef-da.github.io/vestigia-mundi/#sviatohirsk) | Ukraine | 2022 |
 | <img src="docs/img/glyph-damaged.svg" width="12" alt="Damaged"> | [Sycamore Gap](https://youssef-da.github.io/vestigia-mundi/#sycamore-gap) | United Kingdom | 2023 |
@@ -174,7 +176,6 @@ Every record by region, generated from the data. Names open the dossier.
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Fantoft Stave Church](https://youssef-da.github.io/vestigia-mundi/#fantoft) | Norway | 1992, back in 1997 |
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Ferhat Pasha Mosque](https://youssef-da.github.io/vestigia-mundi/#ferhadija) | Bosnia and Herzegovina | 1993, back in 2016 |
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Kapellbrücke](https://youssef-da.github.io/vestigia-mundi/#kapellbrucke) | Switzerland | 1993, back in 1994 |
-| <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Mariupol Drama Theatre](https://youssef-da.github.io/vestigia-mundi/#mariupol-theatre) | Ukraine | 2022, back in 2025 |
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Nantes Cathedral](https://youssef-da.github.io/vestigia-mundi/#nantes) | France | 2020, back in 2025 |
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Notre-Dame de Paris](https://youssef-da.github.io/vestigia-mundi/#notre-dame) | France | 2019, back in 2024 |
 | <img src="docs/img/glyph-restored.svg" width="12" alt="Restored"> | [Stari Most](https://youssef-da.github.io/vestigia-mundi/#mostar) | Bosnia and Herzegovina | 1993, back in 2004 |
