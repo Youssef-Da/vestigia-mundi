@@ -88,7 +88,7 @@ def links(sites):
                 seen[x["url"]] = fetch(x["url"])[0]
                 time.sleep(0.5)
             if seen[x["url"]] != 200:
-                print(f"{s['id']:28} {seen[x['url']]} {x['url']}")
+                print(f"{s['id']:28} {seen[x['url']]} {x['url']}", flush=True)
     print(f"{len(seen)} links, {sum(c != 200 for c in seen.values())} to look at")
 
 

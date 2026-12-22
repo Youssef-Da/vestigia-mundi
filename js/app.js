@@ -539,9 +539,14 @@ async function loadPhotos() {
     const old = JSON.parse(localStorage.getItem(KEY));
     if (old && Date.now() - old.t < 7 * 864e5) cache = old;
   } catch { /* ignore a broken cache */ }
-  const spread = () => { for (const s of sites) if (cache.byTitle[s.wiki]) photos[s.id] = cache.byTitle[s.wiki]; };
+  // A dossier opened from a link may be waiting for its photo.
+  const spread = () => {
+    for (const s of sites) if (cache.byTitle[s.wiki]) photos[s.id] = cache.byTitle[s.wiki];
+    render();
+    const s = sites.find((x) => x.id === state.selected);
+    if (s && photos[s.id] && $('#photo').classList.contains('none')) drawPhoto(s.id, s.name, photos[s.id]);
+  };
   spread();
-  render();
   const missing = [...new Set(sites.map((s) => s.wiki))].filter((t) => !(t in cache.byTitle));
   // The API takes at most 50 titles per request.
   for (let i = 0; i < missing.length; i += 50) {
@@ -558,9 +563,6 @@ async function loadPhotos() {
     }
     try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch { /* storage full or blocked */ }
     spread();
-    render();
-    const s = sites.find((x) => x.id === state.selected);
-    if (s && titles.includes(s.wiki)) drawPhoto(s.id, s.name, photos[s.id]);
   }
 }
 

@@ -19,7 +19,7 @@
 **Vestigia Mundi** (Latin for "traces of the world") is a map of cities shelled in civil wars, libraries burned on purpose, temples blown up on camera, villages under reservoirs and reefs in water that is too warm. It also keeps the other half of the story: the bridges, mosques and cathedrals that were put back stone by stone, and the sites that left the danger list because someone did the work.
 
 <!-- figures -->
-**314 records** in 97 countries and territories, 58 of them on the danger list today, each with its date, its cause and its sources (844 different links). Behind them, as fine dots, the other 1,134 sites of the World Heritage List.
+**314 records** in 97 countries and territories, 58 of them on the danger list today, each with its date, its cause and its sources (845 different links). Behind them, as fine dots, the other 1,134 sites of the World Heritage List.
 <!-- /figures -->
 
 It runs in the browser with nothing to install and no account.
@@ -33,9 +33,22 @@ It runs in the browser with nothing to install and no account.
     <td>Every site has a dossier: dates, a short account, threats, sources, and the author and licence of the photo.</td>
     <td>The same on a phone.</td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td><img src="docs/img/year-2005.png" alt="The atlas set to the year 2005, with far fewer marks than today"></td>
-    <td>The slider goes back to 1979. This is 2005, before the wars in Syria, Libya, Yemen, Ukraine, Sudan and Gaza.</td>
+    <td width="50%"><img src="docs/img/year-2005.png" alt="The atlas set to the year 2005, with few marks"></td>
+    <td width="50%"><img src="docs/img/atlas.png" alt="The atlas in 2026, with marks across Europe, the Middle East, Africa and Asia"></td>
+  </tr>
+  <tr>
+    <td>2005, before the wars in Syria, Libya, Yemen, Ukraine, Sudan and Gaza.</td>
+    <td>Today.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/img/dossier-virunga.png" alt="Dossier of Virunga National Park, in DR Congo, on the danger list since 1994"></td>
+  </tr>
+  <tr>
+    <td colspan="2">Nature is heritage too. Virunga has been on the danger list since 1994, and more than 200 rangers have died protecting it.</td>
   </tr>
 </table>
 
