@@ -55,6 +55,12 @@ PLACED = {
     1225: (10.310, -3.563),   # Ruins of Loropéni: 7 km off
     1567: (50.051, 2.686),    # First World War memorial sites: none given, so the Thiepval Memorial
 }
+# Parts of serial sites whose published position is a plain slip, checked the same way.
+PART_FIXES = {
+    (208, "Shahr-i-Zuhak"): (34.826, 67.822),  # Bamiyan: longitude given as 66.89
+    (1010, "Khor Rori"): (17.042, 54.434),      # Land of Frankincense: one degree too far east
+    (598, "Probota"): (47.375, 26.623),        # Churches of Moldavia: placed 66 km to the east
+}
 
 
 def km(a, b):
@@ -128,6 +134,9 @@ def main():
     for r in sorted(download(UNESCO, "unesco", cache), key=lambda r: int(r["id_no"])):
         whc = int(r["id_no"])
         pieces = [(round(c["latitude"], 3), round(c["longitude"], 3), c["name"]) for c in json.loads(r["components_list"] or "[]")]
+        for (number, part), (lat, lon) in PART_FIXES.items():
+            if number == whc:
+                pieces = [(lat, lon, n) if part in n else (la, lo, n) for la, lo, n in pieces]
         point = r["geo_point_2d"]
         if whc in PLACED:
             at = PLACED[whc]
@@ -143,7 +152,8 @@ def main():
             row["parts"] = len(pieces)
             parts[whc] = pieces
         row.update(lat=round(at[0], 3), lon=round(at[1], 3), year=int(str(r["date_inscribed"])[:4]),
-                   kind=r["category"].lower(), # The portal leaves the field empty for the 17 sites inscribed under criterion (vi) alone.
+                   kind=r["category"].lower(),
+                   # The portal leaves the criteria empty for the 17 sites inscribed under criterion (vi) alone.
                    criteria=re.findall(r"[ivx]+", r["criteria_txt"] or "vi"))
         if r["danger"] == "true":
             row["danger"] = int(re.search(r"\d{4}", r["danger_list"]).group())
