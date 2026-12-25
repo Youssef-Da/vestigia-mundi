@@ -516,6 +516,32 @@ addEventListener('hashchange', () => {
   else if (!id && state.selected) close();
 });
 
+// Previous and next follow the register as it stands: its filters, its order.
+const order = () => [...$('#list').querySelectorAll('.item')].map((b) => b.dataset.id);
+function drawStep() {
+  if ($('#dossier').hidden) return;
+  const ids = order();
+  const i = ids.indexOf(state.selected);
+  $('#step').hidden = ids.length < (i < 0 ? 1 : 2);
+  $('#step-n').textContent = i < 0 ? `Not in the list · ${ids.length}` : `${i + 1} of ${ids.length}`;
+}
+function step(by) {
+  const ids = order();
+  if (!ids.length) return;
+  const i = ids.indexOf(state.selected);
+  const next = i < 0 ? ids[0] : ids[(i + by + ids.length) % ids.length];
+  if (next !== state.selected) openAny(next, { fly: true });
+  $(`#list [data-id="${next}"]`)?.scrollIntoView({ block: 'nearest' });
+}
+$('#prev').addEventListener('click', () => step(-1));
+$('#next').addEventListener('click', () => step(1));
+document.addEventListener('keydown', (e) => {
+  if ($('#dossier').hidden || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+  // Arrows still pan the map when it has the focus, and move the slider.
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName) || $('#map').contains(document.activeElement)) return;
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
+});
+
 /* ---------------- Photos ---------------- */
 
 // Lead images from Wikipedia, kept for a week under the title of each article.
@@ -575,6 +601,7 @@ function render() {
   drawList(visible);
   drawMap(visible);
   drawBars();
+  drawStep();
   $('#year-label').textContent = state.year;
 }
 

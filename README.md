@@ -68,7 +68,7 @@ Each status has its own shape, so the map can be read without colour.
 | <img src="docs/img/glyph-delisted.svg" width="16" alt=""> | Delisted | 3 | Removed from the World Heritage List |
 <!-- /legend -->
 
-Fine dots are the rest of the World Heritage List, and a small number beside a mark means that several sites share that spot until you zoom in. Click a status to see it alone, press <kbd>/</kbd> to search and <kbd>Esc</kbd> to close. The address follows what you are looking at, so [`#mostar`](https://youssef-da.github.io/vestigia-mundi/#mostar) or [`?year=2005`](https://youssef-da.github.io/vestigia-mundi/?year=2005) can be shared as they are.
+Fine dots are the rest of the World Heritage List, and a small number beside a mark means that several sites share that spot until you zoom in. Click a status to see it alone, press <kbd>/</kbd> to search, <kbd>←</kbd> <kbd>→</kbd> to go through the list from an open dossier and <kbd>Esc</kbd> to close it. The address follows what you are looking at, so [`#mostar`](https://youssef-da.github.io/vestigia-mundi/#mostar) or [`?year=2005`](https://youssef-da.github.io/vestigia-mundi/?year=2005) can be shared as they are.
 
 ## What gets in
 
